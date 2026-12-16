@@ -66,6 +66,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Projects and About landing pages (16 December 2026):** Replaced generic metadata with distinct Dubai residential project and developer/service search snippets; removed unsupported comparative superiority wording from About metadata. Fresh public navigation verified both titles, descriptions and matching canonicals; About remained index/follow. No body or layout changes; GSC recrawl and outcomes remain pending. [Live verification evidence](evidence/projects-about-metadata.md).
 
+**Contact and investment SEO, recrawl and external citations (16 December 2026):** Contact and investment landing-page titles/descriptions independently verified live, matching canonicals and index/follow. Projects and About were already indexed; both Google priority recrawl requests accepted, HTTPS and valid breadcrumbs observed. Investment page has three H1s and existing guarantee claims requiring approval review. Property Finder and Bayut listings identified; DLD official status service identified. No new backlinks, recrawl outcome, rank improvement, or complete backup claimed. [Verification and link opportunity register](evidence/contact-investment-recrawl-and-link-prospects.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
