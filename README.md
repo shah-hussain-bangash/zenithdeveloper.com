@@ -74,6 +74,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Backlink and internal-link baseline (16 December 2026):** Google Search Console reported 1,682 external links, 269 linking sites, and 5,110 internal links. The homepage receives 1,339 external links (79.6%). [Link profile baseline](evidence/gsc-link-profile-baseline.md). New independent links and ranking impact remain unverified. Full backup still unverified; J1 editor navigation timed out again. No cache migration or heading edits made.
 
+**Indexing triage (16 December 2026):** Search Console's all-known crawled-not-indexed category contains 31 URLs; filtered to all submitted pages, only three historical URLs remain (dated AI article, cryptocurrency article, and `/main/`). First two had prior sitemap remediation. `/main/` is a distinct older corporate landing page with no H1, self-canonical and not indexed; two old article URLs show not-found templates, and `?p=3302` navigates to the retained canonical guide. No new production fix or ranking outcome claimed. [Indexing triage evidence](evidence/crawled-not-indexed-triage.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
