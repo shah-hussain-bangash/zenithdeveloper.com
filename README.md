@@ -84,6 +84,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Blog landing page and sitemap (16 December 2026):** Updated blog SEO title, description and focus keyword `Dubai property insights`. Refreshed public HTML verified title, description, matching canonical and index/follow, one H1 and existing article headings preserved. Google confirmed already indexed, HTTPS and one valid breadcrumb; priority crawl accepted. Existing sitemap index resubmitted successfully after legacy `/main/` removal; previous report showed 96 discovered pages, last read 13 Dec. New discovery and ranking results pending. [Verified evidence](evidence/blog-landing-seo-and-sitemap.md).
 
+**Development partnership landing page (16 December 2026):** Replaced generic title and slogan description with targeted metadata and focus keyword for Dubai property development partnerships. Refreshed public HTML confirmed title, description, matching canonical, index/follow and single H1. No body edits or new financial promises. Google reported already indexed, HTTPS and one valid breadcrumb; priority recrawl accepted. [Verified evidence](evidence/development-partnership-seo.md). Performance, existing claims review and ranking outcomes remain open.
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
