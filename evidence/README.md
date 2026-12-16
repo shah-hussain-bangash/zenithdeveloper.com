@@ -22,3 +22,6 @@ Captured 16 December 2026 (Dubai). Actual screenshot crops of the authorized pro
 - [Four discovered-not-indexed URL review](gsc-discovered-url-review.csv): historical report URLs, live canonical observations, targeted redirect and sitemap verification, and successful Google priority crawl request. Actual screenshot crops captured for the redirect and Google dialog but upload failed; not included.
 
 - [Value-add consolidation audit](value-add-consolidation.csv) — verified configured 301, browser destination/canonical, post and page sitemap observations, existing Google-indexed status. New Google screenshot publication blocked by privacy review; not included.
+
+- [Repairs 07–09 public verification](repair-07-09-public-verification.md) — actual browser, metadata, content and public sitemap observations; no new signed-in screenshots.
+- [Homepage Lighthouse baseline](homepage-lighthouse-2026-12-16.csv) — public report and measured mobile/desktop lab data.

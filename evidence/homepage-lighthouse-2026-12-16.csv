@@ -1,0 +1,3 @@
+date,device,url,performance,accessibility,best_practices,seo,fcp_s,lcp_s,tbt_ms,cls,speed_index_s,payload_kib,field_data,report_url
+2026-12-16,mobile,https://zenithdeveloper.com/,31,100,96,92,17.2,25.7,90,0.801,17.2,8560,unavailable,https://pagespeed.web.dev/analysis/https-zenithdeveloper-com/wr4db84ps1spuxnnxza0cw?form_factor=mobile
+2026-12-16,desktop,https://zenithdeveloper.com/,35,100,96,92,3.1,4.5,20,0.987,4.4,9453,unavailable,https://pagespeed.web.dev/analysis/https-zenithdeveloper-com/wr4db84ps1spuxnnxza0cw?form_factor=desktop

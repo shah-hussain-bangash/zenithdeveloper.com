@@ -48,13 +48,16 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Value-add consolidation 06:** Compared both self-canonical versions; the clean URL contains the same substantive article plus a professional marketing section, and Google inspected it as already indexed with HTTPS and one valid breadcrumb. Saved an exact 301 from the [dated article](https://zenithdeveloper.com/2024/03/how-does-zenith-add-value-to-the-property/) to the [clean article](https://zenithdeveloper.com/how-does-zenith-add-value-to-the-property/). Browser reached the target with matching canonical. Excluded post ID 2941, preserving earlier IDs. Public post XML now includes four article URLs, dated source absent; page XML includes 87 pages, retained destination present. [Verified URL evidence](evidence/value-add-consolidation.csv). Search Console screenshot publication was blocked by privacy review; no new screenshot published. No additional indexing request or ranking increase claimed. The older company statistics and guarantee wording on the retained page still require content accuracy review.
 
+
+**Repairs 07–09 (16 December 2026):** Top-developer duplicate redirected to its existing indexed clean equivalent, source omitted from the public post sitemap (three posts; 87 pages). Live project titles/descriptions updated for Manarina and Armas. NFT article rewritten in Elementor with three DLD sources, risk disclosures, semantic headings and project links. Homepage Lighthouse baseline: mobile 31 performance / 25.7s LCP / .801 CLS; desktop 35 / 4.5s / .987; SEO 92 on both, field data unavailable. Performance remediation, J1 and duplicate H1 cleanup, other claims, recrawl and outcomes remain pending. [Public verification report](evidence/repair-07-09-public-verification.md) · [Lighthouse metrics CSV](evidence/homepage-lighthouse-2026-12-16.csv).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
-- 31 crawled-currently-not-indexed examples previously reviewed. All four discovered-currently-not-indexed examples reviewed in repair 05; value-add duplicate resolved in repair 06; NFT article content and retained value-add accuracy review pending.
-- Current robots.txt has WordPress admin exclusion, allows admin-ajax, and references sitemap_index.xml. Baseline inventory: 97 unique non-image URL entries (7 posts, 88 pages, 2 services). Post sitemap now has four and page sitemap has 87; services sitemap not retested today.
+- 31 crawled-currently-not-indexed examples previously reviewed. All four discovered-currently-not-indexed examples reviewed in repair 05; value-add duplicate resolved in repair 06; NFT article rewritten and verified in repair 09; retained value-add accuracy review pending.
+- Current robots.txt has WordPress admin exclusion, allows admin-ajax, and references sitemap_index.xml. Baseline inventory: 97 unique non-image URL entries (7 posts, 88 pages, 2 services). Post sitemap now has three and page sitemap has 87; services sitemap not retested today.
 - Homepage uses a self-canonical, index/follow and a descriptive title and description; one H1 and one JSON-LD script are present. The H1 emphasizes brand messaging, not explicit main topic. Check semantic suitability before changes.
-- Off-plan, AI and value-add duplicate pairs consolidated. Candidate top-developer pair requires content comparison.
+- Off-plan, AI and value-add duplicate pairs consolidated. Top-developer duplicate consolidated in repair 07; content accuracy review remains.
 
 ## Next steps
 
