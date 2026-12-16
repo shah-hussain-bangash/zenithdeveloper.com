@@ -11,3 +11,5 @@ Captured 16 December 2026 (Dubai). Actual screenshot crops of the authorized pro
 ## Implementation proof
 - [Rank Math rule updated to 301](screenshots/rank-math-risk-redirect-2026-12-16.png) — actual sanitized saved rule row, not a mockup.
 - [Implementation and live navigation verification](../docs/implementation-log.md).
+
+- [Saved sitemap exclusion field](screenshots/rank-math-sitemap-exclusion-2026-12-16.png) — actual cropped Rank Math settings after reload; the live post sitemap was independently inspected and contains six remaining URLs.
