@@ -57,3 +57,7 @@ See [detailed public verification](../evidence/repair-07-09-public-verification.
 ## Performance phase 1 — 16 December 2026
 
 **Performance phase 1 (16 December 2026):** Elementor local Google Fonts enabled and public local stylesheet verified. Existing NitroPack shows zero optimized pages and resource limits exceeded. Retest mobile 31 / desktop 34 performance; SEO 92 both; no overall uplift. Connection-hint edit unverified on live page. [Performance phase 1 evidence](../evidence/performance-phase-1.md) · [Retest CSV](../evidence/homepage-lighthouse-retest-2026-12-16.csv). Further caching, media and CLS remediation remains necessary.
+
+## Cache migration checkpoint — 16 December 2026
+
+**Cache migration checkpoint (16 December 2026):** production cache remains unchanged. Full backup initiated via existing UpdraftPlus with files and database selected; new complete archive was not verified despite refresh and local rescan. Official WP Super Cache by Automattic identified, installation and NitroPack deactivation deferred until recovery-point verification. Public homepage still loaded after a temporary admin connection error. [Migration readiness and rollback checkpoint](../evidence/cache-migration-checkpoint.md).
