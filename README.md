@@ -1,8 +1,8 @@
-# SEO-002 | Zenith Developer
+# SEO-001 | Zenith Developer
 
 **Website:** [https://zenithdeveloper.com/](https://zenithdeveloper.com/)  
-**Assessment:** 16 December 2026 (Dubai) · **Status: Baseline audit in progress**  
-**Platform:** WordPress / Rank Math SEO sitemap observed. No site changes or ranking improvement are claimed.
+**Assessment:** 16 December 2026 (Dubai) · **Status: Implementation in progress**  
+**Platform:** WordPress / Elementor / Rank Math SEO. First redirect improvement verified; further improvements and ranking outcomes remain open.
 
 [Master portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Detailed technical baseline](docs/baseline-audit.md) · [Evidence register](evidence/README.md)
 
@@ -28,7 +28,7 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 ![Actual historical indexing report crop](evidence/screenshots/gsc-indexing-2026-12-16.jpg)
 
-## Critical findings
+## Published improvements\n\n**16 December 2026:** replaced an obsolete 410 rule with a 301 permanent redirect from the legacy investment-risk article to its current equivalent. The browser reached the intended guide; raw HTTP headers still require independent testing.\n\n![Actual Rank Math saved 301 rule](evidence/screenshots/rank-math-risk-redirect-2026-12-16.png)\n\n[Implementation log](docs/implementation-log.md) · [Live legacy route](https://zenithdeveloper.com/2024/03/what-risks-are-involved-in-real-estate-investments-2/)\n\nGoogle accepted the sitemap and discovered 97 URLs. Provisional SEO readiness: 60–65% (qualitative estimate, not an official Google score).\n\n## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
 - 31 crawled-currently-not-indexed and 4 discovered-currently-not-indexed URLs need intent, canonical and quality review.
@@ -38,7 +38,7 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 ## Next steps
 
-1. Obtain access to the existing WordPress administration or source deployment. Preserve the current design and functionality.
+1. WordPress, Rank Math and Elementor access confirmed. Preserve current design and functionality while applying fixes.
 2. Audit current URL HTTP/canonical status and prioritize active project pages and sitemap entries.
 3. Restore relevant missing assets or replace existing broken references; map legacy pages only to semantically equivalent destinations.
 4. Evaluate noindex, robots, redirects, duplicated content, and submitted URL coverage. Do not remove intentional exclusions.

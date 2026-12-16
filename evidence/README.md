@@ -1,4 +1,4 @@
-# Baseline evidence
+# SEO-001 evidence — zenithdeveloper.com
 
 Captured 16 December 2026 (Dubai). Actual screenshot crops of the authorized property omit account details and other property names.
 
@@ -7,3 +7,7 @@ Captured 16 December 2026 (Dubai). Actual screenshot crops of the authorized pro
 - [Historical page indexing](screenshots/gsc-indexing-2026-12-16.jpg) (11 Dec update: 109 indexed, 118 excluded)
 - [58 GSC historical not-found examples](gsc-404-examples.csv), transcribed from the authorized report, not live response status.
 - [Sitemap inventory](sitemap-inventory.csv), extracted visible URL locators from three child sitemaps, excluding image locations.
+
+## Implementation proof
+- [Rank Math rule updated to 301](screenshots/rank-math-risk-redirect-2026-12-16.png) — actual sanitized saved rule row, not a mockup.
+- [Implementation and live navigation verification](../docs/implementation-log.md).
