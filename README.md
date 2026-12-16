@@ -68,6 +68,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Contact and investment SEO, recrawl and external citations (16 December 2026):** Contact and investment landing-page titles/descriptions independently verified live, matching canonicals and index/follow. Projects and About were already indexed; both Google priority recrawl requests accepted, HTTPS and valid breadcrumbs observed. Investment page has three H1s and existing guarantee claims requiring approval review. Property Finder and Bayut listings identified; DLD official status service identified. No new backlinks, recrawl outcome, rank improvement, or complete backup claimed. [Verification and link opportunity register](evidence/contact-investment-recrawl-and-link-prospects.md).
 
+**Organization structured data (16 December 2026):** Corrected Local SEO's wrong About and Contact page selections, aligned organization email and three social references with the current public homepage. Fresh live JSON-LD verified Organization/LocalBusiness, AboutPage and ContactPage types, preserved canonicals, website title and existing business phone. Formal validator and recrawl results remain pending. [Verified structured-data evidence](evidence/organization-structured-data-verification.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
