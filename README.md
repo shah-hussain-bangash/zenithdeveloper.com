@@ -72,6 +72,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Google Rich Results validation (16 December 2026):** Google successfully crawled the homepage and detected two valid items (LocalBusiness and Organization), with optional `priceRange` and `postalCode` warnings respectively. About page remains indexed with HTTPS and one valid breadcrumb. J1 duplicate H1 confirmed; Elementor Structure panel timed out, so no heading fix was published. [Google validation evidence](evidence/google-rich-results-validation.md) · [Live Google test](https://search.google.com/test/rich-results/result?id=bkdLS8nvWIvYfn1-NRyexw).
 
+**Backlink and internal-link baseline (16 December 2026):** Google Search Console reported 1,682 external links, 269 linking sites, and 5,110 internal links. The homepage receives 1,339 external links (79.6%). [Link profile baseline](evidence/gsc-link-profile-baseline.md). New independent links and ranking impact remain unverified. Full backup still unverified; J1 editor navigation timed out again. No cache migration or heading edits made.
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
