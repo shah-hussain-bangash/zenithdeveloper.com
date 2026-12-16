@@ -51,6 +51,9 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Repairs 07–09 (16 December 2026):** Top-developer duplicate redirected to its existing indexed clean equivalent, source omitted from the public post sitemap (three posts; 87 pages). Live project titles/descriptions updated for Manarina and Armas. NFT article rewritten in Elementor with three DLD sources, risk disclosures, semantic headings and project links. Homepage Lighthouse baseline: mobile 31 performance / 25.7s LCP / .801 CLS; desktop 35 / 4.5s / .987; SEO 92 on both, field data unavailable. Performance remediation, J1 and duplicate H1 cleanup, other claims, recrawl and outcomes remain pending. [Public verification report](evidence/repair-07-09-public-verification.md) · [Lighthouse metrics CSV](evidence/homepage-lighthouse-2026-12-16.csv).
 
+
+**Performance phase 1 (16 December 2026):** Elementor local Google Fonts enabled and public local stylesheet verified. Existing NitroPack shows zero optimized pages and resource limits exceeded. Retest mobile 31 / desktop 34 performance; SEO 92 both; no overall uplift. Connection-hint edit unverified on live page. [Performance phase 1 evidence](evidence/performance-phase-1.md) · [Retest CSV](evidence/homepage-lighthouse-retest-2026-12-16.csv). Further caching, media and CLS remediation remains necessary.
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.

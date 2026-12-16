@@ -1,0 +1,3 @@
+date,device,performance,seo,accessibility,best_practices,fcp_s,lcp_s,tbt_ms,cls,speed_index_s,report_url
+2026-12-16,mobile,31,92,100,96,17.0,26.3,10,0.939,17.9,https://pagespeed.web.dev/analysis/https-zenithdeveloper-com/jexx16p0lntxazxdhdcrrx?form_factor=mobile
+2026-12-16,desktop,34,92,100,96,3.0,4.7,20,0.994,4.4,https://pagespeed.web.dev/analysis/https-zenithdeveloper-com/jexx16p0lntxazxdhdcrrx?form_factor=desktop
