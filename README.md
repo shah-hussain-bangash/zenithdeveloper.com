@@ -70,6 +70,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Organization structured data (16 December 2026):** Corrected Local SEO's wrong About and Contact page selections, aligned organization email and three social references with the current public homepage. Fresh live JSON-LD verified Organization/LocalBusiness, AboutPage and ContactPage types, preserved canonicals, website title and existing business phone. Formal validator and recrawl results remain pending. [Verified structured-data evidence](evidence/organization-structured-data-verification.md).
 
+**Google Rich Results validation (16 December 2026):** Google successfully crawled the homepage and detected two valid items (LocalBusiness and Organization), with optional `priceRange` and `postalCode` warnings respectively. About page remains indexed with HTTPS and one valid breadcrumb. J1 duplicate H1 confirmed; Elementor Structure panel timed out, so no heading fix was published. [Google validation evidence](evidence/google-rich-results-validation.md) · [Live Google test](https://search.google.com/test/rich-results/result?id=bkdLS8nvWIvYfn1-NRyexw).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
