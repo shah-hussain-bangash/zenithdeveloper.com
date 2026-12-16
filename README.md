@@ -78,6 +78,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Contact and investment priority recrawl (16 December 2026):** Google confirmed both URLs already indexed, served over HTTPS and with one valid breadcrumb each. New priority crawl requests accepted for both after earlier SEO updates. [Google recrawl evidence](evidence/contact-investment-google-recrawl.md). No ranking improvement or completed recrawl claimed.
 
+**Independent reference outreach (16 December 2026):** Three personalized, unsent Gmail drafts prepared for Gulf Business, Bayut and Property Finder after checking public source pages. Requests concern independent editorial coverage and official project-resource attribution; neither sending nor link placement is claimed. [Outreach evidence and public targets](evidence/independent-reference-outreach.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
