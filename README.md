@@ -2,7 +2,7 @@
 
 **Website:** [https://zenithdeveloper.com/](https://zenithdeveloper.com/)  
 **Assessment:** 16 December 2026 (Dubai) · **Status: Implementation in progress**  
-**Platform:** WordPress / Elementor / Rank Math SEO. Three redirect rules have been saved and browser destination navigation verified. The earlier cryptocurrency omission from XML was verified; the AI article sitemap omission was verified after a settings refresh. Independent HTTP header checks, Google recrawl and rankings remain open.
+**Platform:** WordPress / Elementor / Rank Math SEO. Four redirect rules have been saved and browser destination navigation verified. The earlier cryptocurrency omission from XML was verified; the AI article sitemap omission was verified after a settings refresh. Independent HTTP header checks, Google recrawl and rankings remain open.
 
 [Master portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Detailed technical baseline](docs/baseline-audit.md) · [Evidence register](evidence/README.md)
 
@@ -46,13 +46,15 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Discovered URL review and duplicate consolidation 05:** Reviewed all four URLs from the historical Search Console report. The short off-plan page contained placeholder text and only the opening part of the article; the dated article was substantially fuller. Added an exact active 301 from [thin page](https://zenithdeveloper.com/how-can-we-ensure-that-an-off-plan-project-meets-the-clients-expectations/) to [retained comprehensive guide](https://zenithdeveloper.com/2024/03/how-can-we-ensure-that-an-off-plan-project-meets-the-clients-expectations-2/), verified browser destination and matching canonical, and excluded page ID 2819 from the sitemap. Public page XML now has 87 URLs (previously 88), omits the thin page; post XML still has five and includes the retained guide. Google URL Inspection reported the retained guide not indexed; indexing requested successfully and added to priority crawl queue, not yet indexed. [Four-URL review](evidence/gsc-discovered-url-review.csv). Actual redirect and request screenshots captured but image uploads failed; no screenshot is claimed as published.
 
+**Value-add consolidation 06:** Compared both self-canonical versions; the clean URL contains the same substantive article plus a professional marketing section, and Google inspected it as already indexed with HTTPS and one valid breadcrumb. Saved an exact 301 from the [dated article](https://zenithdeveloper.com/2024/03/how-does-zenith-add-value-to-the-property/) to the [clean article](https://zenithdeveloper.com/how-does-zenith-add-value-to-the-property/). Browser reached the target with matching canonical. Excluded post ID 2941, preserving earlier IDs. Public post XML now includes four article URLs, dated source absent; page XML includes 87 pages, retained destination present. [Verified URL evidence](evidence/value-add-consolidation.csv). Search Console screenshot publication was blocked by privacy review; no new screenshot published. No additional indexing request or ranking increase claimed. The older company statistics and guarantee wording on the retained page still require content accuracy review.
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
-- 31 crawled-currently-not-indexed examples previously reviewed. All four discovered-currently-not-indexed examples reviewed in repair 05; remaining value-add duplicate and NFT article content review pending.
-- Current robots.txt has WordPress admin exclusion, allows admin-ajax, and references sitemap_index.xml. Baseline inventory: 97 unique non-image URL entries (7 posts, 88 pages, 2 services). Post sitemap now has five and page sitemap has 87; services sitemap not retested today.
+- 31 crawled-currently-not-indexed examples previously reviewed. All four discovered-currently-not-indexed examples reviewed in repair 05; value-add duplicate resolved in repair 06; NFT article content and retained value-add accuracy review pending.
+- Current robots.txt has WordPress admin exclusion, allows admin-ajax, and references sitemap_index.xml. Baseline inventory: 97 unique non-image URL entries (7 posts, 88 pages, 2 services). Post sitemap now has four and page sitemap has 87; services sitemap not retested today.
 - Homepage uses a self-canonical, index/follow and a descriptive title and description; one H1 and one JSON-LD script are present. The H1 emphasizes brand messaging, not explicit main topic. Check semantic suitability before changes.
-- Off-plan and AI duplicate pairs consolidated. Candidate value-add and top-developer pairs require content comparison.
+- Off-plan, AI and value-add duplicate pairs consolidated. Candidate top-developer pair requires content comparison.
 
 ## Next steps
 

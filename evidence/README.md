@@ -20,3 +20,5 @@ Captured 16 December 2026 (Dubai). Actual screenshot crops of the authorized pro
 - [Five post sitemap URLs after repair 04](post-sitemap-after-refresh.csv) — extracted from public XML; both excluded articles absent. XML screenshot upload failed, so not included. Google recrawl not verified.
 
 - [Four discovered-not-indexed URL review](gsc-discovered-url-review.csv): historical report URLs, live canonical observations, targeted redirect and sitemap verification, and successful Google priority crawl request. Actual screenshot crops captured for the redirect and Google dialog but upload failed; not included.
+
+- [Value-add consolidation audit](value-add-consolidation.csv) — verified configured 301, browser destination/canonical, post and page sitemap observations, existing Google-indexed status. New Google screenshot publication blocked by privacy review; not included.
