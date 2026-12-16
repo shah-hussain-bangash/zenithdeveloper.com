@@ -64,6 +64,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Armas virtual tour (16 December 2026):** Added targeted page title, missing meta description and Rank Math focus keyword. Refreshed live page verified metadata, self-canonical, index/follow, BreadcrumbList and existing virtual-tour controls. Google reported already indexed, HTTPS and one valid breadcrumb; priority recrawl request accepted. No H1 and no completed ranking outcome; J1 editor still unresponsive and full backup unverified. [Verified evidence](evidence/armas-virtual-tour-seo.md).
 
+**Projects and About landing pages (16 December 2026):** Replaced generic metadata with distinct Dubai residential project and developer/service search snippets; removed unsupported comparative superiority wording from About metadata. Fresh public navigation verified both titles, descriptions and matching canonicals; About remained index/follow. No body or layout changes; GSC recrawl and outcomes remain pending. [Live verification evidence](evidence/projects-about-metadata.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
