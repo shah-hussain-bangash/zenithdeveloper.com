@@ -2,7 +2,7 @@
 
 **Website:** [https://zenithdeveloper.com/](https://zenithdeveloper.com/)  
 **Assessment:** 16 December 2026 (Dubai) · **Status: Implementation in progress**  
-**Platform:** WordPress / Elementor / Rank Math SEO. Redirect repair and sitemap consistency improvement verified; further improvements and ranking outcomes remain open.
+**Platform:** WordPress / Elementor / Rank Math SEO. Two redirect rules have been saved and browser destination navigation verified. The earlier cryptocurrency omission from XML was verified; the new AI article sitemap omission has NOT been verified. Independent HTTP header checks, Google recrawl and rankings remain open.
 
 [Master portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Detailed technical baseline](docs/baseline-audit.md) · [Evidence register](evidence/README.md)
 
@@ -28,7 +28,21 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 ![Actual historical indexing report crop](evidence/screenshots/gsc-indexing-2026-12-16.jpg)
 
-## Published improvements\n\n**16 December 2026:** replaced an obsolete 410 rule with a 301 permanent redirect from the legacy investment-risk article to its current equivalent. The browser reached the intended guide; raw HTTP headers still require independent testing.\n\n![Actual Rank Math saved 301 rule](evidence/screenshots/rank-math-risk-redirect-2026-12-16.png)\n\n[Implementation log](docs/implementation-log.md) · [Live legacy route](https://zenithdeveloper.com/2024/03/what-risks-are-involved-in-real-estate-investments-2/)\n\n**16 December 2026:** removed the intentionally 410-blocked cryptocurrency post (ID 4229) from the XML post sitemap only. The source post and active removal rule were preserved. The live sitemap lists six remaining article URLs, with the removed URL absent. [Actual saved exclusion](evidence/screenshots/rank-math-sitemap-exclusion-2026-12-16.png). Google previously accepted the sitemap and discovered 97 URLs; updated Google discovery count remains pending. Provisional SEO readiness: 60–65% (qualitative estimate, not an official Google score).\n\n## Critical findings
+## Published improvements
+
+**16 December 2026:** replaced an obsolete 410 rule with a 301 permanent redirect from the legacy investment-risk article to its current equivalent. The browser reached the intended guide; raw HTTP headers still require independent testing.
+
+![Actual Rank Math saved 301 rule](evidence/screenshots/rank-math-risk-redirect-2026-12-16.png)
+
+[Implementation log](docs/implementation-log.md) · [Live legacy route](https://zenithdeveloper.com/2024/03/what-risks-are-involved-in-real-estate-investments-2/)
+
+**Earlier repair 02 (16 December 2026):** removed the intentionally 410-blocked cryptocurrency post (ID 4229) from the XML post sitemap only. The source post and active removal rule were preserved. At the repair-02 test, the public sitemap contained six articles and omitted the cryptocurrency URL. Today's repair-03 check still shows six articles and retains the old AI article URL. [Actual saved exclusion](evidence/screenshots/rank-math-sitemap-exclusion-2026-12-16.png). Google previously accepted the sitemap and discovered 97 URLs; updated Google discovery count remains pending. Provisional SEO readiness: 60–65% (qualitative estimate, not an official Google score).
+
+**Duplicate consolidation 03:** the dated AI article now redirects to its [existing Google-indexed equivalent](https://zenithdeveloper.com/understanding-the-ai-revolution-impacting-jobs-and-economies/). All 13 noindex archive/search exclusions reviewed and preserved. AI article sitemap exclusion saved in admin ONLY, public XML still contains that URL; [implementation log](docs/implementation-log.md).
+
+![Actual saved duplicate AI article redirect](evidence/screenshots/rank-math-ai-redirect-2026-12-16.png)
+
+## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
 - 31 crawled-currently-not-indexed and 4 discovered-currently-not-indexed URLs need intent, canonical and quality review.

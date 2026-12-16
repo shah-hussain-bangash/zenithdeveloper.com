@@ -13,3 +13,6 @@ Captured 16 December 2026 (Dubai). Actual screenshot crops of the authorized pro
 - [Implementation and live navigation verification](../docs/implementation-log.md).
 
 - [Saved sitemap exclusion field](screenshots/rank-math-sitemap-exclusion-2026-12-16.png) — actual cropped Rank Math settings after reload; the live post sitemap was independently inspected and contains six remaining URLs.
+
+- [Actual saved AI article 301](screenshots/rank-math-ai-redirect-2026-12-16.png).
+- [Actual saved sitemap exclusion IDs 4229,3171](screenshots/rank-math-ai-sitemap-setting-2026-12-16.png) — setting persisted but public XML still lists old AI post.
