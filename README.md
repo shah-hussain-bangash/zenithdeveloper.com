@@ -57,6 +57,9 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Cache migration checkpoint (16 December 2026):** production cache remains unchanged. Full backup initiated via existing UpdraftPlus with files and database selected; new complete archive was not verified despite refresh and local rescan. Official WP Super Cache by Automattic identified, installation and NitroPack deactivation deferred until recovery-point verification. Public homepage still loaded after a temporary admin connection error. [Migration readiness and rollback checkpoint](evidence/cache-migration-checkpoint.md).
 
+
+**Google recrawl checkpoint (16 December 2026):** Google accepted priority crawl requests for Manarina, Armas and the rewritten NFT article. Both project pages were already indexed with matching canonical, HTTPS and one valid breadcrumb; the NFT article was discovered but not indexed. Existing indexing state is not a post-request result. Full backup still unverified; cache migration remains deferred. [Verification report](evidence/google-recrawl-checkpoint.md) · [URL outcomes CSV](evidence/google-recrawl-checkpoint.csv).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.

@@ -61,3 +61,7 @@ See [detailed public verification](../evidence/repair-07-09-public-verification.
 ## Cache migration checkpoint — 16 December 2026
 
 **Cache migration checkpoint (16 December 2026):** production cache remains unchanged. Full backup initiated via existing UpdraftPlus with files and database selected; new complete archive was not verified despite refresh and local rescan. Official WP Super Cache by Automattic identified, installation and NitroPack deactivation deferred until recovery-point verification. Public homepage still loaded after a temporary admin connection error. [Migration readiness and rollback checkpoint](../evidence/cache-migration-checkpoint.md).
+
+## Google recrawl checkpoint — 16 December 2026
+
+**Google recrawl checkpoint (16 December 2026):** Google accepted priority crawl requests for Manarina, Armas and the rewritten NFT article. Both project pages were already indexed with matching canonical, HTTPS and one valid breadcrumb; the NFT article was discovered but not indexed. Existing indexing state is not a post-request result. Full backup still unverified; cache migration remains deferred. [Verification report](../evidence/google-recrawl-checkpoint.md) · [URL outcomes CSV](../evidence/google-recrawl-checkpoint.csv).

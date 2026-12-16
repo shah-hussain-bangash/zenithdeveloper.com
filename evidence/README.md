@@ -30,3 +30,6 @@ Captured 16 December 2026 (Dubai). Actual screenshot crops of the authorized pro
 - [Latest mobile and desktop retest](homepage-lighthouse-retest-2026-12-16.csv) — measured results; no uplift established.
 
 - [Cache migration checkpoint](cache-migration-checkpoint.md) — backup safety gate and actual verified readiness; no migration completion claimed.
+
+- [Google recrawl checkpoint](google-recrawl-checkpoint.md) — observed pre-request states and priority-queue confirmations for three URLs.
+- [Google recrawl outcomes CSV](google-recrawl-checkpoint.csv) — verified actions, no new ranking claims.
