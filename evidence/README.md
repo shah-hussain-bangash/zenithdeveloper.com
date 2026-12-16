@@ -1,0 +1,9 @@
+# Baseline evidence
+
+Captured 16 December 2026 (Dubai). Actual screenshot crops of the authorized property omit account details and other property names.
+
+- [Live homepage](screenshots/live-homepage-2026-12-16.jpg)
+- [Three-month Search Console performance](screenshots/gsc-performance-2026-12-16.jpg) (15 Sep–14 Dec: 968 clicks, 98,155 impressions, CTR 1%, position 20.6)
+- [Historical page indexing](screenshots/gsc-indexing-2026-12-16.jpg) (11 Dec update: 109 indexed, 118 excluded)
+- [58 GSC historical not-found examples](gsc-404-examples.csv), transcribed from the authorized report, not live response status.
+- [Sitemap inventory](sitemap-inventory.csv), extracted visible URL locators from three child sitemaps, excluding image locations.

@@ -1,2 +1,48 @@
-# SEO-002-Zenith-Developer
-Zenith Developer flagship SEO engineering audit, WordPress crawl remediation, Search Console baseline and verified public evidence.
+# SEO-002 | Zenith Developer
+
+**Website:** [https://zenithdeveloper.com/](https://zenithdeveloper.com/)  
+**Assessment:** 16 December 2026 (Dubai) · **Status: Baseline audit in progress**  
+**Platform:** WordPress / Rank Math SEO sitemap observed. No site changes or ranking improvement are claimed.
+
+[Master portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Detailed technical baseline](docs/baseline-audit.md) · [Evidence register](evidence/README.md)
+
+![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
+
+## Search Console baseline
+
+Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
+
+| Metric | Actual result |
+|---|---:|
+| Clicks | 968 |
+| Impressions | 98,155 |
+| CTR | 1% |
+| Average position | 20.6 |
+| Indexed (all known) | 109 |
+| Not indexed (all known) | 118 |
+| HTTPS | 45 HTTPS / 0 non-HTTPS |
+| Breadcrumbs | 41 valid / 0 invalid |
+| Core Web Vitals field report | No data |
+
+![Actual performance baseline crop](evidence/screenshots/gsc-performance-2026-12-16.jpg)
+
+![Actual historical indexing report crop](evidence/screenshots/gsc-indexing-2026-12-16.jpg)
+
+## Critical findings
+
+- Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
+- 31 crawled-currently-not-indexed and 4 discovered-currently-not-indexed URLs need intent, canonical and quality review.
+- Current robots.txt has WordPress admin exclusion, allows admin-ajax, and references sitemap_index.xml. Three child sitemaps contain 97 unique non-image URL entries in the observed inventory (7 posts, 88 pages, 2 services).
+- Homepage uses a self-canonical, index/follow and a descriptive title and description; one H1 and one JSON-LD script are present. The H1 emphasizes brand messaging, not explicit main topic. Check semantic suitability before changes.
+- Candidate duplicate themes: dated post versus page variants for off-plan expectations, value-add, AI article, and top developers. Similar slugs alone do not prove duplicate content.
+
+## Next steps
+
+1. Obtain access to the existing WordPress administration or source deployment. Preserve the current design and functionality.
+2. Audit current URL HTTP/canonical status and prioritize active project pages and sitemap entries.
+3. Restore relevant missing assets or replace existing broken references; map legacy pages only to semantically equivalent destinations.
+4. Evaluate noindex, robots, redirects, duplicated content, and submitted URL coverage. Do not remove intentional exclusions.
+5. Review mobile/desktop Lighthouse, metadata, content, AEO/GEO and structured data. Measure after release.
+6. Request Google validation only after fixes are confirmed; track matched-period outcomes.
+
+[Observed 58 historical 404 examples](evidence/gsc-404-examples.csv) · [Sitemap URL inventory](evidence/sitemap-inventory.csv). Historical report observations are not new HTTP tests. No private Search Console identifiers or credentials are published.
