@@ -86,6 +86,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Development partnership landing page (16 December 2026):** Replaced generic title and slogan description with targeted metadata and focus keyword for Dubai property development partnerships. Refreshed public HTML confirmed title, description, matching canonical, index/follow and single H1. No body edits or new financial promises. Google reported already indexed, HTTPS and one valid breadcrumb; priority recrawl accepted. [Verified evidence](evidence/development-partnership-seo.md). Performance, existing claims review and ranking outcomes remain open.
 
+**Pooled investment and joint venture landing-page audit (16 December 2026):** Verified both public titles, descriptions, self-canonicals and index/follow directives; joint venture page has no observed H1. Pooled page body and Rank Math editing controls did not finish loading. Proposed distinct search snippets, heading structure, contextual links and content review; no production changes or Google recrawl claimed. [Audit and pending implementation](evidence/pooled-joint-venture-seo.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
