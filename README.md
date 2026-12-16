@@ -2,7 +2,7 @@
 
 **Website:** [https://zenithdeveloper.com/](https://zenithdeveloper.com/)  
 **Assessment:** 16 December 2026 (Dubai) · **Status: Implementation in progress**  
-**Platform:** WordPress / Elementor / Rank Math SEO. Two redirect rules have been saved and browser destination navigation verified. The earlier cryptocurrency omission from XML was verified; the AI article sitemap omission was verified after a settings refresh. Independent HTTP header checks, Google recrawl and rankings remain open.
+**Platform:** WordPress / Elementor / Rank Math SEO. Three redirect rules have been saved and browser destination navigation verified. The earlier cryptocurrency omission from XML was verified; the AI article sitemap omission was verified after a settings refresh. Independent HTTP header checks, Google recrawl and rankings remain open.
 
 [Master portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Detailed technical baseline](docs/baseline-audit.md) · [Evidence register](evidence/README.md)
 
@@ -44,13 +44,15 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Sitemap refresh 04:** Rank Math sitemap URL limit changed temporarily from 200 to 199 and restored to 200. Retested the [public post sitemap](https://zenithdeveloper.com/post-sitemap.xml): five non-image URLs; both excluded articles absent. [Complete observed URL list](evidence/post-sitemap-after-refresh.csv). Test page remains noindex and was absent from public page XML. Google recrawl not verified. A screenshot of the live XML was captured but could not be uploaded; the earlier admin screenshots remain available.
 
+**Discovered URL review and duplicate consolidation 05:** Reviewed all four URLs from the historical Search Console report. The short off-plan page contained placeholder text and only the opening part of the article; the dated article was substantially fuller. Added an exact active 301 from [thin page](https://zenithdeveloper.com/how-can-we-ensure-that-an-off-plan-project-meets-the-clients-expectations/) to [retained comprehensive guide](https://zenithdeveloper.com/2024/03/how-can-we-ensure-that-an-off-plan-project-meets-the-clients-expectations-2/), verified browser destination and matching canonical, and excluded page ID 2819 from the sitemap. Public page XML now has 87 URLs (previously 88), omits the thin page; post XML still has five and includes the retained guide. Google URL Inspection reported the retained guide not indexed; indexing requested successfully and added to priority crawl queue, not yet indexed. [Four-URL review](evidence/gsc-discovered-url-review.csv). Actual redirect and request screenshots captured but image uploads failed; no screenshot is claimed as published.
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
-- 31 crawled-currently-not-indexed and 4 discovered-currently-not-indexed URLs need intent, canonical and quality review.
-- Current robots.txt has WordPress admin exclusion, allows admin-ajax, and references sitemap_index.xml. Baseline inventory: 97 unique non-image URL entries (7 posts, 88 pages, 2 services). Post sitemap now has five; full updated inventory not retested.
+- 31 crawled-currently-not-indexed examples previously reviewed. All four discovered-currently-not-indexed examples reviewed in repair 05; remaining value-add duplicate and NFT article content review pending.
+- Current robots.txt has WordPress admin exclusion, allows admin-ajax, and references sitemap_index.xml. Baseline inventory: 97 unique non-image URL entries (7 posts, 88 pages, 2 services). Post sitemap now has five and page sitemap has 87; services sitemap not retested today.
 - Homepage uses a self-canonical, index/follow and a descriptive title and description; one H1 and one JSON-LD script are present. The H1 emphasizes brand messaging, not explicit main topic. Check semantic suitability before changes.
-- Candidate duplicate themes: dated post versus page variants for off-plan expectations, value-add, AI article, and top developers. Similar slugs alone do not prove duplicate content.
+- Off-plan and AI duplicate pairs consolidated. Candidate value-add and top-developer pairs require content comparison.
 
 ## Next steps
 
