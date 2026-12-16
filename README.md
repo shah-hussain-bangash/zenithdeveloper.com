@@ -60,6 +60,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Google recrawl checkpoint (16 December 2026):** Google accepted priority crawl requests for Manarina, Armas and the rewritten NFT article. Both project pages were already indexed with matching canonical, HTTPS and one valid breadcrumb; the NFT article was discovered but not indexed. Existing indexing state is not a post-request result. Full backup still unverified; cache migration remains deferred. [Verification report](evidence/google-recrawl-checkpoint.md) · [URL outcomes CSV](evidence/google-recrawl-checkpoint.csv).
 
+**Zenith J1 optimization (16 December 2026):** Updated the main J1 project's title, meta description and Rank Math focus keyword; freshly reloaded live page confirmed the new title, description, matching canonical and index/follow. Two H1s (one hidden legacy heading) remain; Elementor editor timed out. BreadcrumbList parsed. Cache migration still deferred pending complete recovery point. [Public verification](evidence/zenith-j1-on-page-verification.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
