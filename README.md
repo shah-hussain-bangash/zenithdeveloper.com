@@ -62,6 +62,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Zenith J1 optimization (16 December 2026):** Updated the main J1 project's title, meta description and Rank Math focus keyword; freshly reloaded live page confirmed the new title, description, matching canonical and index/follow. Two H1s (one hidden legacy heading) remain; Elementor editor timed out. BreadcrumbList parsed. Cache migration still deferred pending complete recovery point. [Public verification](evidence/zenith-j1-on-page-verification.md).
 
+**Armas virtual tour (16 December 2026):** Added targeted page title, missing meta description and Rank Math focus keyword. Refreshed live page verified metadata, self-canonical, index/follow, BreadcrumbList and existing virtual-tour controls. Google reported already indexed, HTTPS and one valid breadcrumb; priority recrawl request accepted. No H1 and no completed ranking outcome; J1 editor still unresponsive and full backup unverified. [Verified evidence](evidence/armas-virtual-tour-seo.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
