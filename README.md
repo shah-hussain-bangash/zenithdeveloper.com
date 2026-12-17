@@ -150,6 +150,10 @@ Five local WebP copies for four architectural images and logo, with original fal
 
 **Phase 2 thin service placeholder repair (17 December 2026):** Verified `/services/service-1/` and `/services/service-2/` were generic, nearly empty, indexable pages (Rank Math 8/100 each). Saved individual noindex directives while keeping the posts accessible and links followable. Fresh live HTML serves `follow, noindex` on both. Live sitemap index now includes only post and page sitemaps; former empty services sitemap renders the not-found template. Google previously read the sitemap successfully Dec 16 (96 discovered pages, before repair); current indexing report still dated Dec 14 and removal from Google not confirmed. Page-sitemap exact count unverified due to repeated timeouts. No cache or backup changes. [Verification evidence and rollback](evidence/phase-2-service-placeholder-noindex-2026-12-17.md).
 
+### Investment article and recovery checkpoint — 17 December 2026
+
+Published a direct-answer opening, three contextual internal links, a due-diligence H2, and a dedicated Rank Math title and description on the established UAE real estate investment article. Removed the unsupported profit-margin claim from the edited section; historical illustrations and other claims remain under review. The public page retains its self-canonical and index/follow directives. WordPress Site Health reports median server response 1,673 ms (recommended <600 ms); recent full recovery point and free hosting storage remain unverified, so the cache was not migrated. [Live page](https://zenithdeveloper.com/2024/03/why-choose-zenith-group-for-real-estate-investment-in-the-uae/) · [Sanitized verification evidence](evidence/phase-3-investment-article-and-server-health-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
