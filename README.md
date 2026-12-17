@@ -154,6 +154,10 @@ Five local WebP copies for four architectural images and logo, with original fal
 
 Published a direct-answer opening, three contextual internal links, a due-diligence H2, and a dedicated Rank Math title and description on the established UAE real estate investment article. Removed the unsupported profit-margin claim from the edited section; historical illustrations and other claims remain under review. The public page retains its self-canonical and index/follow directives. WordPress Site Health reports median server response 1,673 ms (recommended <600 ms); recent full recovery point and free hosting storage remain unverified, so the cache was not migrated. [Live page](https://zenithdeveloper.com/2024/03/why-choose-zenith-group-for-real-estate-investment-in-the-uae/) · [Sanitized verification evidence](evidence/phase-3-investment-article-and-server-health-2026-12-17.md).
 
+### Phase 4: published-post inventory and developer-comparison consolidation — 17 December 2026
+
+Audited all seven published WordPress posts; six initially had no Rank Math focus keyword. The legacy 2024 developer-comparison URL navigates to its established, indexable self-canonical successor. Saved a historical snippet and focus keyword on the old record, but the public successor needs distinct metadata and dated methodology; its editor timed out, so no public successor edits or ranking gains are claimed. Hosting access remains necessary to establish storage capacity and backup safety. [Audit and evidence](evidence/phase-4-post-inventory-canonical-audit-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
