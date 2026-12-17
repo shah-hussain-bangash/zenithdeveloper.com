@@ -138,6 +138,10 @@ Five local WebP copies for four architectural images and logo, with original fal
 
 ![Derived article checklist score visualization, not a screenshot](evidence/off-plan-buyer-checklist-2026-12-17.svg)
 
+**Property value-add article (17 December 2026):** Published direct-answer and buyer checklist content, two contextual internal links, risk-qualified investment wording, new title and description, and one relevant H1 (contact heading changed to H2). Rank Math checklist improved **30/100 to 77/100** at the metadata stage. Live canonical, index/follow, two original image carousels, and Google URL Inspection (indexed, HTTPS, one valid breadcrumb) verified. Other historical claims outside the two edited widgets still require review; no recrawl or ranking improvement claimed. [Detailed verification](evidence/property-value-add-2026-12-17.md).
+
+![Derived article checklist visualization, not a screenshot](evidence/property-value-add-2026-12-17.svg)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
