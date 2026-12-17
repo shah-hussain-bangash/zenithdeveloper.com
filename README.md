@@ -10,6 +10,12 @@
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
+## Current SEO readiness — 17 December 2026 (Phase 37)
+
+![Zenith Developer complete SEO readiness scorecard: estimated 84% readiness, category scores and target percentages](evidence/seo-readiness-scorecard-2026-12-17.svg)
+
+**Estimated overall readiness: 84% (81–87% range).** This is an editorial implementation-readiness estimate, not a measured Google or Lighthouse score. Structured data, local SEO and Core Web Vitals require further verification. [Open full-size scorecard](evidence/seo-readiness-scorecard-2026-12-17.svg).
+
 ## Search Console baseline
 
 Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
