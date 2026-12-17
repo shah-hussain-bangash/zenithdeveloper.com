@@ -116,6 +116,12 @@ Google Search Console confirms the homepage and joint venture landing page index
 
 ![Measured before-after hero layout results, derived graphic not a screenshot](evidence/hero-layout-reservation-results-2026-12-17.svg)
 
+## Homepage asset isolation and retest (17 December 2026, 10:12 Dubai)
+
+Scoped WPCode optimization removed three WPVR-specific stylesheet links on the homepage only and added a font-origin preconnect. Zenith J1 retained all five observed tour styles; homepage hero, forms, project links and chatbot open/close verified. Mobile payload 8,562 → 8,487 KiB and estimated unused CSS 2,249 → 2,177 KiB. Desktop performance 43 → 55; mobile 49 → 40; mobile layout shift worsened, desktop improved. SEO and accessibility 100 on both. No field data, cache migration or ranking claim. [Verified implementation details and source reports](evidence/homepage-asset-isolation-2026-12-17.md).
+
+![Derived Lighthouse comparison, not a screenshot](evidence/homepage-asset-isolation-2026-12-17.svg)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
