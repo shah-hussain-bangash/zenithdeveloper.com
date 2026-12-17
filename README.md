@@ -98,6 +98,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Performance and backup retest (17 December 2026):** New Lighthouse mobile 31 / LCP 26.5s / CLS .939; desktop 35 / 4.5s / 1.124, SEO 92 both. Exact uncrawlable catalogue modal anchor identified. UpdraftPlus inventory/rescan 89 backups; newest database-only 16 Dec, newest full-component set 21 Sep; no current recoverable full archive confirmed. Cache unchanged. [Public report links and detailed diagnostics](evidence/performance-and-backup-retest-2026-12-17.md).
 
+**Homepage Lighthouse SEO 100 (17 December 2026):** Corrected non-crawlable gallery catalogue anchor with the verified default J1 PDF href. Exact whole-widget source comparison confirmed only 64 characters added; published and live verified canonical/indexing/title and three catalogue PDF destinations. New Google Lighthouse reports show SEO 92→100 on both mobile and desktop; accessibility 100, performance 31 mobile / 34 desktop, CLS .939 / 1.124. No ranking or field CWV improvement claimed. Current gallery controls remain hidden; dynamic code unchanged, modal interaction unverified. [Before/after verification and report links](evidence/homepage-catalogue-link-seo-100-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
