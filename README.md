@@ -90,6 +90,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Pooled investment and joint venture landing-page audit (16 December 2026):** Verified both public titles, descriptions, self-canonicals and index/follow directives; joint venture page has no observed H1. Pooled page body and Rank Math editing controls did not finish loading. Proposed distinct search snippets, heading structure, contextual links and content review; no production changes or Google recrawl claimed. [Audit and pending implementation](evidence/pooled-joint-venture-seo.md).
 
+**Investment landing pages implemented (17 December 2026):** Rank Math controls loaded; published Dubai-targeted metadata for pooled investment and joint venture. Pooled focus keyword added, joint venture keyword retained. Rank Math checklist improved 29→87 and 81→83 respectively; fresh live HTML verified both new snippets, self-canonicals and index/follow. Both Google indexed with HTTPS and valid breadcrumbs; pooled recrawl attempt blocked by daily quota, JV request deferred. Pooled has one H1; JV H1 pending. [Implementation verification](evidence/investment-landing-page-implementation-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
