@@ -2,7 +2,9 @@
 
 **Website:** [https://zenithdeveloper.com/](https://zenithdeveloper.com/)  
 **Assessment:** 16 December 2026 (Dubai) · **Status: Implementation in progress**  
-**Platform:** WordPress / Elementor / Rank Math SEO. Four redirect rules have been saved and browser destination navigation verified. The earlier cryptocurrency omission from XML was verified; the AI article sitemap omission was verified after a settings refresh. Independent HTTP header checks, Google recrawl and rankings remain open.
+**Platform:** WordPress / Elementor / Rank Math SEO. Four redirect rules have been saved and browser destination navigation verified. The earlier cryptocurrency omission from XML was verified; the AI article sitemap omission was verified after a settings refresh. The 17 December automated check below confirms the sampled AI article redirect. Broader redirect coverage, Google recrawl and ranking outcomes remain open.
+
+**17 December 2026 — Public technical verification:** GitHub Actions confirmed the homepage canonical and indexing directives, the robots sitemap declaration, and a three-entry post sitemap excluding the dated AI article. The dated URL returned HTTP 301 and the replacement returned HTTP 200. [Passing run](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/actions/runs/49952693967) · [Permanent result](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/blob/main/evidence/2026-12-17-two-site-github-actions.json).
 
 [Master portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Detailed technical baseline](docs/baseline-audit.md) · [Evidence register](evidence/README.md)
 
