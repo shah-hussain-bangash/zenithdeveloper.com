@@ -142,6 +142,10 @@ Five local WebP copies for four architectural images and logo, with original fal
 
 ![Derived article checklist visualization, not a screenshot](evidence/property-value-add-2026-12-17.svg)
 
+**Homepage animation stylesheet isolation (17 December 2026):** Scoped WPCode rule extended to remove unused HTMega animation CSS only on homepage. Verified live heading, canonical, direct enquiry forms, WPForms presence and chatbot opening/closing; Zenith J1 retained plugin styles. Public [mobile](https://pagespeed.web.dev/analysis/https-zenithdeveloper-com/87o9vg5kva51yg1ltxs156?form_factor=mobile) and [desktop](https://pagespeed.web.dev/analysis/https-zenithdeveloper-com/87o9vg5kva51yg1ltxs156?form_factor=desktop) lab retest: performance **40→45 mobile, 40→49 desktop**; mobile CLS 0.295→0.211, desktop CLS 0.653→0.357, payload 5,875→5,806 KiB mobile; SEO and accessibility 100 both. Mobile LCP 16.0→16.1 s, still poor. ACF CSS remained through dependencies, so ineffective dequeues were removed after the retest; no force-removal, cache migration, ranking or field-vitals claim. [Evidence and rollback](evidence/homepage-animation-css-2026-12-17.md).
+
+![Derived Lighthouse score visualization, not a screenshot](evidence/homepage-animation-css-2026-12-17.svg)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
