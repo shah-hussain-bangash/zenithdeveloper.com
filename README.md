@@ -110,6 +110,8 @@ Google Search Console confirms the homepage and joint venture landing page index
 
 **Hero performance root-cause review (17 December 2026):** Desktop Lighthouse identifies hero section (0.832) and hero copy (0.140, 0.137) as main shifted elements, Armas lazy-loaded carousel image as LCP element, resource load delay 2,870ms and transfer 260ms. Verified three hero image intrinsic sizes and missing dimensions. Editor stalled before source verification; no edit or cache change. [Detailed diagnostic](evidence/hero-lcp-cls-diagnostics-2026-12-17.md).
 
+**Homepage resource-hint implementation (17 December 2026):** Published an isolated HTML snippet through existing WPCode, conditional homepage only. Fresh public homepage DOM verified preconnect to existing image host, Manarina high-priority preload and desktop-only low-priority Armas preload; joint venture page has none. Homepage title, canonical, indexing directives, H1 and images intact. New Lighthouse mobile performance 31 / LCP 26.2s / CLS .939; desktop 35 / 4.4s / 1.262; SEO and accessibility both 100. No meaningful performance uplift established, desktop CLS worsened; render-blocking assets and layout stability remain priorities. No cache migration. [Detailed implementation, rollback and before/after report links](evidence/homepage-resource-hints-retest-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
