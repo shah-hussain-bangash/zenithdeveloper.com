@@ -158,6 +158,10 @@ Published a direct-answer opening, three contextual internal links, a due-dilige
 
 Audited all seven published WordPress posts; six initially had no Rank Math focus keyword. The legacy 2024 developer-comparison URL navigates to its established, indexable self-canonical successor. Saved a historical snippet and focus keyword on the old record, but the public successor needs distinct metadata and dated methodology; its editor timed out, so no public successor edits or ranking gains are claimed. Hosting access remains necessary to establish storage capacity and backup safety. [Audit and evidence](evidence/phase-4-post-inventory-canonical-audit-2026-12-17.md).
 
+### Phase 5: canonical developer comparison metadata — 17 December 2026
+
+Published a dated, descriptive search title and historical comparison meta description on the actual canonical developer-comparison page. Fresh public navigation verified both new fields, self-canonical, index/follow and existing 2025 H1. Elementor preview stalled before body editing; historical methodology and opening content remain pending. Hosting and cache migration deferred per owner instruction. [Live canonical page](https://zenithdeveloper.com/dubais-top-20-selected-developers/) · [Verification evidence](evidence/phase-5-canonical-developer-comparison-metadata-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
