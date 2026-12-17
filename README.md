@@ -222,6 +222,12 @@ Implemented one active exact-match Rank Math **301** rule covering /home-new/, /
 
 Published and fresh-live-verified three differentiated metadata pairs for original J1 booking, tower construction updates and floor-by-floor apartment inventory. All five J1 variants retain self-canonicals and index/follow; current detailed overview and floor plan metadata preserved. H1 audit: one overview H1, four other pages have none. Mobile fallback lists five routes but contextual links need improvement. Elementor original J1 editor timed out; new body links and headings remain unpublished. Google Search Console sitemap_index.xml shows Success, submitted and last read Dec 17 (previously last read Dec 16), still 96 discovered pages; updated discovery count and indexing remain unverified. No new redirects, claims, backlinks, cache/hosting changes or ranking uplift. [Before/after metadata, heading/link audit and reprocessing evidence](evidence/phase-20-zenith-j1-search-intent-and-sitemap-2026-12-17.md).
 
+### Phase 21: Zenith J1 semantic headings and contextual internal links — 17 December 2026
+
+Resolved all four missing J1 H1s identified in Phase 20 (4 → 0), added four direct-answer introductions and 16 contextual anchor instances, and verified one H1 per page, matching canonicals, index/follow and legible heading contrast in the live desktop browser. Scoped, reversible WordPress content filter; existing Elementor content and navigation preserved. Mobile, signed-out, raw HTTP and Google recrawl/ranking outcomes remain unverified. No hosting/cache changes or new backlinks. [Verification and rollback evidence](evidence/phase-21-j1-headings-and-contextual-links-2026-12-17.md) · [Implementation source](implementation/phase-21-j1-semantic-headings.php).
+
+![Actual live Zenith J1 heading and contextual links](evidence/screenshots/phase-21-j1-booking-2026-12-17.png)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
