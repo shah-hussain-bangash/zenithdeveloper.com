@@ -25,7 +25,9 @@
 
 Mobile total page payload fell 1,589 KiB (18.7%). Image delivery estimated opportunity fell 1,595 KiB. Desktop CLS and performance worsened in this individual lab run, despite lower transfer. No field data or ranking change claimed. Mobile render blocking remains estimated at 11,140 ms, unused CSS 2,177 KiB, unused JS 942 KiB.
 
-[Follow-up font preload Lighthouse report](https://pagespeed.web.dev/analysis/https-zenithdeveloper-com/tgep0z6bfiub6msgeg10y4?form_factor=mobile) was processing at the last check; no improvement claimed from font preloading pending completed test.
+## Font preload experiment and verified rollback
+
+[Mobile test](https://pagespeed.web.dev/analysis/https-zenithdeveloper-com/tgep0z6bfiub6msgeg10y4?form_factor=mobile) · [Desktop test](https://pagespeed.web.dev/analysis/https-zenithdeveloper-com/tgep0z6bfiub6msgeg10y4?form_factor=desktop), 10:22 Dubai: performance 40 mobile / 42 desktop, CLS 0.294 / 0.649, LCP 17.4 / 3.0 seconds; SEO and accessibility 100 each. Mobile payload 6,898 KiB, desktop 8,557 KiB. No clear benefit in this single run, and CLS worsened on both devices. Deactivated the distinct font preload snippet; admin confirmed inactive, live DOM confirms zero font preload links and retained WebP, the same H1 and two enquiry forms. Existing font origin preconnect remains from earlier phase. No post-rollback Lighthouse run yet; preceding avatar-only report is the last measured matching configuration.
 
 ![Measured mobile payload visualization (derived graphic, not screenshot)](homepage-zenbot-optimization-2026-12-17.svg)
 
