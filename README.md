@@ -94,6 +94,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Joint venture heading correction (17 December 2026):** Changed separate responsive hero heading widgets from H2 to H1 in Elementor; live HTML verified both tags, one visible at observed 943px, with mutually exclusive responsive classes. Wording, canonical, SEO title and index/follow preserved. Two H1s exist in source because of the responsive alternatives; desktop/narrow-mobile viewport retest and single-source consolidation remain pending. [Verification evidence](evidence/joint-venture-responsive-heading-2026-12-17.md).
 
+**Zenith J1 duplicate H1 resolved (17 December 2026):** Changed hidden legacy H1 to H2 in Elementor; freshly reloaded public page confirmed exactly one visible H1, preserved metadata, canonical and index/follow. Owner-designated Zenith Update project source reviewed; no volatile pricing or commercial terms changed. [Verification evidence](evidence/zenith-j1-heading-and-source-verification-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
