@@ -174,6 +174,10 @@ Audited 17 Popup Maker entries (15 enabled, two disabled). With owner approval, 
 
 Updated five enabled legacy popup bodies: Sale, Investment, Off-Plan, Pre-Launch and Quality. Removed or qualified outdated pricing/discount, blanket guarantee, deposit-security and resale claims with project-specific written-terms language. Verified each saved WordPress record (five “Popup updated.” confirmations). Across Phases 7–8, nine offer/guarantee bodies revised; only the earlier four have public-DOM verification. No popup triggers, forms, cache settings, redirects or hosting changed. Remaining work: fresh public popup verification, historic project details, and query-level landing-page consolidation assessment. No new ranking, indexing or backlink results claimed. [Phase 8 evidence](evidence/phase-8-remaining-offer-popup-remediation-2026-12-17.md).
 
+### Phase 9: Dubai South keyword cannibalization and seven-page decision audit — 17 December 2026
+
+Restored Search Console access and compared all seven URLs. Three-month GSC page totals: 29 clicks and 6,328 impressions (15 Sep–14 Dec); developer guide leads with 20 clicks, investment properties has 1,580 impressions. Exact-page query reports (16 Sep–15 Dec) show shared developer and investment queries. Fresh public browser DOM verified seven self-canonicals and index/follow; one thin project page has just 1,090 visible text characters including navigation. GSC Links reports show 95/96 internal references to the two developer guides; only the broad Dubai investment page is listed among external targets (one link from one site). Proposed three retained, rewritten pillars and four conditional redirect candidates; no production redirects or content changes made. Individual Google URL Inspection and full-cluster review remain pending. [Verified audit and URL decision map](evidence/phase-9-dubai-south-keyword-cannibalization-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
