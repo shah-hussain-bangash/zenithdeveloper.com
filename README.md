@@ -112,6 +112,10 @@ Google Search Console confirms the homepage and joint venture landing page index
 
 **Homepage resource-hint implementation (17 December 2026):** Published an isolated HTML snippet through existing WPCode, conditional homepage only. Fresh public homepage DOM verified preconnect to existing image host, Manarina high-priority preload and desktop-only low-priority Armas preload; joint venture page has none. Homepage title, canonical, indexing directives, H1 and images intact. New Lighthouse mobile performance 31 / LCP 26.2s / CLS .939; desktop 35 / 4.4s / 1.262; SEO and accessibility both 100. No meaningful performance uplift established, desktop CLS worsened; render-blocking assets and layout stability remain priorities. No cache migration. [Detailed implementation, rollback and before/after report links](evidence/homepage-resource-hints-retest-2026-12-17.md).
 
+**Hero layout stabilization (17 December 2026):** Published a homepage-only early CSS reservation for existing responsive hero heights via separate WPCode snippet. Desktop final geometry unchanged; fresh homepage contains exact CSS and JV page does not. Independent Lighthouse lab retest mobile performance **31→49**, desktop **35→43**; CLS **.939→.157 mobile** and **1.262→.511 desktop**; LCP 26.2→17.7s and 4.4→3.1s respectively. SEO and accessibility 100 each. Single lab-run comparison, field data unavailable; no causal or ranking claim. Direct post-change mobile geometry check could not be verified. WPVR script-control allowlist and cache migration deferred. [Exact implementation, rollback and public reports](evidence/homepage-hero-layout-reservation-2026-12-17.md).
+
+![Measured before-after hero layout results, derived graphic not a screenshot](evidence/hero-layout-reservation-results-2026-12-17.svg)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
