@@ -30,6 +30,14 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 ![Actual historical indexing report crop](evidence/screenshots/gsc-indexing-2026-12-16.jpg)
 
+## Verified search and generative AI visibility (17 December 2026)
+
+Google Search Console confirms the homepage and joint venture landing page indexed; homepage last crawled 17 Dec, self-canonical selected by Google. Google Search generative AI features (Beta) reports **10,435 impressions and 102 clicks** (16 Sep–15 Dec). All-submitted historical coverage is **90 of 97 (92.8%)**, with seven excluded; all-known 109 indexed / 117 excluded (14 Dec). The coverage ratio is not an overall SEO score. The legacy /main/ currently navigates to the homepage. No new ranking improvement, content publication or backlink is claimed.
+
+![Sanitized visualization of measured Google search and AI feature data, not a screenshot](evidence/google-search-geo-baseline-2026-12-17.svg)
+
+[Verified Google Search and GEO monitoring report, seven submitted examples and actions](evidence/google-search-and-geo-verification-2026-12-17.md)
+
 ## Published improvements
 
 **16 December 2026:** replaced an obsolete 410 rule with a 301 permanent redirect from the legacy investment-risk article to its current equivalent. The browser reached the intended guide; raw HTTP headers still require independent testing.
