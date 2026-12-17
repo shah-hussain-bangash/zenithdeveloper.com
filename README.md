@@ -246,6 +246,14 @@ Three existing investment guides were differentiated by intent; nine text sectio
 
 ![Live article evidence: hypothetical downside yield](evidence/screenshots/phase-24-dubai-south-downside-yield-2026-12-17.png)
 
+## Phase 25 — Legacy investment guides and sitemap verification (17 December 2026)
+
+Two established investment guides rewritten: 14 targeted content sections, two duplicate H1 corrections, nine internal and two official-source link placements. Both existing canonicals and index directives preserved. Desktop 1440px and mobile 390px verification completed. Google Search Console sitemap index processed successfully (96 discovered pages, not necessarily indexed). No rankings or recrawl outcomes claimed. [Phase report](evidence/phase-25-legacy-investment-guides-2026-12-17.md) · [Verification data](evidence/phase-25-responsive-verification-2026-12-17.json) · [Implementation](implementation/phase-25-legacy-investment-guides.php).
+
+![Live investment risk guidance](evidence/screenshots/phase-25-investment-risk-guide-2026-12-17.png)
+
+![Search Console sitemap verification](evidence/screenshots/phase-25-gsc-sitemap-success-2026-12-17.png)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
