@@ -240,6 +240,12 @@ Audited seven overlapping developer/investment pages, preserving all indexed URL
 
 ![Actual public investment guide answer and yield calculation](evidence/screenshots/phase-23-dubai-south-investment-answer-2026-12-17.png)
 
+## Phase 24 — Investment content differentiation (17 December 2026)
+
+Three existing investment guides were differentiated by intent; nine text sections and matching H2/contents entries were rewritten, with 13 internal link placements and eight official-source reference placements. Existing canonicals and index directives remained unchanged. All nine sections verified at 1440px and 390px. No new rankings or indexing outcomes claimed. [Phase report](evidence/phase-24-investment-editorial-depth-2026-12-17.md) · [Responsive verification](evidence/phase-24-editorial-responsive-verification-2026-12-17.json) · [Reversible implementation](implementation/phase-24-investment-editorial-depth.php)
+
+![Live article evidence: hypothetical downside yield](evidence/screenshots/phase-24-dubai-south-downside-yield-2026-12-17.png)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
