@@ -146,6 +146,8 @@ Five local WebP copies for four architectural images and logo, with original fal
 
 ![Derived Lighthouse score visualization, not a screenshot](evidence/homepage-animation-css-2026-12-17.svg)
 
+**Phase 1 recovery-gate diagnosis (17 December 2026):** Read-only UpdraftPlus verification found 89 backup sets occupying 9.8 GB, latest database-only backup 16 December and latest full-component set 21 September. Both schedules are daily but **all five file-inclusion options are unchecked**. This explains the database-only scheduled inventory; historical backup failure logs were not independently verified. No configuration change, deletion, backup completion, cache migration or ranking/performance result claimed. Owner decision pending on one-time full WordPress backup versus hosting-level full snapshot. [Diagnostic evidence](evidence/phase-1-backup-configuration-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
