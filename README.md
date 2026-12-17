@@ -100,6 +100,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Homepage Lighthouse SEO 100 (17 December 2026):** Corrected non-crawlable gallery catalogue anchor with the verified default J1 PDF href. Exact whole-widget source comparison confirmed only 64 characters added; published and live verified canonical/indexing/title and three catalogue PDF destinations. New Google Lighthouse reports show SEO 92→100 on both mobile and desktop; accessibility 100, performance 31 mobile / 34 desktop, CLS .939 / 1.124. No ranking or field CWV improvement claimed. Current gallery controls remain hidden; dynamic code unchanged, modal interaction unverified. [Before/after verification and report links](evidence/homepage-catalogue-link-seo-100-2026-12-17.md).
 
+**Hero performance root-cause review (17 December 2026):** Desktop Lighthouse identifies hero section (0.832) and hero copy (0.140, 0.137) as main shifted elements, Armas lazy-loaded carousel image as LCP element, resource load delay 2,870ms and transfer 260ms. Verified three hero image intrinsic sizes and missing dimensions. Editor stalled before source verification; no edit or cache change. [Detailed diagnostic](evidence/hero-lcp-cls-diagnostics-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
