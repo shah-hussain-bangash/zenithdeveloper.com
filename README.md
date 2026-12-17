@@ -234,6 +234,12 @@ Audited seven sitemap-listed priority pages; published four scoped repairs. Arma
 
 ![Actual new Armas virtual-tour heading and contextual link](evidence/screenshots/phase-22-armas-virtual-tour-2026-12-17.png)
 
+### Phase 23: Dubai investment pillar differentiation and AEO/GEO — 17 December 2026
+
+Audited seven overlapping developer/investment pages, preserving all indexed URL records. Rewrote the first existing article widget, H1, question-led H2 and corresponding table-of-contents label on three retained pillars (Dubai South developer selection, Dubai South property economics and citywide project comparison). Added nine contextual internal anchor instances and three DLD source links; illustrated 8% gross → 6.4% operating yield on purchase price before other costs using clearly hypothetical inputs. Three self-canonicals, index/follow, one visible H1, four links per answer and no horizontal overflow verified at 1440px and 390px. Existing form elements present; no submission test. Four alternative URLs retained for review; other legacy claims/text remain to review. No new redirects, sitemap, hosting/cache changes or ranking claims. Qualitative readiness estimate 82/100 (80–85 range), not official Google score. [Verification and rollback report](evidence/phase-23-investment-pillar-aeo-geo-2026-12-17.md) · [Desktop/mobile DOM evidence](evidence/phase-23-pillar-responsive-verification-2026-12-17.json) · [Implementation source](implementation/phase-23-dubai-investment-pillar-introductions.php).
+
+![Actual public investment guide answer and yield calculation](evidence/screenshots/phase-23-dubai-south-investment-answer-2026-12-17.png)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
