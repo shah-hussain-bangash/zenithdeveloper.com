@@ -134,6 +134,10 @@ Five local WebP copies for four architectural images and logo, with original fal
 
 ![Derived mobile payload comparison, not a screenshot](evidence/homepage-architectural-images-css-2026-12-17.svg)
 
+**Off-plan buyer due diligence article (17 December 2026):** Published new SEO metadata, focus keyword, factual direct-answer introduction, five-point buyer checklist, official DLD reference and contextual Zenith J1 link. Rank Math article checklist rose from **26/100 to 78/100** at the metadata stage. Verified live canonical, index/follow and preservation of all five existing video embeds. Google URL Inspection now confirms the [retained guide](https://zenithdeveloper.com/2024/03/how-can-we-ensure-that-an-off-plan-project-meets-the-clients-expectations-2/) is indexed (previously not indexed in repair 05). Today’s revision recrawl, ranking movement and refreshed sitemap coverage are not confirmed. [Implementation evidence](evidence/off-plan-buyer-checklist-2026-12-17.md).
+
+![Derived article checklist score visualization, not a screenshot](evidence/off-plan-buyer-checklist-2026-12-17.svg)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
