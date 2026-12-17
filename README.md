@@ -92,6 +92,8 @@ Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
 
 **Investment landing pages implemented (17 December 2026):** Rank Math controls loaded; published Dubai-targeted metadata for pooled investment and joint venture. Pooled focus keyword added, joint venture keyword retained. Rank Math checklist improved 29→87 and 81→83 respectively; fresh live HTML verified both new snippets, self-canonicals and index/follow. Both Google indexed with HTTPS and valid breadcrumbs; pooled recrawl attempt blocked by daily quota, JV request deferred. Pooled has one H1; JV H1 pending. [Implementation verification](evidence/investment-landing-page-implementation-2026-12-17.md).
 
+**Joint venture heading correction (17 December 2026):** Changed separate responsive hero heading widgets from H2 to H1 in Elementor; live HTML verified both tags, one visible at observed 943px, with mutually exclusive responsive classes. Wording, canonical, SEO title and index/follow preserved. Two H1s exist in source because of the responsive alternatives; desktop/narrow-mobile viewport retest and single-source consolidation remain pending. [Verification evidence](evidence/joint-venture-responsive-heading-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
