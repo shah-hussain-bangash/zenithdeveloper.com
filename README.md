@@ -128,6 +128,12 @@ Converted the oversized 1265 × 1243 PNG to a 128 × 126 WebP, retained original
 
 ![Derived payload comparison, not a screenshot](evidence/homepage-zenbot-optimization-2026-12-17.svg)
 
+## Architectural images and CSS isolation (17 December 2026, 10:32 Dubai)
+
+Five local WebP copies for four architectural images and logo, with original fallback and matched image preloads, verified live. Removed two unused HTMega styles only on homepage; project J1 styles remained present. Total mobile payload **6,898 → 5,875 KiB (−14.8%)**, desktop **8,558 → 6,768 KiB (−20.9%)**; mobile estimated image delivery opportunity **871 → 192 KiB**, unused CSS **2,177 → 1,823 KiB**. Mobile LCP 17.4→16.0s; desktop LCP 3.0→3.5s and CLS .511→.653, mobile performance 43→40 and desktop 43→40. SEO/accessibility 100 both. Individual lab tests only, no field data or rank claim. Current full backup unverified and cache unchanged. [Detailed evidence and public reports](evidence/homepage-architectural-images-css-2026-12-17.md).
+
+![Derived mobile payload comparison, not a screenshot](evidence/homepage-architectural-images-css-2026-12-17.svg)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
