@@ -262,6 +262,8 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 ![Sanitized query-overlap evidence](evidence/screenshots/phase-26-gsc-investment-query-overlap-2026-12-17.png)
 
+**Phase 27 — High-impression business guide (17 December 2026):** Reworked 23 live content sections, H2 and contents labels; updated title and description; added six internal link placements, five government-reference placements and worked break-even examples. Baseline: 24 clicks / 8,585 impressions / 0.3% CTR / position 18.5; desktop/mobile verified. URL already indexed, Google accepted priority crawl request. No ranking uplift claimed; hosting/cache unchanged. [Report and screenshots](evidence/phase-27-business-guide-ctr-2026-12-17.md) · [Verification JSON](evidence/phase-27-business-guide-verification-2026-12-17.json) · [Implementation source](implementation/phase-27-business-guide-ctr.php).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
