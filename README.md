@@ -122,6 +122,12 @@ Scoped WPCode optimization removed three WPVR-specific stylesheet links on the h
 
 ![Derived Lighthouse comparison, not a screenshot](evidence/homepage-asset-isolation-2026-12-17.svg)
 
+## Zenbot WebP optimization and font experiment (17 December 2026, 10:20 Dubai)
+
+Converted the oversized 1265 × 1243 PNG to a 128 × 126 WebP, retained original fallback; verified live [WebP](https://zenithdeveloper.com/wp-content/uploads/zenbot-headset-128.webp), same display attributes and chatbot opening/closing. Mobile payload **8,487 → 6,898 KiB (−18.7%)**, image delivery opportunity **2,466 → 871 KiB**; mobile performance 40→43 and CLS .295→.242, desktop performance 55→43 and CLS .210→.511, LCP unchanged, SEO and accessibility 100 both. Tested two hero font preloads; no clear benefit, both CLS results worsened, so deactivated and verified removal. WebP remains active. No current complete backup verified; cache unchanged. [Measured results and rollback](evidence/homepage-zenbot-optimization-2026-12-17.md).
+
+![Derived payload comparison, not a screenshot](evidence/homepage-zenbot-optimization-2026-12-17.svg)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
