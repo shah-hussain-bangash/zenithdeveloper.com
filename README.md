@@ -170,6 +170,10 @@ Published a historical-scope direct answer, semantic H2, qualified partnership w
 
 Audited 17 Popup Maker entries (15 enabled, two disabled). With owner approval, replaced fixed rental-yield, buyback, internal-investor and master-investor promises with project-specific written-terms wording. Verified four revised popup bodies in live contact page DOM; existing records and settings preserved. Reviewed seven related landing pages for repetitive content, similar keyword intent and unsupported claims; search-query performance and canonical/backlink audit needed before consolidation. No new rankings or backlinks claimed; hosting remains deferred. [Verification evidence](evidence/phase-7-popup-claims-and-landing-clusters-2026-12-17.md).
 
+### Phase 8: remaining guarantee and investment-offer popup remediation — 17 December 2026
+
+Updated five enabled legacy popup bodies: Sale, Investment, Off-Plan, Pre-Launch and Quality. Removed or qualified outdated pricing/discount, blanket guarantee, deposit-security and resale claims with project-specific written-terms language. Verified each saved WordPress record (five “Popup updated.” confirmations). Across Phases 7–8, nine offer/guarantee bodies revised; only the earlier four have public-DOM verification. No popup triggers, forms, cache settings, redirects or hosting changed. Remaining work: fresh public popup verification, historic project details, and query-level landing-page consolidation assessment. No new ranking, indexing or backlink results claimed. [Phase 8 evidence](evidence/phase-8-remaining-offer-popup-remediation-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
