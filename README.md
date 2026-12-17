@@ -228,6 +228,12 @@ Resolved all four missing J1 H1s identified in Phase 20 (4 → 0), added four di
 
 ![Actual live Zenith J1 heading and contextual links](evidence/screenshots/phase-21-j1-booking-2026-12-17.png)
 
+### Phase 22: Project and investment heading hierarchy — 17 December 2026
+
+Audited seven sitemap-listed priority pages; published four scoped repairs. Armas virtual tour H1 0 → 1 with contextual overview link; Armas and Manarina 2 → 1; investment opportunities 3 → 2 (one visible H1 at both responsive breakpoints, desktop section demoted to H2). Corrected unverified hero guarantee wording to neutral project-specific investment wording. Joint venture retained two device-specific alternate headings (one visible per breakpoint); projects and pooled investment unchanged. All four repaired pages verified at 1440px and 390px, self-canonical, index/follow, no overall horizontal overflow; existing tour element retained. Reversible WordPress snippet. Signed-out, raw HTTP, recrawl and ranking results remain unverified; no hosting/cache, new backlink or sitemap changes. [Live verification](evidence/phase-22-project-investment-headings-2026-12-17.md) · [Responsive audit JSON](evidence/phase-22-heading-responsive-verification-2026-12-17.json) · [Implementation source](implementation/phase-22-project-investment-heading-hierarchy.php).
+
+![Actual new Armas virtual-tour heading and contextual link](evidence/screenshots/phase-22-armas-virtual-tour-2026-12-17.png)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.

@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-17",
+  "method": "Signed-in browser DOM; 1440 and 390 CSS px",
+  "desktop": [
+    {
+      "canonical": "https://zenithdeveloper.com/property-investment-opportunities-in-dubai/",
+      "docWidth": 1425,
+      "h1": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "rect": {
+            "height": 84,
+            "width": 570
+          },
+          "text": "Dubai Property Investment Opportunities",
+          "visible": true
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "rect": {
+            "height": 0,
+            "width": 0
+          },
+          "text": "Dubai Property Investment Opportunities",
+          "visible": false
+        }
+      ],
+      "h2": [
+        {
+          "text": "Explore project-specific investment options",
+          "visible": true
+        },
+        {
+          "text": "Zenith Offers",
+          "visible": true
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "tour": false,
+      "url": "https://zenithdeveloper.com/property-investment-opportunities-in-dubai/",
+      "width": 1440
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/armas-zenith-virtual-tour/",
+      "docWidth": 1425,
+      "h1": [
+        {
+          "color": "rgb(32, 32, 32)",
+          "rect": {
+            "height": 43.75,
+            "width": 1080
+          },
+          "text": "Armas by Zenith Virtual Tour",
+          "visible": true
+        }
+      ],
+      "h2": [],
+      "intro": "Armas By Zenith Virtual Tour\n\nExplore the interactive virtual tour of Armas and view the project overview.",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "tour": true,
+      "url": "https://zenithdeveloper.com/armas-zenith-virtual-tour/",
+      "width": 1440
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/zenith-armas/",
+      "docWidth": 1425,
+      "h1": [
+        {
+          "color": "rgb(243, 237, 227)",
+          "rect": {
+            "height": 97.1875,
+            "width": 576
+          },
+          "text": "Armas",
+          "visible": true
+        }
+      ],
+      "h2": [
+        {
+          "text": "ZENITH Armas",
+          "visible": false
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "tour": false,
+      "url": "https://zenithdeveloper.com/zenith-armas/",
+      "width": 1440
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/manarina/",
+      "docWidth": 1425,
+      "h1": [
+        {
+          "color": "rgb(243, 237, 227)",
+          "rect": {
+            "height": 97.1875,
+            "width": 576
+          },
+          "text": "Manarina",
+          "visible": true
+        }
+      ],
+      "h2": [
+        {
+          "text": "MANARINA",
+          "visible": false
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "tour": false,
+      "url": "https://zenithdeveloper.com/manarina/",
+      "width": 1440
+    }
+  ],
+  "mobile": [
+    {
+      "canonical": "https://zenithdeveloper.com/manarina/",
+      "docWidth": 375,
+      "h1": [
+        {
+          "color": "rgb(243, 237, 227)",
+          "rect": {
+            "height": 62.625,
+            "width": 339
+          },
+          "text": "Manarina",
+          "visible": true
+        }
+      ],
+      "h2": [
+        {
+          "text": "MANARINA",
+          "visible": false
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "tour": false,
+      "url": "https://zenithdeveloper.com/manarina/",
+      "width": 390
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/zenith-armas/",
+      "docWidth": 375,
+      "h1": [
+        {
+          "color": "rgb(243, 237, 227)",
+          "rect": {
+            "height": 62.625,
+            "width": 339
+          },
+          "text": "Armas",
+          "visible": true
+        }
+      ],
+      "h2": [
+        {
+          "text": "ZENITH Armas",
+          "visible": false
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "tour": false,
+      "url": "https://zenithdeveloper.com/zenith-armas/",
+      "width": 390
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/armas-zenith-virtual-tour/",
+      "docWidth": 390,
+      "h1": [
+        {
+          "color": "rgb(32, 32, 32)",
+          "rect": {
+            "height": 30,
+            "width": 350
+          },
+          "text": "Armas by Zenith Virtual Tour",
+          "visible": true
+        }
+      ],
+      "h2": [],
+      "intro": "Armas By Zenith Virtual Tour\n\nExplore the interactive virtual tour of Armas and view the project overview.",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "tour": true,
+      "url": "https://zenithdeveloper.com/armas-zenith-virtual-tour/",
+      "width": 390
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/property-investment-opportunities-in-dubai/",
+      "docWidth": 375,
+      "h1": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "rect": {
+            "height": 0,
+            "width": 0
+          },
+          "text": "Dubai Property Investment Opportunities",
+          "visible": false
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "rect": {
+            "height": 60,
+            "width": 360
+          },
+          "text": "Dubai Property Investment Opportunities",
+          "visible": true
+        }
+      ],
+      "h2": [
+        {
+          "text": "Explore project-specific investment options",
+          "visible": false
+        },
+        {
+          "text": "Zenith Offers",
+          "visible": false
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "tour": false,
+      "url": "https://zenithdeveloper.com/property-investment-opportunities-in-dubai/",
+      "width": 390
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/joint-venture-partnership/",
+      "docWidth": 375,
+      "h1": [
+        {
+          "color": "rgb(255, 255, 255)",
+          "rect": {
+            "height": 0,
+            "width": 0
+          },
+          "text": "Joint venture & Partnership",
+          "visible": false
+        },
+        {
+          "color": "rgb(255, 255, 255)",
+          "rect": {
+            "height": 76,
+            "width": 306
+          },
+          "text": "Joint venture & Partnership",
+          "visible": true
+        }
+      ],
+      "h2": [],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "tour": false,
+      "url": "https://zenithdeveloper.com/joint-venture-partnership/",
+      "width": 390
+    }
+  ]
+}
