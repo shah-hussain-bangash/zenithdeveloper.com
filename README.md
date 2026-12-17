@@ -254,6 +254,14 @@ Two established investment guides rewritten: 14 targeted content sections, two d
 
 ![Search Console sitemap verification](evidence/screenshots/phase-25-gsc-sitemap-success-2026-12-17.png)
 
+## Phase 26 — Search-intent differentiation and CTR baseline (17 December 2026)
+
+Three existing investment-opportunity pages differentiated: 15 targeted widgets, 12 H2 and contents-label pairs, 14 internal and four DLD source link placements. Search Console Web baseline (16 Sep–15 Dec): 966 clicks / 98,550 impressions / 1% displayed CTR / average position 20.7. Shared query-family report: broad guide 1 click and 2,988 impressions; buyer guide 0 clicks and 784 impressions. Both retained and differentiated rather than redirected. Desktop/mobile checks verified; no post-edit ranking gains claimed. [Report](evidence/phase-26-investment-opportunity-intent-2026-12-17.md) · [Search and responsive data](evidence/phase-26-search-and-responsive-verification-2026-12-17.json) · [Implementation](implementation/phase-26-investment-opportunity-intent.php).
+
+![Live asset comparison](evidence/screenshots/phase-26-live-asset-comparison-2026-12-17.png)
+
+![Sanitized query-overlap evidence](evidence/screenshots/phase-26-gsc-investment-query-overlap-2026-12-17.png)
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
