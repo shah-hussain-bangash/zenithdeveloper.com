@@ -166,6 +166,10 @@ Published a dated, descriptive search title and historical comparison meta descr
 
 Published a historical-scope direct answer, semantic H2, qualified partnership wording and two contextual links on the canonical developer comparison. Fresh public DOM verified the revised text, links, existing title, canonical, index/follow and retained developer entries. Public business/contact audit confirmed head office and main telephone consistency; separate tower and sales agency listings do not establish a developer-owned Google Business Profile. Newly observed legacy popup claims require further review. No new backlinks or Google ranking outcomes claimed. [Evidence and findings](evidence/phase-6-comparison-content-local-seo-2026-12-17.md).
 
+### Phase 7: legacy investment popup wording and keyword clusters — 17 December 2026
+
+Audited 17 Popup Maker entries (15 enabled, two disabled). With owner approval, replaced fixed rental-yield, buyback, internal-investor and master-investor promises with project-specific written-terms wording. Verified four revised popup bodies in live contact page DOM; existing records and settings preserved. Reviewed seven related landing pages for repetitive content, similar keyword intent and unsupported claims; search-query performance and canonical/backlink audit needed before consolidation. No new rankings or backlinks claimed; hosting remains deferred. [Verification evidence](evidence/phase-7-popup-claims-and-landing-clusters-2026-12-17.md).
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
