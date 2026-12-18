@@ -10,11 +10,13 @@
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 17 December 2026 (Phase 37)
+## Current SEO readiness — 18 December 2026 (Phase 50)
 
-![Zenith Developer complete SEO readiness scorecard: estimated 84% readiness, category scores and target percentages](evidence/seo-readiness-scorecard-2026-12-17.svg)
+![Zenith Developer complete SEO readiness scorecard: estimated 85% readiness, nine category scores and targets, verification scope and pending checks](evidence/seo-readiness-scorecard-2026-12-18.svg)
 
-**Estimated overall readiness: 84% (81–87% range).** This is an editorial implementation-readiness estimate, not a measured Google or Lighthouse score. Structured data, local SEO and Core Web Vitals require further verification. [Open full-size scorecard](evidence/seo-readiness-scorecard-2026-12-17.svg).
+**Estimated overall readiness: 85% (81–88% judgmental range).** Rounded equal-weight mean of nine editorial category estimates (85.22% before rounding), not a measured Google or Lighthouse score. Earlier 84% was qualitative, not a directly comparable measured score. Fresh sample: 13/13 signed-in pages passed basic metadata/H1/canonical/directive checks, 7/7 investment article markup aligned, 134/134 TOC targets present, 86 current XML URL entries; current anonymous rendering, mobile/CWV, formal sitewide schema and local profile validation remain pending. No measured ranking or AI visibility increase claimed.
+
+[Full-size current scorecard](evidence/seo-readiness-scorecard-2026-12-18.svg) · [Phase 50 reassessment](evidence/phase-50-seo-reassessment-2026-12-18.md) · [Public verification sample](evidence/phase-50-public-verification-2026-12-18.json) · [Historical Phase 37 scorecard](evidence/seo-readiness-scorecard-2026-12-17.svg).
 
 ## Search Console baseline
 
@@ -299,7 +301,9 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 49 (18 December):** partnership guide rewritten across 25 legacy sections; 25 H2s, corresponding contents labels and anchor targets verified; five internal and four government/regulator reference links added; hypothetical financial example and risk-aware governance, funding and exit guidance; existing Article and breadcrumb schema retained. [Verification](evidence/phase-49-partnership-guide-verification-2026-12-18.md) · [Implementation](implementation/phase-49-partnership-guide.php).
 
-No new ranking or Google indexing outcomes claimed. Existing readiness scorecard remains a provisional estimate as of Phase 37; mobile, signed-out and further search outcome checks remain open.
+- **Phase 50 (18 December):** fresh 13-page signed-in sample, seven matching investment Article schemas, 134 intact TOC anchor targets, two sitemap children and 86 XML locations; editorial readiness recalculated as 85% (81–88%). [Report](evidence/phase-50-seo-reassessment-2026-12-18.md) · [Verification JSON](evidence/phase-50-public-verification-2026-12-18.json). No new authenticated metrics published.
+
+No new ranking or Google indexing outcomes claimed. The current Phase 50 estimate remains provisional; mobile, current signed-out HTML and further search outcome checks remain open.
 
 ## Critical findings
 
