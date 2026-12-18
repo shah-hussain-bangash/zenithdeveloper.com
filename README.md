@@ -305,6 +305,8 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 51 (18 December):** independent public HTML parity workflow: 11/12 requests matched all checks, seven investment pages passed, homepage H1 wording discrepancy remains; all eight titles, canonicals and meta descriptions matched. [Verification](evidence/phase-51-public-seo-parity-verification-2026-12-18.md) · [JSON](evidence/phase-51-public-seo-parity-2026-12-18.json) · [Workflow run](https://github.com/shah-hussain-bangash/zenithdeveloper.com/actions/runs/50244334097).
 
+- **Phase 52 (18 December):** fresh homepage editor-session DOM confirmed the expected single H1 and WordPress publication status; Phase 51 anonymous HTML contained different H1 wording. SEO title, description and canonical match. Cause not established; homepage-only cache invalidation awaiting approval. [Diagnosis and remediation gate](evidence/phase-52-homepage-parity-diagnosis-2026-12-18.md).
+
 No new ranking or Google indexing outcomes claimed. The current Phase 50 estimate remains provisional; homepage parity, sitewide signed-out HTML, mobile and further search outcome checks remain open.
 
 ## Critical findings
