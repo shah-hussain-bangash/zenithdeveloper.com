@@ -1,12 +1,59 @@
-# SEO-001 | Zenith Developer
+# Zenith Developer | Organic Search Growth & Technical SEO Case Study
 
 **Website:** [https://zenithdeveloper.com/](https://zenithdeveloper.com/)  
-**Assessment:** 16 December 2026 (Dubai) · **Status: Implementation in progress**  
+**Initial assessment:** 16 December 2026 (Dubai) · **Portfolio update:** 18 December 2026 · **Status: Implementation in progress**  
 **Platform:** WordPress / Elementor / Rank Math SEO. Four redirect rules have been saved and browser destination navigation verified. The earlier cryptocurrency omission from XML was verified; the AI article sitemap omission was verified after a settings refresh. The 17 December automated check below confirms the sampled AI article redirect. Broader redirect coverage, Google recrawl and ranking outcomes remain open.
 
 **17 December 2026 — Public technical verification:** GitHub Actions confirmed the homepage canonical and indexing directives, the robots sitemap declaration, and a three-entry post sitemap excluding the dated AI article. The dated URL returned HTTP 301 and the replacement returned HTTP 200. [Passing run](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/actions/runs/49952693967) · [Permanent result](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/blob/main/evidence/2026-12-17-two-site-github-actions.json).
 
 [Master portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Detailed technical baseline](docs/baseline-audit.md) · [Evidence register](evidence/README.md)
+
+## Organic traffic growth — baseline, actions and measured impact
+
+**Business challenge:** a large website does not automatically generate qualified organic traffic. Search demand, index coverage, keyword intent, ranking visibility, snippet appeal and conversion experience must work together. This case study documents the move from technical SEO remediation to measurable search acquisition.
+
+![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
+
+### Before vs. after: performance measurement
+
+| KPI | Historical baseline (15 Sep–14 Dec 2026) | Post-change measurement |
+|---|---:|---|
+| Google organic search clicks | 968 | Pending |
+| Search impressions | 98,155 | Pending |
+| Search CTR | 1.0% | Pending |
+| Average position | 20.6 | Pending |
+| Organic sessions and qualified enquiries | Not verified | Requires GA4 and lead-event validation |
+
+Source: [approved actual Search Console performance screenshot](evidence/screenshots/gsc-performance-2026-12-16.jpg). Historical baseline is contextual, **not** a matched-period comparator. The matched 28-day pre-change diagnostic has been performed; its detailed figures are retained privately here. Use equivalent 28-day periods with the same Web search filters to measure change. The first proposed post-release observation window is 19 Dec 2026–15 Jan 2027, subject to deployment timing, recrawl, reporting completeness and seasonality. Search Console clicks are not unique visitors, sessions, page views or leads. Google live inspection is a technical validation, not proof of an indexed update, higher rank or growth.
+
+### How the traffic growth problem is being addressed
+
+![SEO growth operating model from Search Console diagnosis through validation and outcome measurement](evidence/organic-growth-operating-model-2026-12-18.svg)
+
+| Growth lever | Action / verification | Evidence |
+|---|---|---|
+| Indexability and duplication | Test redirects, align sitemap entries and inspect retained pages | [Automated technical test](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/actions/runs/49952693967) · [Phase 67 indexing review](evidence/phase-67-sitemap-indexing-and-ai-review-2026-12-18.md) |
+| Content intent and answer quality | Off-plan guide: 17 sections and contents anchors; five promotional wording corrections | [Phase 69 editorial QA](evidence/phase-69-off-plan-developer-editorial-verification-2026-12-18.md) |
+| Discoverability and user experience | Aligned Article description; 5/5 widths and 17/17 anchors passed | [Phase 70 schema and responsive checks](evidence/phase-70-off-plan-schema-responsive-verification-2026-12-18.md) |
+| Search intent and competing pages | Linked historical developer review to current comparison; improved shortlist, navigation and risk wording | [Phase 71 traffic growth implementation](evidence/phase-71-traffic-growth-developer-intent-2026-12-18.md) |
+| Google live verification | Both revised guides available to Google's live test with updated content and Article schema | [Phase 72 approved live tests](evidence/phase-72-approved-google-live-tests-2026-12-18.md) |
+| Ranking, CTR and conversion uplift | Monitor matched windows and GA4 lead events; no uplift yet independently established | Pending |
+
+### Actual proof and verification assets
+
+[Search Console performance evidence](evidence/screenshots/gsc-performance-2026-12-16.jpg) · [Historical indexing evidence](evidence/screenshots/gsc-indexing-2026-12-16.jpg) · [Live homepage evidence](evidence/screenshots/live-homepage-2026-12-16.jpg) · [SEO readiness scorecard](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg) · [Evidence register](evidence/README.md).
+
+### Next traffic growth priorities
+
+1. Map high-impression, low-CTR queries to their ranking URLs; prioritize near-first-page opportunities by intent and attainable click upside.
+2. Improve page-specific titles, descriptions, main content and relevant internal links; avoid competing pages and unsupported claims.
+3. Recheck anonymous delivery, canonical/indexability and Google live-test status; track actual recrawl and indexing.
+4. Compare equivalent 28-day performance windows, separating brand/non-brand and device trends where data allows. Calculate click and impression changes, CTR percentage-point change and position movement.
+5. Validate organic sessions, meaningful enquiry events and qualified leads in GA4/CRM before making commercial impact claims. Pursue independent editorial backlinks and Core Web Vitals remediation when recovery and access prerequisites are satisfied.
+
+### Senior SEO and growth competencies demonstrated
+
+Technical SEO and WordPress delivery · search analytics diagnosis · query-to-page strategy · content and AEO/GEO optimization · structured data and responsive QA · change control · automated verification · KPI design and transparent business-impact reporting.
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
