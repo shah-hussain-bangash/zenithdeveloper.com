@@ -14,6 +14,14 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
+### Latest live SEO implementation — Phase 74 (18 December 2026)
+
+Two overlapping interior-design pages received distinct Rank Math titles and meta descriptions: concept inspiration vs. service selection. Both updated titles and descriptions were verified in freshly reloaded signed-in live HTML; both self-canonical URLs and index/follow remained intact. This is implementation evidence, not proof of CTR uplift or fully resolved keyword cannibalization.
+
+![Before and after observed search snippets for two interior-design articles](evidence/phase-74-interior-intent-before-after.svg)
+
+[Detailed before-and-after metadata and QA record](evidence/phase-74-interior-intent-snippet-verification-2026-12-18.md) · [Live concepts page](https://zenithdeveloper.com/modern-luxury-interior-designs-dubai/) · [Live services page](https://zenithdeveloper.com/luxury-interior-design-services-dubai/). Body content, anonymous parity, Google recrawl and impact measurement remain pending.
+
 ### Before vs. after: performance measurement
 
 | KPI | Historical baseline (15 Sep–14 Dec 2026) | Post-change measurement |
@@ -57,7 +65,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 72 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 74 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -90,6 +98,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 71 traffic-growth priority:** matched-period review performed privately; historical developer review now links to the current comparison. Current comparison includes a concise 20-name shortlist, valid jump link, related guide, three risk-language corrections and aligned Article schema. No new authenticated metrics published or score adjustment. [Report](evidence/phase-71-traffic-growth-developer-intent-2026-12-18.md).
 
 **Phase 72 follow-up:** explicitly approved Google live-test findings for the off-plan developer guide and current 20-developer comparison: both available to Google and eligible for indexing, with revised content and Article schema observed in tested HTML. This does not establish post-revision index inclusion or increased traffic. [Approved live-test evidence](evidence/phase-72-approved-google-live-tests-2026-12-18.md).
+
+**Phase 74 follow-up:** two interior-design snippets differentiated and verified live; titles, descriptions, canonicals and robots checked. Content rewrite deferred after Elementor timeout. No additional SEO readiness adjustment. [Evidence](evidence/phase-74-interior-intent-snippet-verification-2026-12-18.md).
 
 ## Search Console baseline
 
