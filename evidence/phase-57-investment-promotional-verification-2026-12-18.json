@@ -1,0 +1,1251 @@
+{
+  "date": "2026-12-18",
+  "scope": "Fresh signed-in frontend DOM; seven investment pages",
+  "baseline": [
+    {
+      "bodyPage": "page-id-9584",
+      "h1": "Dubai Property Investment: Opportunities, Costs and Risks",
+      "panels": [
+        {
+          "id": "94fffcd",
+          "text": "Published projected return: 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "480fb4b",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "f08c3db",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "55c352e",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "0983f4e",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/"
+    },
+    {
+      "bodyPage": "page-id-8350",
+      "h1": "Dubai Property Investment Strategies for Cash Flow and Growth",
+      "panels": [
+        {
+          "id": "788e510",
+          "text": "Published projected return: 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "c03180e",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "9eaf138",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "735f70f",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "15c6768",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/dubai-property-investment-strategies/"
+    },
+    {
+      "bodyPage": "page-id-8377",
+      "h1": "Dubai Luxury Property Investment for High-Net-Worth Buyers",
+      "panels": [
+        {
+          "id": "741fa42",
+          "text": "Published projected return: 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "11da208",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "861099d",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "68860b8",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "d577160",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/millionaires-invest-in-dubai-property/"
+    },
+    {
+      "bodyPage": "page-id-10814",
+      "h1": "Property Investment Risks in Dubai: Due Diligence and Safety Checklist",
+      "panels": [
+        {
+          "id": "b3b36ca",
+          "text": "Published projected return: 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "1bcab1f",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "59bbef1",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "55407ec",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "2918eb4",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/"
+    },
+    {
+      "bodyPage": "page-id-9917",
+      "h1": "Investment Projects in Dubai: How to Compare",
+      "panels": [
+        {
+          "id": "d57418b",
+          "text": "Published projected return: 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "f57dc15",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "715b65e",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "58b10a6",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "7de21c5",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/top-investment-projects-in-dubai/"
+    },
+    {
+      "bodyPage": "page-id-9981",
+      "h1": "Property Investment Partnerships in Dubai: Structures, Terms and Risks",
+      "panels": [
+        {
+          "id": "3463911",
+          "text": "Published projected return: 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "42ec16c",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "3bc5543",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "563038f",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "37f8fb7",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/property-investment-partnership-in-dubai/"
+    },
+    {
+      "url": "https://zenithdeveloper.com/best-dubai-property-for-investors-uae/",
+      "bodyPage": "page-id-10761",
+      "h1": "How to Choose the Best Property Investment in Dubai",
+      "panels": [
+        {
+          "id": "6a9b7fd",
+          "text": "Published projected return: 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "0e50845",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "74c314a",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "6cd0bff",
+          "text": "Zenith D1 and D3: entry from AED 500,000, with published projected returns of 50% over approximately two years.",
+          "type": "text-editor.default"
+        },
+        {
+          "id": "7596514",
+          "text": "Projected returns are not guaranteed. Project-specific terms apply.",
+          "type": "text-editor.default"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "canonical": "https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/",
+      "cta": [
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        },
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        }
+      ],
+      "description": "Compare Dubai real estate investment opportunities by property type, costs, risks and project terms before choosing where to invest.",
+      "h1": [
+        "Dubai Property Investment: Opportunities, Costs and Risks"
+      ],
+      "loggedIn": true,
+      "oldProjectionCount": 0,
+      "panels": [
+        {
+          "id": "94fffcd",
+          "match": true,
+          "text": "Request the current project-specific assumptions, costs and risks."
+        },
+        {
+          "id": "480fb4b",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "f08c3db",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        },
+        {
+          "id": "55c352e",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "0983f4e",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "schema": [
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "dateModified": "2026-12-18",
+          "headline": "Dubai Property Investment: Opportunities, Costs and Risks",
+          "type": "BlogPosting"
+        }
+      ],
+      "title": "Dubai Real Estate Investment Opportunities: Costs & Risks",
+      "toc": [
+        {
+          "exists": true,
+          "link": "#article-b9530d1"
+        },
+        {
+          "exists": true,
+          "link": "#article-2217ab2"
+        },
+        {
+          "exists": true,
+          "link": "#article-badfc06"
+        },
+        {
+          "exists": true,
+          "link": "#article-c3af786"
+        },
+        {
+          "exists": true,
+          "link": "#article-3137abb"
+        },
+        {
+          "exists": true,
+          "link": "#article-c43fdd2"
+        },
+        {
+          "exists": true,
+          "link": "#article-dcad89e"
+        },
+        {
+          "exists": true,
+          "link": "#article-74c3d93"
+        },
+        {
+          "exists": true,
+          "link": "#article-32a3435"
+        },
+        {
+          "exists": true,
+          "link": "#article-c0aac79"
+        },
+        {
+          "exists": true,
+          "link": "#article-ee56a7f"
+        },
+        {
+          "exists": true,
+          "link": "#article-0cecdbd"
+        },
+        {
+          "exists": true,
+          "link": "#article-7aa707b"
+        },
+        {
+          "exists": true,
+          "link": "#article-219585c"
+        },
+        {
+          "exists": true,
+          "link": "#article-116a0cc"
+        },
+        {
+          "exists": true,
+          "link": "#article-0a56c02"
+        },
+        {
+          "exists": true,
+          "link": "#article-9fd0074"
+        },
+        {
+          "exists": true,
+          "link": "#article-54dade9"
+        },
+        {
+          "exists": true,
+          "link": "#article-eeb00a4"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/"
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/dubai-property-investment-strategies/",
+      "cta": [
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        },
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        }
+      ],
+      "description": "Compare Dubai property investment strategies for rental cash flow, long-term growth and off-plan investment. Plan your costs, risks and exit.",
+      "h1": [
+        "Dubai Property Investment Strategies for Cash Flow and Growth"
+      ],
+      "loggedIn": true,
+      "oldProjectionCount": 0,
+      "panels": [
+        {
+          "id": "788e510",
+          "match": true,
+          "text": "Request the current project-specific assumptions, costs and risks."
+        },
+        {
+          "id": "c03180e",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "9eaf138",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        },
+        {
+          "id": "735f70f",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "15c6768",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "schema": [
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "dateModified": "2026-12-18",
+          "headline": "Dubai Property Investment Strategies for Cash Flow and Growth",
+          "type": "BlogPosting"
+        }
+      ],
+      "title": "Dubai Property Investment Strategies: Cash Flow & Growth",
+      "toc": [
+        {
+          "exists": true,
+          "link": "#article-429db80"
+        },
+        {
+          "exists": true,
+          "link": "#article-3076625"
+        },
+        {
+          "exists": true,
+          "link": "#article-c717447"
+        },
+        {
+          "exists": true,
+          "link": "#article-9e96b05"
+        },
+        {
+          "exists": true,
+          "link": "#article-b7f7095"
+        },
+        {
+          "exists": true,
+          "link": "#article-6fb3240"
+        },
+        {
+          "exists": true,
+          "link": "#article-95b1192"
+        },
+        {
+          "exists": true,
+          "link": "#article-718b6d2"
+        },
+        {
+          "exists": true,
+          "link": "#article-d0b5b18"
+        },
+        {
+          "exists": true,
+          "link": "#article-ca83b80"
+        },
+        {
+          "exists": true,
+          "link": "#article-980dab0"
+        },
+        {
+          "exists": true,
+          "link": "#article-a491e66"
+        },
+        {
+          "exists": true,
+          "link": "#article-45494b4"
+        },
+        {
+          "exists": true,
+          "link": "#article-06e7d34"
+        },
+        {
+          "exists": true,
+          "link": "#article-7e87a4c"
+        },
+        {
+          "exists": true,
+          "link": "#article-f007064"
+        },
+        {
+          "exists": true,
+          "link": "#article-18026f0"
+        },
+        {
+          "exists": true,
+          "link": "#article-96e89f9"
+        },
+        {
+          "exists": true,
+          "link": "#article-dcccb3a"
+        },
+        {
+          "exists": true,
+          "link": "#article-274352b"
+        },
+        {
+          "exists": true,
+          "link": "#article-2ba5f0d"
+        },
+        {
+          "exists": true,
+          "link": "#article-b60da8b"
+        },
+        {
+          "exists": true,
+          "link": "#article-defb425"
+        },
+        {
+          "exists": true,
+          "link": "#article-61105cc"
+        },
+        {
+          "exists": true,
+          "link": "#article-2180c3a"
+        },
+        {
+          "exists": true,
+          "link": "#article-16bbaac"
+        },
+        {
+          "exists": true,
+          "link": "#article-409697d"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/dubai-property-investment-strategies/"
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/millionaires-invest-in-dubai-property/",
+      "cta": [
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        },
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        }
+      ],
+      "description": "Compare Dubai luxury property investment options and what to ask developers serving high-net-worth buyers: locations, project terms and risks.",
+      "h1": [
+        "Dubai Luxury Property Investment for High-Net-Worth Buyers"
+      ],
+      "loggedIn": true,
+      "oldProjectionCount": 0,
+      "panels": [
+        {
+          "id": "741fa42",
+          "match": true,
+          "text": "Request the current project-specific assumptions, costs and risks."
+        },
+        {
+          "id": "11da208",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "861099d",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        },
+        {
+          "id": "68860b8",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "d577160",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "schema": [
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "dateModified": "2026-12-18",
+          "headline": "Dubai Luxury Property Investment for High-Net-Worth Buyers",
+          "type": "BlogPosting"
+        }
+      ],
+      "title": "Dubai Luxury Property Investment for High-Net-Worth Buyers",
+      "toc": [
+        {
+          "exists": true,
+          "link": "#article-48fe4e8"
+        },
+        {
+          "exists": true,
+          "link": "#article-7d095d7"
+        },
+        {
+          "exists": true,
+          "link": "#article-c717321"
+        },
+        {
+          "exists": true,
+          "link": "#article-ac93a09"
+        },
+        {
+          "exists": true,
+          "link": "#article-2bca2e0"
+        },
+        {
+          "exists": true,
+          "link": "#article-5d5a841"
+        },
+        {
+          "exists": true,
+          "link": "#article-c7c4355"
+        },
+        {
+          "exists": true,
+          "link": "#article-e19f53a"
+        },
+        {
+          "exists": true,
+          "link": "#article-fd3ad82"
+        },
+        {
+          "exists": true,
+          "link": "#article-3f6f065"
+        },
+        {
+          "exists": true,
+          "link": "#article-c3c22e0"
+        },
+        {
+          "exists": true,
+          "link": "#article-bb9d6df"
+        },
+        {
+          "exists": true,
+          "link": "#article-735a84d"
+        },
+        {
+          "exists": true,
+          "link": "#article-0d28eaa"
+        },
+        {
+          "exists": true,
+          "link": "#article-25a10d1"
+        },
+        {
+          "exists": true,
+          "link": "#article-a7c477e"
+        },
+        {
+          "exists": true,
+          "link": "#article-9e6cbd2"
+        },
+        {
+          "exists": true,
+          "link": "#article-93e7f09"
+        },
+        {
+          "exists": true,
+          "link": "#article-d7b488e"
+        },
+        {
+          "exists": true,
+          "link": "#article-2873a60"
+        },
+        {
+          "exists": true,
+          "link": "#article-c8db396"
+        },
+        {
+          "exists": true,
+          "link": "#article-71fd5de"
+        },
+        {
+          "exists": true,
+          "link": "#article-46123ae"
+        },
+        {
+          "exists": true,
+          "link": "#article-110bb69"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/millionaires-invest-in-dubai-property/"
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/",
+      "cta": [
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        },
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        }
+      ],
+      "description": "Learn how to assess property investment risks in Dubai, verify developers and projects, compare financing and ownership costs, and plan your exit.",
+      "h1": [
+        "Property Investment Risks in Dubai: Due Diligence and Safety Checklist"
+      ],
+      "loggedIn": true,
+      "oldProjectionCount": 0,
+      "panels": [
+        {
+          "id": "b3b36ca",
+          "match": true,
+          "text": "Request the current project-specific assumptions, costs and risks."
+        },
+        {
+          "id": "1bcab1f",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "59bbef1",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        },
+        {
+          "id": "55407ec",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "2918eb4",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "schema": [
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "dateModified": "2026-12-18",
+          "headline": "Property Investment Risks in Dubai: Due Diligence and Safety Checklist",
+          "type": "BlogPosting"
+        }
+      ],
+      "title": "Property Investment in Dubai | Risk & Safety Guide",
+      "toc": [
+        {
+          "exists": true,
+          "link": "#article-e431cbc"
+        },
+        {
+          "exists": true,
+          "link": "#article-03bb14f"
+        },
+        {
+          "exists": true,
+          "link": "#article-4f7fc6f"
+        },
+        {
+          "exists": true,
+          "link": "#article-cebae31"
+        },
+        {
+          "exists": true,
+          "link": "#article-f6c2e28"
+        },
+        {
+          "exists": true,
+          "link": "#article-8d00727"
+        },
+        {
+          "exists": true,
+          "link": "#article-7de095c"
+        },
+        {
+          "exists": true,
+          "link": "#article-9b03ad1"
+        },
+        {
+          "exists": true,
+          "link": "#article-d42ed7a"
+        },
+        {
+          "exists": true,
+          "link": "#article-c8382b4"
+        },
+        {
+          "exists": true,
+          "link": "#article-282f298"
+        },
+        {
+          "exists": true,
+          "link": "#article-44ccce3"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/"
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/top-investment-projects-in-dubai/",
+      "cta": [
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        },
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        }
+      ],
+      "description": "Explore investment projects in Dubai by location and property type, including Zenith’s developments. Request current project details and payment terms.",
+      "h1": [
+        "Investment Projects in Dubai: How to Compare"
+      ],
+      "loggedIn": true,
+      "oldProjectionCount": 0,
+      "panels": [
+        {
+          "id": "d57418b",
+          "match": true,
+          "text": "Request the current project-specific assumptions, costs and risks."
+        },
+        {
+          "id": "f57dc15",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "715b65e",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        },
+        {
+          "id": "58b10a6",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "7de21c5",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "schema": [
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "dateModified": "2026-12-18",
+          "headline": "Investment Projects in Dubai: How to Compare",
+          "type": "BlogPosting"
+        }
+      ],
+      "title": "Investment Projects in Dubai | Property Options",
+      "toc": [
+        {
+          "exists": true,
+          "link": "#article-e2d84bc"
+        },
+        {
+          "exists": true,
+          "link": "#article-55b45a2"
+        },
+        {
+          "exists": true,
+          "link": "#article-b239ba1"
+        },
+        {
+          "exists": true,
+          "link": "#article-3b8a139"
+        },
+        {
+          "exists": true,
+          "link": "#article-d06bcd8"
+        },
+        {
+          "exists": true,
+          "link": "#article-7bba644"
+        },
+        {
+          "exists": true,
+          "link": "#article-3bb3b3b"
+        },
+        {
+          "exists": true,
+          "link": "#article-9a9cb83"
+        },
+        {
+          "exists": true,
+          "link": "#article-c083d61"
+        },
+        {
+          "exists": true,
+          "link": "#article-cd56905"
+        },
+        {
+          "exists": true,
+          "link": "#article-1c13cbe"
+        },
+        {
+          "exists": true,
+          "link": "#article-6cc618e"
+        },
+        {
+          "exists": true,
+          "link": "#article-d70d842"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/top-investment-projects-in-dubai/"
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/property-investment-partnership-in-dubai/",
+      "cta": [
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        },
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        },
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        }
+      ],
+      "description": "Compare property investment partnership in Dubai: capital contributions, governance, costs, profit distribution, project risks and exit terms.",
+      "h1": [
+        "Property Investment Partnerships in Dubai: Structures, Terms and Risks"
+      ],
+      "loggedIn": true,
+      "oldProjectionCount": 0,
+      "panels": [
+        {
+          "id": "3463911",
+          "match": true,
+          "text": "Request the current project-specific assumptions, costs and risks."
+        },
+        {
+          "id": "42ec16c",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "3bc5543",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        },
+        {
+          "id": "563038f",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "37f8fb7",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "schema": [
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "dateModified": "2026-12-18",
+          "headline": "Property Investment Partnerships in Dubai: Structures, Terms and Risks",
+          "type": "BlogPosting"
+        }
+      ],
+      "title": "Property Investment Partnership in Dubai: Terms & Risks",
+      "toc": [
+        {
+          "exists": true,
+          "link": "#article-694ae79"
+        },
+        {
+          "exists": true,
+          "link": "#article-7833544"
+        },
+        {
+          "exists": true,
+          "link": "#article-362be21"
+        },
+        {
+          "exists": true,
+          "link": "#article-bf76ae6"
+        },
+        {
+          "exists": true,
+          "link": "#article-138e4e7"
+        },
+        {
+          "exists": true,
+          "link": "#article-758ae3b"
+        },
+        {
+          "exists": true,
+          "link": "#article-17b463f"
+        },
+        {
+          "exists": true,
+          "link": "#article-7672457"
+        },
+        {
+          "exists": true,
+          "link": "#article-83ff891"
+        },
+        {
+          "exists": true,
+          "link": "#article-7434ee6"
+        },
+        {
+          "exists": true,
+          "link": "#article-2d6fa11"
+        },
+        {
+          "exists": true,
+          "link": "#article-16bcc9b"
+        },
+        {
+          "exists": true,
+          "link": "#article-7d83cd6"
+        },
+        {
+          "exists": true,
+          "link": "#article-f5f5d56"
+        },
+        {
+          "exists": true,
+          "link": "#article-b49231d"
+        },
+        {
+          "exists": true,
+          "link": "#article-f6e93ef"
+        },
+        {
+          "exists": true,
+          "link": "#article-308f7da"
+        },
+        {
+          "exists": true,
+          "link": "#article-301145f"
+        },
+        {
+          "exists": true,
+          "link": "#article-d2e0d3d"
+        },
+        {
+          "exists": true,
+          "link": "#article-0fa3d85"
+        },
+        {
+          "exists": true,
+          "link": "#article-9a7825b"
+        },
+        {
+          "exists": true,
+          "link": "#article-bf7fcdb"
+        },
+        {
+          "exists": true,
+          "link": "#article-27c1afb"
+        },
+        {
+          "exists": true,
+          "link": "#article-f87cc47"
+        },
+        {
+          "exists": true,
+          "link": "#article-835f498"
+        },
+        {
+          "exists": true,
+          "link": "#article-79e1f04"
+        },
+        {
+          "exists": true,
+          "link": "#article-7c2e0cb"
+        },
+        {
+          "exists": true,
+          "link": "#article-fb0a1da"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/property-investment-partnership-in-dubai/"
+    },
+    {
+      "canonical": "https://zenithdeveloper.com/best-dubai-property-for-investors-uae/",
+      "cta": [
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        },
+        {
+          "href": "https://zenith-investment.com/#project-zenith-d1",
+          "label": "View Project Calculator ↗"
+        },
+        {
+          "href": "https://www.zenithupdate.com/dubai-real-estate-offers-for-agents#development-partnership",
+          "label": "Explore The Partnership ↗"
+        }
+      ],
+      "description": "Find the best property investment in Dubai for your goals. Compare ready and off-plan homes, areas, ownership costs and risks with a buying checklist.",
+      "h1": [
+        "How to Choose the Best Property Investment in Dubai"
+      ],
+      "loggedIn": true,
+      "oldProjectionCount": 0,
+      "panels": [
+        {
+          "id": "6a9b7fd",
+          "match": true,
+          "text": "Request the current project-specific assumptions, costs and risks."
+        },
+        {
+          "id": "0e50845",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "74c314a",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        },
+        {
+          "id": "6cd0bff",
+          "match": true,
+          "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+        },
+        {
+          "id": "7596514",
+          "match": true,
+          "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "schema": [
+        {
+          "type": "BreadcrumbList"
+        },
+        {
+          "dateModified": "2026-12-18",
+          "headline": "How to Choose the Best Property Investment in Dubai",
+          "type": "BlogPosting"
+        }
+      ],
+      "title": "Best Property Investment in Dubai: How to Choose",
+      "toc": [
+        {
+          "exists": true,
+          "link": "#article-3daeb01"
+        },
+        {
+          "exists": true,
+          "link": "#article-cfc010b"
+        },
+        {
+          "exists": true,
+          "link": "#article-a43a390"
+        },
+        {
+          "exists": true,
+          "link": "#article-203b4ce"
+        },
+        {
+          "exists": true,
+          "link": "#article-a1091e0"
+        },
+        {
+          "exists": true,
+          "link": "#article-a48becd"
+        },
+        {
+          "exists": true,
+          "link": "#article-cf46461"
+        },
+        {
+          "exists": true,
+          "link": "#article-b0ab234"
+        },
+        {
+          "exists": true,
+          "link": "#article-dbb634d"
+        },
+        {
+          "exists": true,
+          "link": "#article-894763d"
+        },
+        {
+          "exists": true,
+          "link": "#article-7600d24"
+        }
+      ],
+      "url": "https://zenithdeveloper.com/best-dubai-property-for-investors-uae/"
+    }
+  ]
+}
