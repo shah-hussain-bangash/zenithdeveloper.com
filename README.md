@@ -20,6 +20,8 @@
 
 **Phase 59 follow-up:** J1 phone body overflow fixed at five tested widths; separate tablet overflow remains open. Score unchanged pending comprehensive reassessment. [Mobile verification](evidence/phase-59-j1-mobile-overflow-verification-2026-12-18.md).
 
+**Phase 60 follow-up:** five tablet widths passed; 1025px narrow desktop overflow remains under investigation. Score unchanged. [Tablet verification](evidence/phase-60-j1-tablet-verification-2026-12-18.md).
+
 ## Search Console baseline
 
 Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
@@ -323,7 +325,9 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 59 (18 December):** J1 mobile brochure CTA fixed via page-specific, mobile-only scoped CSS. Body width 535→360px at 390px viewport and 465→290px at 320px; five mobile widths plus 1024 and 1280px fit. Separate 768px tablet body overflow persisted on fresh reload; CTA link and popup classes preserved, but no click/form test. [Report](evidence/phase-59-j1-mobile-overflow-verification-2026-12-18.md) · [JSON](evidence/phase-59-j1-responsive-verification-2026-12-18.json) · [Implementation](implementation/phase-59-j1-mobile-positioning.php).
 
-No new ranking or Google indexing outcomes claimed. The Phase 58 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, separate J1 tablet body overflow, Core Web Vitals and further search outcome checks remain open.
+- **Phase 60 (18 December):** J1 tablet hero correction, page-specific 768–1024px CSS. Initial 768px body width 1431→738px, left clipping and CTA overlap resolved. Five tablet widths, three phone widths and 1280px passed width checks; 1025px narrow desktop overflow observed after resize, fresh reload timed out. [Report](evidence/phase-60-j1-tablet-verification-2026-12-18.md) · [JSON](evidence/phase-60-j1-tablet-responsive-verification-2026-12-18.json) · [Implementation](implementation/phase-60-j1-tablet-hero.php).
+
+No new ranking or Google indexing outcomes claimed. The Phase 58 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, J1 narrow desktop breakpoint, Core Web Vitals and further search outcome checks remain open.
 
 ## Critical findings
 
