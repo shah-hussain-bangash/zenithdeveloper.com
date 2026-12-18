@@ -1,0 +1,48 @@
+{
+  "phase": 69,
+  "date": "2026-12-18",
+  "url": "https://zenithdeveloper.com/best-off-plan-developers-in-dubai/",
+  "verification": "fresh signed-in live DOM",
+  "snippet_active": true,
+  "content_widgets": {
+    "expected": 17,
+    "observed": 17
+  },
+  "h2_and_toc": {
+    "expected": 17,
+    "observed": 17,
+    "valid_targets": 17,
+    "old_keyword_headings": 0
+  },
+  "promotion": {
+    "numeric_replacements": 3,
+    "disclaimers": 2,
+    "old_projected_return_wording_present": false
+  },
+  "links": {
+    "internal": 6,
+    "dld": 2,
+    "destination_status_tested": false
+  },
+  "title": "Off-Plan Developers in Dubai | Buyer Selection Guide",
+  "meta_description": "Learn how to compare off-plan developers in Dubai, assess project registration, locations, payment terms and delivery records before choosing a property.",
+  "h1_count": 1,
+  "canonical_self": true,
+  "robots": "index, follow",
+  "schema": [
+    "BreadcrumbList",
+    "BlogPosting"
+  ],
+  "article_headline_matches_h1": true,
+  "article_description_present": false,
+  "article_dateModified": "2026-12-17T09:22:42+00:00",
+  "width_px": {
+    "body": 931,
+    "root": 931,
+    "client": 931
+  },
+  "anonymous_retested": false,
+  "mobile_retested": false,
+  "score_unchanged": 86.4,
+  "search_outcome_claimed": false
+}
