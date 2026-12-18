@@ -1,0 +1,42 @@
+{
+  "phase": 71,
+  "date": "2026-12-18",
+  "implementation_active": true,
+  "verification": "fresh signed-in rendered DOM",
+  "pages": [
+    {
+      "url": "https://zenithdeveloper.com/top-20-property-developers-in-dubai/",
+      "shortlist_names": 20,
+      "internal_links_added": 1,
+      "jump_link_valid": true,
+      "promotional_replacements": 3,
+      "article_description_matches_meta": true,
+      "visible_update_date": "2026-12-18",
+      "schema_date_modified": "2026-12-18",
+      "h1_count": 1,
+      "canonical_self": true,
+      "index_follow": true,
+      "body_width": 931,
+      "root_width": 931,
+      "client_width": 931,
+      "title_preserved": true
+    },
+    {
+      "url": "https://zenithdeveloper.com/dubais-top-20-selected-developers/",
+      "current_guide_link_present": true,
+      "archive_retained": true,
+      "canonical_self": true,
+      "index_follow": true,
+      "title_preserved": true
+    }
+  ],
+  "public_snapshot": {
+    "current_reported_age": "2 months",
+    "historical_reported_age": "last week",
+    "anonymous_parity_verified": false
+  },
+  "new_authenticated_data_published": false,
+  "cache_settings_changed": false,
+  "ranking_gain_claimed": false,
+  "score_unchanged": 86.4
+}
