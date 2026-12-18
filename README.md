@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 87 (18 December 2026)
+### Latest live SEO implementation — Phase 88 (18 December 2026)
+
+A private search-opportunity review identified developer and builder discovery intent on the Dubai South guide. Rewrote 17 repetitive sections and 33 paragraphs with differentiated developer-selection, contractor-role, payment, delivery, cost and after-sales checks. Verified 21 distinct guide H2s, 21/21 matching contents labels and valid anchors, five contextual internal link placements, one H1, aligned existing BlogPosting headline, revised description and visible/schema revision date. The original title, URL, self-canonical and index/follow remain. An initial legacy heading conflict was corrected and retested; Open Graph modification timestamp remains a follow-up.
+
+![Phase 88 Dubai South developer editorial before-and-after and verified QA](evidence/phase-88-dubai-south-developer-editorial.svg)
+
+[Before-and-after implementation and live QA](evidence/phase-88-dubai-south-developer-editorial-verification-2026-12-18.md) · [Live Dubai South developer guide](https://zenithdeveloper.com/dubai-south-property-developers/). Signed-in live QA completed. New authenticated search metrics and inspection findings remain private. No post-change ranking, CTR, traffic or conversion uplift claimed.
+
+### Live SEO implementation — Phase 87 (18 December 2026)
 
 A private search-opportunity review prioritized the residential and wider group project portfolio. Replaced marketing-only hero text with an explicit Zenith projects H1, two descriptive H2s and three location-specific residential descriptions and named project links. Clarified the varied group roles and the Zenith Tower A1/A2 portfolio context without implying sales stock. Verified one H1, all three residential project destinations, three existing section targets, retained BreadcrumbList, self-canonical and index/follow, aligned SEO/OG metadata and no horizontal text overflow at the checked 946 × 847 viewport. Original visual structure retained.
 
@@ -169,7 +177,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 87 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 88 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -228,6 +236,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 85 follow-up:** three named developer examples, five project reference links, seven evidence checks, 17/17 contents targets and aligned H1/Article metadata verified on the signed-in live guide. Score unchanged; post-change traffic impact remains unmeasured. [Report](evidence/phase-85-off-plan-developer-comparison-verification-2026-12-18.md).
 
 **Phase 86 follow-up:** three distinct J1 URL roles reviewed, two new prominent link placements, four retained project-resource links, updated SEO metadata and contact anchor movement verified. Wizard overlay may require dismissal; no enquiry submitted. Score unchanged; actual performance impact unmeasured. [Report](evidence/phase-86-zenith-j1-booking-path-verification-2026-12-18.md).
+
+**Phase 88 follow-up:** 17 sections, 33 paragraphs and 21/21 matching navigation targets verified on the signed-in live Dubai South developer guide. Existing BlogPosting headline aligned to the H1; five contextual link placements. Provisional readiness unchanged; traffic impact unmeasured. [Report](evidence/phase-88-dubai-south-developer-editorial-verification-2026-12-18.md).
 
 **Phase 87 follow-up:** explicit portfolio H1, two descriptive H2s, three named residential project links, three section targets and matching SEO/social metadata verified on the signed-in live portfolio. Score unchanged; actual traffic impact and broader responsive retesting remain open. [Report](evidence/phase-87-zenith-project-portfolio-verification-2026-12-18.md).
 
