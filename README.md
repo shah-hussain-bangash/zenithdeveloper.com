@@ -293,6 +293,8 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 46 (18 December):** strategy guide rewritten across 25 legacy sections; seven H2s and corresponding contents links synchronized with all seven anchor targets verified; five contextual internal and three DLD reference links added. Existing metadata, BlogPosting and breadcrumb schema preserved. [Verification](evidence/phase-46-investment-strategy-verification-2026-12-18.md) · [Implementation](implementation/phase-46-investment-strategy-content.php) · [Heading synchronization](implementation/phase-46b-strategy-headings-navigation.php).
 
+- **Phase 47 (18 December):** luxury investment guide rewritten across 22 legacy sections; 23 H2s and matching contents labels/anchor targets verified; five contextual internal links and three DLD reference placements added; title, canonical, BlogPosting and BreadcrumbList preserved. [Verification](evidence/phase-47-luxury-investment-verification-2026-12-18.md) · [Implementation](implementation/phase-47-luxury-investment-guide.php).
+
 No new ranking or Google indexing outcomes claimed. Existing readiness scorecard remains a provisional estimate as of Phase 37; mobile, signed-out and further search outcome checks remain open.
 
 ## Critical findings
