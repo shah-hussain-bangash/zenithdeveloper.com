@@ -1,0 +1,602 @@
+{
+  "timestamp_utc": "2026-12-18T06:59:41.821277+00:00",
+  "method": "Hosted runner, no authentication/cookies/query parameters. Revalidation request sends Cache-Control: no-cache; not proof of cache bypass. Server HTML only, no JS rendering.",
+  "requests": 12,
+  "pass_count": 11,
+  "results": [
+    {
+      "url": "https://zenithdeveloper.com/",
+      "variant": "normal",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/",
+      "response_bytes": 1026939,
+      "x_robots_tag": "",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-cache",
+        "X-Nitro-Cache": "MISS"
+      },
+      "checks": {
+        "http_200": true,
+        "final_url": true,
+        "no_logged_in_body": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "single_h1": false,
+        "indexable": true,
+        "toc_count": true,
+        "toc_all_targets": true,
+        "markers": true
+      },
+      "pass_all": false,
+      "observed": {
+        "title": "Zenith Developer | Dubai Homes & Off-Plan Projects",
+        "h1_count": 1,
+        "h1": [
+          "A vision for Dubai. A place for you."
+        ],
+        "canonical": [
+          "https://zenithdeveloper.com/"
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "article_count": 0,
+        "article_headline": null,
+        "article_modified": null,
+        "breadcrumb_count": 0,
+        "toc_count": 0,
+        "missing_anchor_count": 0,
+        "marker_matches": 0,
+        "marker_expected": 0
+      }
+    },
+    {
+      "url": "https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/",
+      "variant": "normal",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/",
+      "response_bytes": 480604,
+      "x_robots_tag": "",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-cache",
+        "X-Nitro-Cache": "MISS"
+      },
+      "checks": {
+        "http_200": true,
+        "final_url": true,
+        "no_logged_in_body": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "single_h1": true,
+        "indexable": true,
+        "toc_count": true,
+        "toc_all_targets": true,
+        "markers": true,
+        "article_schema": true,
+        "breadcrumb_schema": true,
+        "modified_datetime_attribute": true
+      },
+      "pass_all": true,
+      "observed": {
+        "title": "Dubai Real Estate Investment Opportunities: Costs & Risks",
+        "h1_count": 1,
+        "h1": [
+          "Dubai Property Investment: Opportunities, Costs and Risks"
+        ],
+        "canonical": [
+          "https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/"
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "article_count": 1,
+        "article_headline": "Dubai Property Investment: Opportunities, Costs and Risks",
+        "article_modified": "2026-12-18",
+        "breadcrumb_count": 1,
+        "toc_count": 19,
+        "missing_anchor_count": 0,
+        "marker_matches": 0,
+        "marker_expected": 0
+      }
+    },
+    {
+      "url": "https://zenithdeveloper.com/dubai-property-investment-strategies/",
+      "variant": "normal",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/dubai-property-investment-strategies/",
+      "response_bytes": 486277,
+      "x_robots_tag": "",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-cache",
+        "X-Nitro-Cache": "MISS"
+      },
+      "checks": {
+        "http_200": true,
+        "final_url": true,
+        "no_logged_in_body": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "single_h1": true,
+        "indexable": true,
+        "toc_count": true,
+        "toc_all_targets": true,
+        "markers": true,
+        "article_schema": true,
+        "breadcrumb_schema": true,
+        "modified_datetime_attribute": true
+      },
+      "pass_all": true,
+      "observed": {
+        "title": "Dubai Property Investment Strategies: Cash Flow & Growth",
+        "h1_count": 1,
+        "h1": [
+          "Dubai Property Investment Strategies for Cash Flow and Growth"
+        ],
+        "canonical": [
+          "https://zenithdeveloper.com/dubai-property-investment-strategies/"
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "article_count": 1,
+        "article_headline": "Dubai Property Investment Strategies for Cash Flow and Growth",
+        "article_modified": "2026-12-18",
+        "breadcrumb_count": 1,
+        "toc_count": 27,
+        "missing_anchor_count": 0,
+        "marker_matches": 3,
+        "marker_expected": 3
+      }
+    },
+    {
+      "url": "https://zenithdeveloper.com/millionaires-invest-in-dubai-property/",
+      "variant": "normal",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/millionaires-invest-in-dubai-property/",
+      "response_bytes": 482557,
+      "x_robots_tag": "",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-cache",
+        "X-Nitro-Cache": "MISS"
+      },
+      "checks": {
+        "http_200": true,
+        "final_url": true,
+        "no_logged_in_body": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "single_h1": true,
+        "indexable": true,
+        "toc_count": true,
+        "toc_all_targets": true,
+        "markers": true,
+        "article_schema": true,
+        "breadcrumb_schema": true,
+        "modified_datetime_attribute": true
+      },
+      "pass_all": true,
+      "observed": {
+        "title": "Dubai Luxury Property Investment for High-Net-Worth Buyers",
+        "h1_count": 1,
+        "h1": [
+          "Dubai Luxury Property Investment for High-Net-Worth Buyers"
+        ],
+        "canonical": [
+          "https://zenithdeveloper.com/millionaires-invest-in-dubai-property/"
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "article_count": 1,
+        "article_headline": "Dubai Luxury Property Investment for High-Net-Worth Buyers",
+        "article_modified": "2026-12-18",
+        "breadcrumb_count": 1,
+        "toc_count": 24,
+        "missing_anchor_count": 0,
+        "marker_matches": 3,
+        "marker_expected": 3
+      }
+    },
+    {
+      "url": "https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/",
+      "variant": "normal",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/",
+      "response_bytes": 468759,
+      "x_robots_tag": "",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-cache",
+        "X-Nitro-Cache": "MISS"
+      },
+      "checks": {
+        "http_200": true,
+        "final_url": true,
+        "no_logged_in_body": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "single_h1": true,
+        "indexable": true,
+        "toc_count": true,
+        "toc_all_targets": true,
+        "markers": true,
+        "article_schema": true,
+        "breadcrumb_schema": true,
+        "modified_datetime_attribute": true
+      },
+      "pass_all": true,
+      "observed": {
+        "title": "Property Investment in Dubai | Risk & Safety Guide",
+        "h1_count": 1,
+        "h1": [
+          "Property Investment Risks in Dubai: Due Diligence and Safety Checklist"
+        ],
+        "canonical": [
+          "https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/"
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "article_count": 1,
+        "article_headline": "Property Investment Risks in Dubai: Due Diligence and Safety Checklist",
+        "article_modified": "2026-12-18",
+        "breadcrumb_count": 1,
+        "toc_count": 12,
+        "missing_anchor_count": 0,
+        "marker_matches": 3,
+        "marker_expected": 3
+      }
+    },
+    {
+      "url": "https://zenithdeveloper.com/property-investment-partnership-in-dubai/",
+      "variant": "normal",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/property-investment-partnership-in-dubai/",
+      "response_bytes": 490154,
+      "x_robots_tag": "",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-cache",
+        "X-Nitro-Cache": "MISS"
+      },
+      "checks": {
+        "http_200": true,
+        "final_url": true,
+        "no_logged_in_body": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "single_h1": true,
+        "indexable": true,
+        "toc_count": true,
+        "toc_all_targets": true,
+        "markers": true,
+        "article_schema": true,
+        "breadcrumb_schema": true,
+        "modified_datetime_attribute": true
+      },
+      "pass_all": true,
+      "observed": {
+        "title": "Property Investment Partnership in Dubai: Terms & Risks",
+        "h1_count": 1,
+        "h1": [
+          "Property Investment Partnerships in Dubai: Structures, Terms and Risks"
+        ],
+        "canonical": [
+          "https://zenithdeveloper.com/property-investment-partnership-in-dubai/"
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "article_count": 1,
+        "article_headline": "Property Investment Partnerships in Dubai: Structures, Terms and Risks",
+        "article_modified": "2026-12-18",
+        "breadcrumb_count": 1,
+        "toc_count": 28,
+        "missing_anchor_count": 0,
+        "marker_matches": 3,
+        "marker_expected": 3
+      }
+    },
+    {
+      "url": "https://zenithdeveloper.com/top-investment-projects-in-dubai/",
+      "variant": "normal",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/top-investment-projects-in-dubai/",
+      "response_bytes": 475127,
+      "x_robots_tag": "",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-cache",
+        "X-Nitro-Cache": "MISS"
+      },
+      "checks": {
+        "http_200": true,
+        "final_url": true,
+        "no_logged_in_body": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "single_h1": true,
+        "indexable": true,
+        "toc_count": true,
+        "toc_all_targets": true,
+        "markers": true,
+        "article_schema": true,
+        "breadcrumb_schema": true,
+        "modified_datetime_attribute": true
+      },
+      "pass_all": true,
+      "observed": {
+        "title": "Investment Projects in Dubai | Property Options",
+        "h1_count": 1,
+        "h1": [
+          "Investment Projects in Dubai: How to Compare"
+        ],
+        "canonical": [
+          "https://zenithdeveloper.com/top-investment-projects-in-dubai/"
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "article_count": 1,
+        "article_headline": "Investment Projects in Dubai: How to Compare",
+        "article_modified": "2026-12-17T09:00:48+00:00",
+        "breadcrumb_count": 1,
+        "toc_count": 13,
+        "missing_anchor_count": 0,
+        "marker_matches": 0,
+        "marker_expected": 0
+      }
+    },
+    {
+      "url": "https://zenithdeveloper.com/best-dubai-property-for-investors-uae/",
+      "variant": "normal",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/best-dubai-property-for-investors-uae/",
+      "response_bytes": 466542,
+      "x_robots_tag": "",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-cache",
+        "X-Nitro-Cache": "MISS"
+      },
+      "checks": {
+        "http_200": true,
+        "final_url": true,
+        "no_logged_in_body": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "single_h1": true,
+        "indexable": true,
+        "toc_count": true,
+        "toc_all_targets": true,
+        "markers": true,
+        "article_schema": true,
+        "breadcrumb_schema": true,
+        "modified_datetime_attribute": true
+      },
+      "pass_all": true,
+      "observed": {
+        "title": "Best Property Investment in Dubai: How to Choose",
+        "h1_count": 1,
+        "h1": [
+          "How to Choose the Best Property Investment in Dubai"
+        ],
+        "canonical": [
+          "https://zenithdeveloper.com/best-dubai-property-for-investors-uae/"
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "article_count": 1,
+        "article_headline": "How to Choose the Best Property Investment in Dubai",
+        "article_modified": "2026-12-18",
+        "breadcrumb_count": 1,
+        "toc_count": 11,
+        "missing_anchor_count": 0,
+        "marker_matches": 0,
+        "marker_expected": 0
+      }
+    },
+    {
+      "url": "https://zenithdeveloper.com/dubai-property-investment-strategies/",
+      "variant": "revalidation",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/dubai-property-investment-strategies/",
+      "response_bytes": 486280,
+      "x_robots_tag": "",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-cache",
+        "X-Nitro-Cache": "MISS"
+      },
+      "checks": {
+        "http_200": true,
+        "final_url": true,
+        "no_logged_in_body": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "single_h1": true,
+        "indexable": true,
+        "toc_count": true,
+        "toc_all_targets": true,
+        "markers": true,
+        "article_schema": true,
+        "breadcrumb_schema": true,
+        "modified_datetime_attribute": true
+      },
+      "pass_all": true,
+      "observed": {
+        "title": "Dubai Property Investment Strategies: Cash Flow & Growth",
+        "h1_count": 1,
+        "h1": [
+          "Dubai Property Investment Strategies for Cash Flow and Growth"
+        ],
+        "canonical": [
+          "https://zenithdeveloper.com/dubai-property-investment-strategies/"
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "article_count": 1,
+        "article_headline": "Dubai Property Investment Strategies for Cash Flow and Growth",
+        "article_modified": "2026-12-18",
+        "breadcrumb_count": 1,
+        "toc_count": 27,
+        "missing_anchor_count": 0,
+        "marker_matches": 3,
+        "marker_expected": 3
+      }
+    },
+    {
+      "url": "https://zenithdeveloper.com/millionaires-invest-in-dubai-property/",
+      "variant": "revalidation",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/millionaires-invest-in-dubai-property/",
+      "response_bytes": 482554,
+      "x_robots_tag": "",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-cache",
+        "X-Nitro-Cache": "MISS"
+      },
+      "checks": {
+        "http_200": true,
+        "final_url": true,
+        "no_logged_in_body": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "single_h1": true,
+        "indexable": true,
+        "toc_count": true,
+        "toc_all_targets": true,
+        "markers": true,
+        "article_schema": true,
+        "breadcrumb_schema": true,
+        "modified_datetime_attribute": true
+      },
+      "pass_all": true,
+      "observed": {
+        "title": "Dubai Luxury Property Investment for High-Net-Worth Buyers",
+        "h1_count": 1,
+        "h1": [
+          "Dubai Luxury Property Investment for High-Net-Worth Buyers"
+        ],
+        "canonical": [
+          "https://zenithdeveloper.com/millionaires-invest-in-dubai-property/"
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "article_count": 1,
+        "article_headline": "Dubai Luxury Property Investment for High-Net-Worth Buyers",
+        "article_modified": "2026-12-18",
+        "breadcrumb_count": 1,
+        "toc_count": 24,
+        "missing_anchor_count": 0,
+        "marker_matches": 3,
+        "marker_expected": 3
+      }
+    },
+    {
+      "url": "https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/",
+      "variant": "revalidation",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/",
+      "response_bytes": 468759,
+      "x_robots_tag": "",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-cache",
+        "X-Nitro-Cache": "MISS"
+      },
+      "checks": {
+        "http_200": true,
+        "final_url": true,
+        "no_logged_in_body": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "single_h1": true,
+        "indexable": true,
+        "toc_count": true,
+        "toc_all_targets": true,
+        "markers": true,
+        "article_schema": true,
+        "breadcrumb_schema": true,
+        "modified_datetime_attribute": true
+      },
+      "pass_all": true,
+      "observed": {
+        "title": "Property Investment in Dubai | Risk & Safety Guide",
+        "h1_count": 1,
+        "h1": [
+          "Property Investment Risks in Dubai: Due Diligence and Safety Checklist"
+        ],
+        "canonical": [
+          "https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/"
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "article_count": 1,
+        "article_headline": "Property Investment Risks in Dubai: Due Diligence and Safety Checklist",
+        "article_modified": "2026-12-18",
+        "breadcrumb_count": 1,
+        "toc_count": 12,
+        "missing_anchor_count": 0,
+        "marker_matches": 3,
+        "marker_expected": 3
+      }
+    },
+    {
+      "url": "https://zenithdeveloper.com/property-investment-partnership-in-dubai/",
+      "variant": "revalidation",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/property-investment-partnership-in-dubai/",
+      "response_bytes": 490157,
+      "x_robots_tag": "",
+      "headers": {
+        "Content-Type": "text/html; charset=UTF-8",
+        "Cache-Control": "no-cache",
+        "X-Nitro-Cache": "MISS"
+      },
+      "checks": {
+        "http_200": true,
+        "final_url": true,
+        "no_logged_in_body": true,
+        "title": true,
+        "description": true,
+        "canonical": true,
+        "single_h1": true,
+        "indexable": true,
+        "toc_count": true,
+        "toc_all_targets": true,
+        "markers": true,
+        "article_schema": true,
+        "breadcrumb_schema": true,
+        "modified_datetime_attribute": true
+      },
+      "pass_all": true,
+      "observed": {
+        "title": "Property Investment Partnership in Dubai: Terms & Risks",
+        "h1_count": 1,
+        "h1": [
+          "Property Investment Partnerships in Dubai: Structures, Terms and Risks"
+        ],
+        "canonical": [
+          "https://zenithdeveloper.com/property-investment-partnership-in-dubai/"
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "article_count": 1,
+        "article_headline": "Property Investment Partnerships in Dubai: Structures, Terms and Risks",
+        "article_modified": "2026-12-18",
+        "breadcrumb_count": 1,
+        "toc_count": 28,
+        "missing_anchor_count": 0,
+        "marker_matches": 3,
+        "marker_expected": 3
+      }
+    }
+  ],
+  "workflow_run_id": 50244334097,
+  "workflow_job_id": 154964236328,
+  "initial_run": {
+    "id": 50243832916,
+    "pass_count": 0,
+    "requests": 12,
+    "limitation": "The original parser appended the body SVG WhatsApp icon title; corrected to scope document title within head."
+  },
+  "expected_homepage_h1": "From Vision to Landmark. Excellence at Every Stage."
+}
