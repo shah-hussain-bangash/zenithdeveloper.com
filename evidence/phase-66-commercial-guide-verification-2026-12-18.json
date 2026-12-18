@@ -1,0 +1,65 @@
+{
+  "phase": 66,
+  "date": "2026-12-18",
+  "page": 9062,
+  "url": "https://zenithdeveloper.com/dubai-commercial-property-developers/",
+  "site_modified": true,
+  "snippet_active": true,
+  "method": "page-scoped exact Elementor text replacement",
+  "verified_widgets": [
+    {
+      "id": "6765181",
+      "text": "Request the current project-specific assumptions, costs and risks."
+    },
+    {
+      "id": "8958f47",
+      "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+    },
+    {
+      "id": "f70109d",
+      "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+    },
+    {
+      "id": "3cf25c8",
+      "text": "Zenith D1 and D3: published entry from AED 500,000. Confirm current entry terms, contribution schedule and project risks."
+    },
+    {
+      "id": "33e8c66",
+      "text": "Returns are not guaranteed; capital may be at risk. Review written project-specific terms."
+    }
+  ],
+  "old_exact_projection_phrase_count": 0,
+  "metadata": {
+    "title": "Dubai Commercial Property Developers | Office, Retail & Logistics",
+    "description": "Compare Dubai commercial property developers, office, retail and warehouse projects. Check project status, lease costs, operating yield and investment risks.",
+    "h1": [
+      "Dubai Commercial Property Developers and Investment Guide"
+    ],
+    "canonical": "https://zenithdeveloper.com/dubai-commercial-property-developers/",
+    "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+  },
+  "checked_widget_fragment_missing_targets": [],
+  "width": {
+    "body": 931,
+    "client": 931,
+    "root": 931
+  },
+  "google_inspection": {
+    "already_indexed": true,
+    "crawl_allowed": true,
+    "fetch_success": true,
+    "indexing_allowed": true,
+    "google_selected_self_canonical": true,
+    "https": true,
+    "breadcrumb_valid": true,
+    "sitemap_temporary_processing_error": true,
+    "indexing_request_accepted": true
+  },
+  "limitations": [
+    "Signed-in DOM only",
+    "No full responsive check",
+    "No private new Search Console metric values published",
+    "No ranking or CTR uplift established",
+    "No full recrawl verified"
+  ]
+}
