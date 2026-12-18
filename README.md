@@ -270,6 +270,15 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 **Phase 27 — High-impression business guide (17 December 2026):** Reworked 23 live content sections, H2 and contents labels; updated title and description; added six internal link placements, five government-reference placements and worked break-even examples. Baseline: 24 clicks / 8,585 impressions / 0.3% CTR / position 18.5; desktop/mobile verified. URL already indexed, Google accepted priority crawl request. No ranking uplift claimed; hosting/cache unchanged. [Report and screenshots](evidence/phase-27-business-guide-ctr-2026-12-17.md) · [Verification JSON](evidence/phase-27-business-guide-verification-2026-12-17.json) · [Implementation source](implementation/phase-27-business-guide-ctr.php).
 
+## Phases 35–38 — Investment cluster intent differentiation
+
+- **Phase 35 (17 December):** primary guide H1 and five contextual link placements. [Verification](evidence/phase-35-primary-investment-guide-2026-12-17.md) · [Implementation](implementation/phase-35-primary-investment-guide.php).
+- **Phase 36 (17 December):** strategy and luxury guides; two H1s, two H2s, four introductory paragraphs and four internal link placements verified. [Verification](evidence/phase-36-specialist-investment-verification-2026-12-17.md) · [Implementation](implementation/phase-36-specialist-investment-answers.php).
+- **Phase 37 (17 December):** risk, project comparison and partnership guides; two H1s, five H2s, six sections and eight new internal link placements verified. [Verification](evidence/phase-37-risk-project-partnership-verification-2026-12-17.md) · [Implementation](implementation/phase-37-risk-project-partnership-intent.php).
+- **Phase 38 (18 December):** partnership metadata aligned with risk-aware content; three buyer-guide sections, three question H2s and five internal link placements verified. All seven investment cluster pages observed with distinct titles and H1s, self-canonicals and index/follow. [Verification](evidence/phase-38-investment-cluster-verification-2026-12-18.md) · [Implementation](implementation/phase-38-buyer-guide-specialist-questions.php).
+
+No new ranking or Google indexing outcomes claimed. Existing readiness scorecard remains a provisional estimate as of Phase 37; mobile, signed-out and further search outcome checks remain open.
+
 ## Critical findings
 
 - Google reported 58 historical not-found URLs. The exported visible example inventory contains 43 unrelated shop-like paths and 15 other legacy routes/assets. Do not redirect unrelated URLs to the homepage or treat all exclusions as defects.
