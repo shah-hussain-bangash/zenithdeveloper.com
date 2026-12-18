@@ -1,0 +1,73 @@
+<?php
+// Phase 49: page-scoped investment partnership editorial cleanup.
+add_filter('elementor/widget/render_content', function($content, $widget) {
+    if (is_admin() || !is_page(9981)) { return $content; }
+    $id = $widget->get_id();
+    $blocks = array(
+        '0f1fe28' => array('There are several models', '<p>Direct co-ownership may involve interests in a specific property; a development joint venture may combine land, capital and development services; a pooled arrangement may involve interests in an entity or investment vehicle. These are different commercial concepts, not interchangeable ownership rights. Confirm the legal structure, asset ownership, voting rights and applicable requirements with independent advisers.</p>'),
+        '420dd58' => array('Investors can unlock', '<p>Identify the specific asset or project, current stage, proposed capital use, total budget, timetable and expected source of proceeds. Compare the proposed arrangement with a direct property purchase using the <a href="/dubai-real-estate-investment-opportunities/">Dubai property investment overview</a>. Access to a larger project is not evidence of profitability.</p>'),
+        '8eb3d6f' => array('Legal compliance is crucial', '<p>Obtain independent legal advice on the proposed entity, ownership rights, registration, funding arrangements and any applicable investment or offering requirements. Verify the parties using the <a href="https://u.ae/en/information-and-services/business/important-digital-services/inquire-about-licences-names-and-activities" target="_blank" rel="noopener noreferrer">UAE Government business licence verification resources</a>. A commercial licence alone does not establish permission to offer an investment, nor validate the returns of a project.</p>'),
+        'efe5d13' => array('Foreign investors benefit', '<p>An overseas participant should establish exactly what interest is being acquired, who holds the asset, applicable ownership restrictions, banking arrangements, tax treatment and reporting obligations. Ask for an explanation in writing and obtain advice relevant to the participant\'s own jurisdiction; participation is not automatically available to every investor.</p>'),
+        '6d0a46d' => array('Investment networks play', '<p>Identify who introduces the investment, receives fees, holds funds and makes decisions. Verify credentials, compensation and conflicts independently. Where a firm claims DFSA authorisation in the DIFC, check its entry and scope in the <a href="https://www.dfsa.ae/public-register/firms" target="_blank" rel="noopener noreferrer">DFSA public register</a>. Determine the relevant regulator for the specific activity with qualified advice; a listing does not endorse an investment.</p>'),
+        'e4a9a67' => array('Strategic planning is essential', '<p>Document each party\'s contribution, when it is due, what interest or rights it creates, milestones and who is responsible for delivery. Compare income, development and resale objectives using the <a href="/dubai-property-investment-strategies/">investment strategies guide</a>. Align the proposed holding period with the actual cash commitments.</p>'),
+        '12e4e70' => array('Choosing the right location', '<p>Compare similar recorded sales and rental transactions, development supply, service costs, access and relevant site constraints. Use the <a href="https://dubailand.gov.ae/en/open-data/real-estate-data/" target="_blank" rel="noopener noreferrer">Dubai Land Department real estate data</a> and record the dates and assumptions. No district automatically guarantees yield or appreciation.</p>'),
+        '65ea506' => array('Group investments are gaining', '<p>Before considering a group arrangement, establish who holds title or interests, where participant funds are held, how contributions and distributions are recorded, and how voting, transfers and losses are handled. Ask independent advisers whether licensing, offering restrictions or disclosures apply. Do not assume a collective arrangement is equivalent to owning a registered unit.</p>'),
+        '18fd155' => array('Financing plays a major role', '<p>Review the sources and uses of capital, debt obligations, additional funding arrangements, related-party fees, and the order in which proceeds are allocated. For illustration only: if a project receives AED 12 million in sale proceeds and incurs AED 10 million in agreed total costs, the AED 2 million difference is before any further obligations or distributions not included in those costs. Actual partner entitlement depends on the agreement, expenses, funding and losses; this is not a projected Zenith return.</p>'),
+        '6270e80' => array('Collaboration drives success', '<p>Agree who can approve budgets, appoint contractors, vary scope, enter borrowing arrangements and authorize payments. Specify reporting frequency, reserved decisions, how conflicts are declared and how disagreements are resolved. Shared decision-making can introduce coordination risk as well as distribute responsibilities.</p>'),
+        '194c684' => array('Scaling investments requires', '<p>Track total capital commitments, outstanding debt, contingent obligations and remaining cash reserves across projects. Assess whether simultaneous ventures share the same developer, site market or funding source. Reinvestment increases exposure and may reduce liquidity; do not assume prior proceeds will arrive on schedule.</p>'),
+        'e6c6acc' => array('Effective risk management', '<p>Test what happens if sales prices fall, construction costs rise or completion is delayed. Establish how additional funding is approved, how losses and shortfalls are allocated, and whether a partner can decline a capital call. Consult the <a href="/safe-property-investment-in-dubai-uae/">investment risk guide</a> and obtain independent review of the actual terms.</p>'),
+        '95bd06a' => array('Technology is transforming', '<p>Agree a reporting package covering budgets, actual spend, commitments, construction progress, sales, cash balances and decision records. Use secure document access and version control. Verify payment instructions independently; a digital dashboard does not establish that underlying accounts or documents are accurate.</p>'),
+        'c92fcd1' => array('Developers play a crucial role', '<p>Review the developer\'s documented delivery history, current commitments, project identity, permits and contracted responsibilities. Use the <a href="https://dubailand.gov.ae/en/eservices/real-estate-project-status-landing/real-estate-project-status" target="_blank" rel="noopener noreferrer">DLD project status enquiry</a> where applicable and independently verify relevant records. Compare shortlisted projects using the <a href="/top-investment-projects-in-dubai/">investment project comparison guide</a>.</p>'),
+        '4b8365f' => array('Investors must define clear objectives', '<p>A development resale arrangement may depend on construction, sales and settlement timing; a rental holding arrangement depends on tenancy, costs and eventual disposal. Compare when capital is needed, when income may arrive, what happens on delays and how the agreement determines distributions.</p>'),
+        '3efde11' => array('Understanding tenant demand', '<p>If the partnership intends to hold rental assets, use comparable rental evidence rather than advertised yields. Check the operating model, management fees, maintenance, vacancy and reserves. Establish whether the reporting measure is gross rent, net operating income or distributable cash and compare like-for-like.</p>'),
+        '8712d73' => array('A successful Property Investment Partnership', '<p>Identify each party\'s role: landowner, capital provider, developer, project manager, contractor and independent professional adviser, where relevant. Set written scopes, compensation, reporting and conflicts-of-interest controls. An adviser acting for one party may not represent another party\'s interests.</p>'),
+        'e0ee841' => array('Every Property Investment Partnership', '<p>Review permitted transfers, approval rights, valuation methods, sale of the asset, buyout funding, timing and circumstances that trigger dissolution or settlement. Clarify what happens when partners disagree or funds are unavailable. An agreed exit mechanism is not a guarantee that a buyer or cash will be available.</p>'),
+        '0c54c0b' => array('Timing plays a crucial role', '<p>Test a base case, a lower-sales-price case, a slower-sales case and a higher-cost case, including combined adverse scenarios. Review whether committed funds cover the obligations in each case and where the funding gap would arise. Do not rely solely on forecasts of market peaks or troughs.</p>'),
+        'fc2d761' => array('Sustainability is becoming', '<p>Review actual construction specifications, evidence of relevant certifications, maintenance requirements, warranties and expected energy performance. Include lifecycle costs in comparisons and verify contractual responsibilities for upgrades and repairs. Environmental features do not guarantee higher rents or resale value.</p>'),
+        '26e8586' => array('Luxury real estate continues', '<p>For a luxury asset, assess net income, service charges, specialist fit-out, maintenance, privacy and the potential depth of the resale market. Consider how higher acquisition costs affect partner funding requirements. The <a href="/millionaires-invest-in-dubai-property/">luxury property investment guide</a> explains the asset-specific comparison factors.</p>'),
+        '516f22f' => array('While Dubai remains dominant', '<p>Evaluate each jurisdiction and property arrangement separately. Review local ownership and registration requirements, project approvals, tax and fee considerations, market evidence and operating responsibilities with appropriate independent advice. Do not assume arrangements applicable in Dubai automatically apply elsewhere.</p>'),
+        '38e952a' => array('Wealth creation is a primary goal', '<p>Compare actual cash contributed, cash received, remaining commitments and outstanding obligations with the agreed budget. Distinguish realized distributions from valuations and projected profits. Review whether reinvestment changes the agreed exposure, liquidity and governance terms before committing again.</p>'),
+        '354ba5e' => array('The future of Property Investment Partnership', '<p>Update the original assumptions when recorded market evidence, construction schedules, costs, financing conditions or relevant requirements change. Record what changed, its possible effect on the budget, and any decisions required from partners. Avoid treating future technology or market growth as certain.</p>'),
+        '269c694' => array('In conclusion, Property Investment Partnership', '<p>Before proceeding, confirm the project and counterparties, ownership structure, contributions, payment instructions, governance, budget, distributions, losses, capital calls, reporting and exit terms. Obtain project-specific written terms and independent legal, financial and tax advice. This guide is general information, not an offer, recommendation or promised return.</p>'),
+    );
+    if (isset($blocks[$id]) && strpos(wp_strip_all_tags($content), $blocks[$id][0]) !== false) {
+        return $blocks[$id][1];
+    }
+    return $content;
+}, 200, 2);
+add_filter('elementor/frontend/the_content', function($content) {
+    if (is_admin() || !is_page(9981)) { return $content; }
+    $pairs = array(
+        'Types of Real Estate Partnerships' => 'Comparing Co-Ownership, Joint Ventures and Pooled Structures',
+        'Investment Opportunities Through Partnerships' => 'Evaluating Partnership Opportunities',
+        'Legal Framework and Regulations' => 'Legal Structure, Licences and Written Agreements',
+        'Partnership for Foreign Investors' => 'Considerations for International Partners',
+        'Role of Investment Networks' => 'Checking Introducers, Advisers and Platforms',
+        'Strategic Co-Investment Approaches' => 'Agreeing Objectives, Contributions and Responsibilities',
+        'High ROI Areas for Partnerships' => 'Assessing Location and Market Risk',
+        'Property Syndicates and Group Investments' => 'Pooled Capital, Syndicates and Investor Rights',
+        'Funding and Financial Structuring' => 'Capital Contributions, Debt and Distribution Rules',
+        'Collaboration and Business Growth' => 'Governance and Approval Rights',
+        'Advanced Strategies for Scaling Property Investment Partnership in Dubai' => 'Multiple Projects and Capital Exposure',
+        'Risk Management in Collaborative Investments' => 'Cost Overruns, Delays and Loss Allocation',
+        'Technology and Digital Platforms in Partnerships' => 'Project Reporting and Document Controls',
+        'Role of Developers in Partnership Success' => 'Developer and Project Due Diligence',
+        'Short-Term vs Long-Term Partnership Goals' => 'Development Resale Versus Rental Holding',
+        'Market Demand and Tenant Trends' => 'Rental Assumptions and Vacancy Risk',
+        'Building a Strong Investment Team' => 'Independent Advisers and Responsibility Allocation',
+        'Exit Strategies in Property Partnerships' => 'Partner Exit, Buyout and Dispute Terms',
+        'Leveraging Market Cycles for Profit' => 'Scenario Analysis and Timing Risk',
+        'Sustainable and Green Investment Trends' => 'Sustainability, Specification and Lifecycle Costs',
+        'Luxury Segment Growth in Partnerships' => 'Premium Assets in a Shared Investment',
+        'Expanding Across UAE Markets' => 'Cross-Emirate Project Comparisons',
+        'Building Long-Term Wealth Through Partnerships' => 'Monitoring Realized Results and Distributions',
+        'Future Trends in Property Partnerships' => 'Reviewing Changes to the Investment Case',
+        'Conclusion: Why Choose Property Partnerships' => 'Final Partnership Due Diligence Checklist',
+    );
+    foreach ($pairs as $old => $new) {
+        $content = str_replace('<h2 class="elementor-heading-title elementor-size-default">'.$old.'</h2>', '<h2 class="elementor-heading-title elementor-size-default">'.$new.'</h2>', $content);
+        $content = str_replace('<h2 class="elementor-heading-title elementor-size-default">'.$old.' </h2>', '<h2 class="elementor-heading-title elementor-size-default">'.$new.'</h2>', $content);
+        $content = str_replace('<span class="elementor-icon-list-text">'.$old.'</span>', '<span class="elementor-icon-list-text">'.$new.'</span>', $content);
+    }
+    return $content;
+}, 240);
