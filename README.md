@@ -285,6 +285,8 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 42 (18 December):** query-level intent review; three legacy overview sections rewritten, five contextual specialist links verified, and unsupported claims removed from the revised sections. Three H2 labels remain pending. [Verification](evidence/phase-42-investment-overview-verification-2026-12-18.md) · [Implementation](implementation/phase-42-investment-overview-intent.php). No new authenticated metrics published.
 
+- **Phase 43 (18 December):** nine legacy overview sections rewritten, twelve H2s corrected (including Phase 42 pending headings), all nineteen table-of-contents labels and anchor targets verified, eight contextual link placements added. [Verification](evidence/phase-43-overview-verification-2026-12-18.md) · [Implementation](implementation/phase-43-overview-content-headings.php) · [TOC correction](implementation/phase-43b-overview-toc-correction.php).
+
 No new ranking or Google indexing outcomes claimed. Existing readiness scorecard remains a provisional estimate as of Phase 37; mobile, signed-out and further search outcome checks remain open.
 
 ## Critical findings
