@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 76 (18 December 2026)
+### Latest live SEO implementation — Phase 77 (18 December 2026)
+
+Optimized the profitable-business guide using a private search-opportunity review. The live article now has six scannable cost-driver comparisons and six decision inputs, one new contextual link distinguishing business operation from property investment, neutral project-specific promotional wording, aligned meta and BlogPosting descriptions and the visible revision date. 23/23 existing contents anchors resolve; SEO title, canonical and index/follow retained.
+
+![Phase 77 business guide comparison and verified editorial implementation](evidence/phase-77-business-guide-implementation.svg)
+
+[Before-and-after implementation and live QA](evidence/phase-77-business-guide-editorial-and-metadata-verification-2026-12-18.md) · [Live business guide](https://zenithdeveloper.com/top-profitable-businesses-in-dubai/). New authenticated metrics and inspection results are kept private pending disclosure approval. No post-change ranking, traffic or enquiry uplift claimed.
+
+### Live SEO implementation — Phase 76 (18 December 2026)
 
 Aligned the existing BlogPosting descriptions and modification date on both revised interior-design articles. Both pages retain a single BlogPosting, original datePublished, image, publisher, existing SEO title and self-canonical. **Both Google live tests reported availability and index eligibility; tested HTML contained the revised navigation heading and the updated BlogPosting description/date.** These two URL-level findings are approved for public disclosure; they do not establish post-revision index inclusion or traffic growth.
 
@@ -81,7 +89,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 76 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 77 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -120,6 +128,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 75 follow-up:** 40/40 revised editorial sections, headings, matching contents labels and existing anchors verified; four contextual links and two neutral banner corrections rendered. No score increase or measured traffic improvement claimed. [Evidence](evidence/phase-75-interior-content-and-navigation-verification-2026-12-18.md).
 
 **Phase 76 follow-up:** two existing BlogPosting schema nodes aligned with revised metadata; both approved Google live tests confirmed availability, index eligibility, revised navigation heading and updated schema. No additional SEO readiness adjustment. [Evidence](evidence/phase-76-interior-schema-and-approved-google-live-tests-2026-12-18.md).
+
+**Phase 77 follow-up:** business-guide direct answer and comparison improved, 23/23 target anchors preserved, contextual link and metadata/schema alignment verified. No additional SEO readiness adjustment. [Evidence](evidence/phase-77-business-guide-editorial-and-metadata-verification-2026-12-18.md).
 
 ## Search Console baseline
 
