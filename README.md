@@ -283,6 +283,8 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 41 (18 December):** four specialist guide URL inspections completed, all seven cluster URLs verified in the public XML page sitemap, and one targeted strategy-guide refresh submitted. [Verification](evidence/phase-41-investment-cluster-sitemap-2026-12-18.md). No new authenticated metrics published.
 
+- **Phase 42 (18 December):** query-level intent review; three legacy overview sections rewritten, five contextual specialist links verified, and unsupported claims removed from the revised sections. Three H2 labels remain pending. [Verification](evidence/phase-42-investment-overview-verification-2026-12-18.md) · [Implementation](implementation/phase-42-investment-overview-intent.php). No new authenticated metrics published.
+
 No new ranking or Google indexing outcomes claimed. Existing readiness scorecard remains a provisional estimate as of Phase 37; mobile, signed-out and further search outcome checks remain open.
 
 ## Critical findings
