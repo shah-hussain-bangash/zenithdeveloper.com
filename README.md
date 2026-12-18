@@ -12,11 +12,11 @@
 
 ## Current SEO readiness — 18 December 2026 (Phase 58)
 
-![Zenith Developer complete SEO readiness scorecard: estimated 86% readiness, nine category scores and targets, mobile verification and pending checks](evidence/seo-readiness-scorecard-phase-58-2026-12-18.svg)
+![Zenith Developer SEO readiness scorecard: provisional 86.2%, nine category scores and targets, targeted technical adjustment and pending verification](evidence/seo-readiness-scorecard-phase-65-2026-12-18.svg)
 
-**Estimated overall readiness: 86% (82–89% judgmental range).** Rounded equal-weight mean of nine editorial category estimates (85.89% before rounding, versus 85.22% at Phase 50), not a Google or Lighthouse score. Fresh signed-in mobile sample: 13/13 pages passed basic metadata/H1/canonical/directive and sitemap-membership checks; 12/13 body widths fit, with Zenith J1 body scroll width 535px versus 375px available (root width fit); 7/7 investment article markup aligned, 134/134 TOC targets present, and 86 XML URL entries. Phase 57 adjusted 35 promotional widgets. Anonymous rendering parity, J1 mobile overflow, Core Web Vitals, formal sitewide schema validation, local profile verification and independent authoritative backlinks remain unresolved. No measured ranking, indexing or AI visibility uplift claimed.
+**Estimated overall readiness: 86.2% (prior judgmental range 82–89% retained).** Targeted Phase 65 recalculation of the same nine-category equal-weight editorial rubric: 86.22% versus 85.89% in Phase 58 (+0.33 percentage points). Technical SEO adjusted 86→89% following verified responsive remediation of J1, apartment list, Tower and floor-plan pages; other categories unchanged. This is not a fresh comprehensive crawl, Google score or measured ranking result. Phase 58's signed-in 13-page metadata, schema and sitemap sample remains historical evidence. Anonymous rendering parity, broader responsive/CTA functionality, Core Web Vitals, formal sitewide schema validation, local profile verification and independent authoritative backlinks remain unresolved. Current Search Console access was unavailable, so no new authenticated figures or search outcomes are claimed. [Phase 65 targeted review](evidence/phase-65-targeted-seo-readiness-review-2026-12-18.md).
 
-[Full-size current scorecard](evidence/seo-readiness-scorecard-phase-58-2026-12-18.svg) · [Phase 58 reassessment](evidence/phase-58-seo-reassessment-2026-12-18.md) · [Mobile and sitemap verification](evidence/phase-58-mobile-and-sitemap-verification-2026-12-18.json) · [Historical Phase 50 scorecard](evidence/seo-readiness-scorecard-2026-12-18.svg) · [Phase 50 reassessment](evidence/phase-50-seo-reassessment-2026-12-18.md) · [Historical Phase 37 scorecard](evidence/seo-readiness-scorecard-2026-12-17.svg).
+[Full-size current scorecard](evidence/seo-readiness-scorecard-phase-65-2026-12-18.svg) · [Phase 65 targeted review](evidence/phase-65-targeted-seo-readiness-review-2026-12-18.md) · [Historical Phase 58 scorecard](evidence/seo-readiness-scorecard-phase-58-2026-12-18.svg) · [Phase 58 reassessment](evidence/phase-58-seo-reassessment-2026-12-18.md) · [Mobile and sitemap verification](evidence/phase-58-mobile-and-sitemap-verification-2026-12-18.json) · [Historical Phase 50 scorecard](evidence/seo-readiness-scorecard-2026-12-18.svg) · [Phase 50 reassessment](evidence/phase-50-seo-reassessment-2026-12-18.md) · [Historical Phase 37 scorecard](evidence/seo-readiness-scorecard-2026-12-17.svg).
 
 **Phase 59 follow-up:** J1 phone body overflow fixed at five tested widths; separate tablet overflow remains open. Score unchanged pending comprehensive reassessment. [Mobile verification](evidence/phase-59-j1-mobile-overflow-verification-2026-12-18.md).
 
@@ -29,6 +29,8 @@
 **Phase 63 follow-up:** J1 Tower and floor-plan pages repaired; 15/15 measured responsive widths passed. CTA and asset functional verification pending. [Verification](evidence/phase-63-j1-tower-and-floorplan-verification-2026-12-18.md).
 
 **Phase 64 follow-up:** seven PDF URLs presented PDF MIME; Armas virtual tour passed five responsive width checks; desktop J1 registration dialog opened. Mobile booking and shared contact functionality remain unverified. No live changes or score increase. [Verification](evidence/phase-64-project-cta-and-virtual-tour-verification-2026-12-18.md).
+
+**Phase 65 follow-up:** technical category 86→89% based on documented responsive repairs, overall estimate 85.89→86.22% (86.2% displayed). No new Search Console measurement or live change. [Targeted review](evidence/phase-65-targeted-seo-readiness-review-2026-12-18.md).
 
 ## Search Console baseline
 
@@ -343,7 +345,9 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 64 (18 December):** 7/7 requested PDF resources presented PDF MIME, without HTTP status, full download or content verification; Armas tour loaded canvas and fit 5/5 tested widths; J1 desktop registration dialog opened. Mobile booking and shared contact functionality pending; hidden legacy brochure placeholder retained. No live edits. [Report](evidence/phase-64-project-cta-and-virtual-tour-verification-2026-12-18.md) · [JSON](evidence/phase-64-project-cta-asset-verification-2026-12-18.json).
 
-No new ranking or Google indexing outcomes claimed. The Phase 58 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, remaining mobile/contact CTA functionality, broader responsive checks, Core Web Vitals and further search outcome checks remain open.
+- **Phase 65 (18 December):** targeted rubric review credits Phases 59–64 technical evidence; technical 86→89%, overall calculated 85.89→86.22%. Current Search Console data unavailable in the browser; no site changes or fresh comprehensive audit. [Report](evidence/phase-65-targeted-seo-readiness-review-2026-12-18.md) · [Scorecard](evidence/seo-readiness-scorecard-phase-65-2026-12-18.svg).
+
+No new ranking or Google indexing outcomes claimed. The Phase 65 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, remaining mobile/contact CTA functionality, broader responsive checks, Core Web Vitals and further search outcome checks remain open.
 
 ## Critical findings
 
