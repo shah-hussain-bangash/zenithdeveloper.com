@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 93 (18 December 2026)
+### Latest live SEO implementation — Phase 94 (18 December 2026)
+
+Private Web and generative AI search review prioritized commercial development intent. Revised the search title and description, aligned the opening direct answer with commercial real estate development, added a four-stage evidence matrix (concept, construction, completed vacant and completed tenanted), and distinguished developer, contractor and landlord roles. Verified one matrix with accessible table headers, one H1, 12/12 contents targets, aligned SEO/OG metadata, original self-canonical and index/follow, and existing BlogPosting retained. Contained table scrolling at the sampled 946px viewport; full mobile and assistive-technology testing remains open.
+
+![Phase 94 commercial development decision matrix](evidence/phase-94-commercial-stage-matrix.svg)
+
+[Implementation, QA and measurement plan](evidence/phase-94-commercial-stage-verification-2026-12-18.md) · [Live commercial developer guide](https://zenithdeveloper.com/dubai-commercial-property-developers/). New authenticated metrics and inspection findings remain private. Post-change search visibility, CTR, traffic and lead uplift remain unmeasured.
+
+### Live SEO implementation — Phase 93 (18 December 2026)
 
 **AEO/GEO measurement:** reviewed the authenticated Google Search generative AI features report (beta) to prioritize an investment research page. Added a visible four-route comparison matrix after the existing direct answer: residential, commercial, off-plan and development participation; timing, evidence and key risk criteria. Verified one table with four rows, four column and four scoped row headings, one decision paragraph, one H1, existing self-canonical, index/follow, SEO metadata and BlogPosting. Horizontal scrolling is contained at the sampled 946px viewport. Full mobile testing remains open. No guaranteed returns or new ranking claims.
 
@@ -217,7 +225,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 93 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 94 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -276,6 +284,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 85 follow-up:** three named developer examples, five project reference links, seven evidence checks, 17/17 contents targets and aligned H1/Article metadata verified on the signed-in live guide. Score unchanged; post-change traffic impact remains unmeasured. [Report](evidence/phase-85-off-plan-developer-comparison-verification-2026-12-18.md).
 
 **Phase 86 follow-up:** three distinct J1 URL roles reviewed, two new prominent link placements, four retained project-resource links, updated SEO metadata and contact anchor movement verified. Wizard overlay may require dismissal; no enquiry submitted. Score unchanged; actual performance impact unmeasured. [Report](evidence/phase-86-zenith-j1-booking-path-verification-2026-12-18.md).
+
+**Phase 94 follow-up:** commercial development search-intent title, direct answer and four-stage matrix verified, including 12/12 contents targets. Provisional readiness unchanged. [Report](evidence/phase-94-commercial-stage-verification-2026-12-18.md).
 
 **Phase 93 follow-up:** AI-search opportunity prioritization and visible four-route comparison matrix verified. Provisional readiness remains unchanged. [Report](evidence/phase-93-ai-search-comparison-verification-2026-12-18.md).
 
