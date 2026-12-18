@@ -14,7 +14,7 @@ Fresh browser checks on homepage, seven investment cluster articles, Zenith J1, 
 - Public web extraction returned prior-month versions of strategy and partnership pages and could not retrieve homepage. Thus fresh anonymous/crawler HTML has not been established; signed-in results alone do not guarantee Google sees new rendering.
 
 ## Editorial estimate
-85% (judgmental range 81–88%). Rounded equal-weight mean of the nine categories below (85.22%). Earlier 84% Phase 37 was a qualitative estimate, so this is a revised assessment, not a measured one-point improvement. Content and internal-link estimates reflect the preceding four verified targeted remediation phases (81 rewritten sections; 20 contextual internal and 14 official reference placements). AEO reflects direct answers and checklists. No GEO visibility, technical, indexing or off-page uplift asserted. The percentages are editorial judgment, not an audit-derived pass ratio. Structured data, Local SEO and Core Web Vitals are not independently percentage-scored.
+85% (judgmental range 81–88%). Rounded equal-weight mean of the nine categories below (85.22%). Earlier 84% Phase 37 was a qualitative estimate, so this is a revised assessment, not a measured one-point improvement. Content and internal-link estimates reflect the preceding four verified targeted remediation phases (81 rewritten sections; 19 contextual internal and 14 official reference placements). AEO reflects direct answers and checklists. No GEO visibility, technical, indexing or off-page uplift asserted. The percentages are editorial judgment, not an audit-derived pass ratio. Structured data, Local SEO and Core Web Vitals are not independently percentage-scored.
 
 | Category | Estimate | Target | Basis |
 |---|---:|---:|---|
