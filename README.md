@@ -18,6 +18,8 @@
 
 [Full-size current scorecard](evidence/seo-readiness-scorecard-phase-58-2026-12-18.svg) · [Phase 58 reassessment](evidence/phase-58-seo-reassessment-2026-12-18.md) · [Mobile and sitemap verification](evidence/phase-58-mobile-and-sitemap-verification-2026-12-18.json) · [Historical Phase 50 scorecard](evidence/seo-readiness-scorecard-2026-12-18.svg) · [Phase 50 reassessment](evidence/phase-50-seo-reassessment-2026-12-18.md) · [Historical Phase 37 scorecard](evidence/seo-readiness-scorecard-2026-12-17.svg).
 
+**Phase 59 follow-up:** J1 phone body overflow fixed at five tested widths; separate tablet overflow remains open. Score unchanged pending comprehensive reassessment. [Mobile verification](evidence/phase-59-j1-mobile-overflow-verification-2026-12-18.md).
+
 ## Search Console baseline
 
 Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
@@ -319,7 +321,9 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 58 (18 December):** comprehensive reassessment of the same 13-page signed-in sample at 390×844 mobile viewport; 13/13 metadata/H1/canonical/directive and sitemap checks, 7/7 aligned article markup, 134/134 anchors, 86 XML entries and 12/13 fitting body widths. J1 body width overflow identified. Estimated readiness 86% (82–89%), not a measured ranking score. [Report](evidence/phase-58-seo-reassessment-2026-12-18.md) · [JSON](evidence/phase-58-mobile-and-sitemap-verification-2026-12-18.json) · [Scorecard](evidence/seo-readiness-scorecard-phase-58-2026-12-18.svg).
 
-No new ranking or Google indexing outcomes claimed. The Phase 58 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, J1 body width overflow, Core Web Vitals and further search outcome checks remain open.
+- **Phase 59 (18 December):** J1 mobile brochure CTA fixed via page-specific, mobile-only scoped CSS. Body width 535→360px at 390px viewport and 465→290px at 320px; five mobile widths plus 1024 and 1280px fit. Separate 768px tablet body overflow persisted on fresh reload; CTA link and popup classes preserved, but no click/form test. [Report](evidence/phase-59-j1-mobile-overflow-verification-2026-12-18.md) · [JSON](evidence/phase-59-j1-responsive-verification-2026-12-18.json) · [Implementation](implementation/phase-59-j1-mobile-positioning.php).
+
+No new ranking or Google indexing outcomes claimed. The Phase 58 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, separate J1 tablet body overflow, Core Web Vitals and further search outcome checks remain open.
 
 ## Critical findings
 
