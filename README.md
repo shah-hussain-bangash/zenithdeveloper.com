@@ -10,7 +10,7 @@
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 71 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 72 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -41,6 +41,8 @@
 **Phase 70 follow-up:** off-plan guide's Article description and editorial revision date aligned, 5/5 width checks and 17/17 contents anchors passed. Public search snapshot still shows older content; anonymous parity unresolved. [Report](evidence/phase-70-off-plan-schema-responsive-verification-2026-12-18.md).
 
 **Phase 71 traffic-growth priority:** matched-period review performed privately; historical developer review now links to the current comparison. Current comparison includes a concise 20-name shortlist, valid jump link, related guide, three risk-language corrections and aligned Article schema. No new authenticated metrics published or score adjustment. [Report](evidence/phase-71-traffic-growth-developer-intent-2026-12-18.md).
+
+**Phase 72 follow-up:** explicitly approved Google live-test findings for the off-plan developer guide and current 20-developer comparison: both available to Google and eligible for indexing, with revised content and Article schema observed in tested HTML. This does not establish post-revision index inclusion or increased traffic. [Approved live-test evidence](evidence/phase-72-approved-google-live-tests-2026-12-18.md).
 
 ## Search Console baseline
 
@@ -368,6 +370,8 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 - **Phase 70 (18 December):** off-plan guide Article description aligned to metadata and dateModified synchronized with visible 18 December revision; existing publication date, headline, canonical, directives and breadcrumb preserved. Five responsive viewport widths and 17 anchors passed in signed-in DOM. Independent public retrieval still showed older article snapshot; cache/origin cause not established. [Report](evidence/phase-70-off-plan-schema-responsive-verification-2026-12-18.md) · [JSON](evidence/phase-70-off-plan-schema-responsive-verification-2026-12-18.json) · [Implementation](implementation/phase-70-off-plan-article-schema.php).
 
 - **Phase 71 (18 December):** traffic-growth review and live developer-intent improvements. Two pages differentiated through current-guide navigation, 20-name summary and off-plan guide link; three promotional claims/disclaimers corrected, Article metadata aligned. Both self-canonicals and index directives preserved. Anonymous parity remains open; public snapshots were older than the verified signed-in versions. [Report](evidence/phase-71-traffic-growth-developer-intent-2026-12-18.md) · [JSON](evidence/phase-71-developer-intent-verification-2026-12-18.json) · [Implementation](implementation/phase-71-developer-traffic-intent.php).
+
+- **Phase 72 (18 December):** two explicitly approved Google live-test findings: revised off-plan and current 20-developer pages available to Google with revised content and Article descriptions and modification dates verified in tested HTML. No cache, hosting or security setting changes. [Approved evidence](evidence/phase-72-approved-google-live-tests-2026-12-18.md).
 
 No measured ranking uplift or aggregate indexing increase claimed. The Phase 67 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, remaining mobile/contact CTA functionality, broader responsive checks, Core Web Vitals and further search outcome checks remain open.
 
