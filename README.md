@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 86 (18 December 2026)
+### Latest live SEO implementation — Phase 87 (18 December 2026)
+
+A private search-opportunity review prioritized the residential and wider group project portfolio. Replaced marketing-only hero text with an explicit Zenith projects H1, two descriptive H2s and three location-specific residential descriptions and named project links. Clarified the varied group roles and the Zenith Tower A1/A2 portfolio context without implying sales stock. Verified one H1, all three residential project destinations, three existing section targets, retained BreadcrumbList, self-canonical and index/follow, aligned SEO/OG metadata and no horizontal text overflow at the checked 946 × 847 viewport. Original visual structure retained.
+
+![Phase 87 portfolio search intent and navigation QA](evidence/phase-87-zenith-project-portfolio.svg)
+
+[Before-and-after implementation and live QA](evidence/phase-87-zenith-project-portfolio-verification-2026-12-18.md) · [Live project portfolio](https://zenithdeveloper.com/residential-and-commercial-projects-in-dubai/). Signed-in live QA completed. New authenticated search metrics and inspection findings remain private; no post-change traffic, ranking or conversion gains claimed.
+
+### Live SEO implementation — Phase 86 (18 December 2026)
 
 Reviewed three distinct Zenith J1 self-canonical roles (overview, booking and construction progress). Improved the booking URL with JVC-specific title/description, booking preparation prompts, prominent contact-form and existing brochure links, and retained four contextual project-resource links. Verified one H1, existing BreadcrumbList, canonical and index/follow. Contact-link click reached the existing form anchor; the existing enquiry wizard can overlay the form, but closing it revealed the form. No test enquiry submitted. No redirects changed.
 
@@ -161,7 +169,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 86 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 87 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -220,6 +228,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 85 follow-up:** three named developer examples, five project reference links, seven evidence checks, 17/17 contents targets and aligned H1/Article metadata verified on the signed-in live guide. Score unchanged; post-change traffic impact remains unmeasured. [Report](evidence/phase-85-off-plan-developer-comparison-verification-2026-12-18.md).
 
 **Phase 86 follow-up:** three distinct J1 URL roles reviewed, two new prominent link placements, four retained project-resource links, updated SEO metadata and contact anchor movement verified. Wizard overlay may require dismissal; no enquiry submitted. Score unchanged; actual performance impact unmeasured. [Report](evidence/phase-86-zenith-j1-booking-path-verification-2026-12-18.md).
+
+**Phase 87 follow-up:** explicit portfolio H1, two descriptive H2s, three named residential project links, three section targets and matching SEO/social metadata verified on the signed-in live portfolio. Score unchanged; actual traffic impact and broader responsive retesting remain open. [Report](evidence/phase-87-zenith-project-portfolio-verification-2026-12-18.md).
 
 ## Search Console baseline
 
