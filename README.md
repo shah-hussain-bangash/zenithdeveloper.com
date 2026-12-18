@@ -32,6 +32,8 @@
 
 **Phase 65 follow-up:** technical category 86→89% based on documented responsive repairs, overall estimate 85.89→86.22% (86.2% displayed). No new Search Console measurement or live change. [Targeted review](evidence/phase-65-targeted-seo-readiness-review-2026-12-18.md).
 
+**Phase 66 follow-up:** Search Console and WordPress access restored; commercial property guide prioritized by recent search activity. Five promotional widgets corrected and fresh-live-verified; Google accepted the updated page into its priority crawl queue. No new authenticated metric values published; score remains provisional. [Report](evidence/phase-66-commercial-guide-content-and-indexing-2026-12-18.md).
+
 ## Search Console baseline
 
 Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
@@ -346,6 +348,8 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 - **Phase 64 (18 December):** 7/7 requested PDF resources presented PDF MIME, without HTTP status, full download or content verification; Armas tour loaded canvas and fit 5/5 tested widths; J1 desktop registration dialog opened. Mobile booking and shared contact functionality pending; hidden legacy brochure placeholder retained. No live edits. [Report](evidence/phase-64-project-cta-and-virtual-tour-verification-2026-12-18.md) · [JSON](evidence/phase-64-project-cta-asset-verification-2026-12-18.json).
 
 - **Phase 65 (18 December):** targeted rubric review credits Phases 59–64 technical evidence; technical 86→89%, overall calculated 85.89→86.22%. Current Search Console data unavailable in the browser; no site changes or fresh comprehensive audit. [Report](evidence/phase-65-targeted-seo-readiness-review-2026-12-18.md) · [Scorecard](evidence/seo-readiness-scorecard-phase-65-2026-12-18.svg).
+
+- **Phase 66 (18 December):** authenticated WordPress and Search Console access restored. Commercial property guide: 3 numeric projection placements replaced and 2 disclaimers strengthened, 5/5 verified after reload; title, metadata, H1, canonical, directives preserved. Google confirmed already indexed and accepted recrawl request; temporary sitemap processing error remains. No new search outcome or score increase. [Report](evidence/phase-66-commercial-guide-content-and-indexing-2026-12-18.md) · [JSON](evidence/phase-66-commercial-guide-verification-2026-12-18.json) · [Implementation](implementation/phase-66-commercial-guide-promotional-wording.php).
 
 No new ranking or Google indexing outcomes claimed. The Phase 65 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, remaining mobile/contact CTA functionality, broader responsive checks, Core Web Vitals and further search outcome checks remain open.
 
