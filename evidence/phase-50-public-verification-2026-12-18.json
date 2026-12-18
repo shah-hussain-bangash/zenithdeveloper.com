@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-18",
+  "scope": "Signed-in WordPress browser sample; XML displayed in browser. Not a full crawl, mobile/Lighthouse run or unauthenticated HTTP verification.",
+  "pages": [
+    {
+      "url": "https://zenithdeveloper.com/",
+      "title": "Zenith Developer | Dubai Homes & Off-Plan Projects",
+      "description": "Discover Dubai homes and off-plan projects by Zenith Developer. Explore Zenith J1, Armas and Manarina, flexible payment plans and our property development expertise.",
+      "canonical": "https://zenithdeveloper.com/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "From Vision to Landmark.\nExcellence at Every Stage."
+      ],
+      "h2": 10,
+      "types": [
+        "Place",
+        [
+          "LocalBusiness",
+          "Organization"
+        ],
+        "WebSite",
+        "ImageObject",
+        "WebPage"
+      ],
+      "article": null,
+      "times": [],
+      "tocCount": 0,
+      "tocMissing": [],
+      "externalDLD": [],
+      "viewport": [
+        946,
+        847
+      ],
+      "overflow": 0,
+      "images": 68,
+      "imagesWithoutAlt": 1
+    },
+    {
+      "url": "https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/",
+      "title": "Dubai Real Estate Investment Opportunities: Costs & Risks",
+      "description": "Compare Dubai real estate investment opportunities by property type, costs, risks and project terms before choosing where to invest.",
+      "canonical": "https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "Dubai Property Investment: Opportunities, Costs and Risks"
+      ],
+      "h2": 23,
+      "types": [
+        "BreadcrumbList",
+        "BlogPosting"
+      ],
+      "article": {
+        "dateModified": "2026-12-18",
+        "description": "Compare Dubai real estate investment opportunities by property type, costs, risks and project terms before choosing where to invest.",
+        "headline": "Dubai Property Investment: Opportunities, Costs and Risks"
+      },
+      "times": [
+        "2026-03-19T06:20:35+00:00",
+        "2026-12-18"
+      ],
+      "tocCount": 19,
+      "tocMissing": [],
+      "externalDLD": [
+        "https://dubailand.gov.ae/en/eservices/real-estate-project-status-landing",
+        "https://dubailand.gov.ae/en/eservices/real-estate-transaction/",
+        "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+        "https://dubailand.gov.ae/en/eservices/rental-index-overview/rental-index/?lang=en",
+        "https://dubailand.gov.ae/en/eservices/real-estate-project-status-landing/real-estate-project-status"
+      ],
+      "viewport": [
+        946,
+        847
+      ],
+      "overflow": 0,
+      "images": 31,
+      "imagesWithoutAlt": 1
+    },
+    {
+      "url": "https://zenithdeveloper.com/dubai-property-investment-strategies/",
+      "title": "Dubai Property Investment Strategies: Cash Flow & Growth",
+      "description": "Compare Dubai property investment strategies for rental cash flow, long-term growth and off-plan investment. Plan your costs, risks and exit.",
+      "canonical": "https://zenithdeveloper.com/dubai-property-investment-strategies/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "Dubai Property Investment Strategies for Cash Flow and Growth"
+      ],
+      "h2": 31,
+      "types": [
+        "BreadcrumbList",
+        "BlogPosting"
+      ],
+      "article": {
+        "dateModified": "2026-12-18",
+        "description": "Compare Dubai property investment strategies for rental cash flow, long-term growth and off-plan investment. Plan your costs, risks and exit.",
+        "headline": "Dubai Property Investment Strategies for Cash Flow and Growth"
+      },
+      "times": [
+        "2026-02-28T06:29:11+00:00",
+        "2026-12-18"
+      ],
+      "tocCount": 27,
+      "tocMissing": [],
+      "externalDLD": [
+        "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+        "https://dubailand.gov.ae/en/eservices/real-estate-project-status-landing/real-estate-project-status",
+        "https://dubailand.gov.ae/en/eservices/rental-index-overview/rental-index/?lang=en"
+      ],
+      "viewport": [
+        946,
+        847
+      ],
+      "overflow": 0,
+      "images": 31,
+      "imagesWithoutAlt": 1
+    },
+    {
+      "url": "https://zenithdeveloper.com/millionaires-invest-in-dubai-property/",
+      "title": "Dubai Luxury Property Investment for High-Net-Worth Buyers",
+      "description": "Compare Dubai luxury property investment options and what to ask developers serving high-net-worth buyers: locations, project terms and risks.",
+      "canonical": "https://zenithdeveloper.com/millionaires-invest-in-dubai-property/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "Dubai Luxury Property Investment for High-Net-Worth Buyers"
+      ],
+      "h2": 28,
+      "types": [
+        "BreadcrumbList",
+        "BlogPosting"
+      ],
+      "article": {
+        "dateModified": "2026-12-18",
+        "description": "Compare Dubai luxury property investment options and what to ask developers serving high-net-worth buyers: locations, project terms and risks.",
+        "headline": "Dubai Luxury Property Investment for High-Net-Worth Buyers"
+      },
+      "times": [
+        "2026-02-28T06:56:33+00:00",
+        "2026-12-18"
+      ],
+      "tocCount": 24,
+      "tocMissing": [],
+      "externalDLD": [
+        "https://dubailand.gov.ae/en/eservices/real-estate-transaction/",
+        "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+        "https://dubailand.gov.ae/en/eservices/real-estate-project-status-landing/real-estate-project-status",
+        "https://dubailand.gov.ae/en/eservices/rental-index-overview/rental-index/?lang=en"
+      ],
+      "viewport": [
+        946,
+        847
+      ],
+      "overflow": 0,
+      "images": 31,
+      "imagesWithoutAlt": 1
+    },
+    {
+      "url": "https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/",
+      "title": "Property Investment in Dubai | Risk & Safety Guide",
+      "description": "Learn how to assess property investment risks in Dubai, verify developers and projects, compare financing and ownership costs, and plan your exit.",
+      "canonical": "https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "Property Investment Risks in Dubai: Due Diligence and Safety Checklist"
+      ],
+      "h2": 16,
+      "types": [
+        "BreadcrumbList",
+        "BlogPosting"
+      ],
+      "article": {
+        "dateModified": "2026-12-18",
+        "description": "Learn how to assess property investment risks in Dubai, verify developers and projects, compare financing and ownership costs, and plan your exit.",
+        "headline": "Property Investment Risks in Dubai: Due Diligence and Safety Checklist"
+      },
+      "times": [
+        "2026-04-27T10:13:33+00:00",
+        "2026-12-18"
+      ],
+      "tocCount": 12,
+      "tocMissing": [],
+      "externalDLD": [
+        "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+        "https://dubailand.gov.ae/en/eservices/real-estate-project-status-landing/real-estate-project-status",
+        "https://dubailand.gov.ae/en/eservices/verify-title-deed-overview/verify-title-deed/",
+        "https://dubailand.gov.ae/en/eservices/property-status-overview/property-status/",
+        "https://dubailand.gov.ae/en/eservices/service-charge-index-overview/service-charge-index/"
+      ],
+      "viewport": [
+        946,
+        847
+      ],
+      "overflow": 0,
+      "images": 31,
+      "imagesWithoutAlt": 1
+    },
+    {
+      "url": "https://zenithdeveloper.com/property-investment-partnership-in-dubai/",
+      "title": "Property Investment Partnership in Dubai: Terms & Risks",
+      "description": "Compare property investment partnership in Dubai: capital contributions, governance, costs, profit distribution, project risks and exit terms.",
+      "canonical": "https://zenithdeveloper.com/property-investment-partnership-in-dubai/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "Property Investment Partnerships in Dubai: Structures, Terms and Risks"
+      ],
+      "h2": 32,
+      "types": [
+        "BreadcrumbList",
+        "BlogPosting"
+      ],
+      "article": {
+        "dateModified": "2026-12-18",
+        "description": "Compare property investment partnership in Dubai: capital contributions, governance, costs, profit distribution, project risks and exit terms.",
+        "headline": "Property Investment Partnerships in Dubai: Structures, Terms and Risks"
+      },
+      "times": [
+        "2026-03-26T11:07:39+00:00",
+        "2026-12-18"
+      ],
+      "tocCount": 28,
+      "tocMissing": [],
+      "externalDLD": [
+        "https://dubailand.gov.ae/en/eservices/real-estate-project-status-landing/real-estate-project-status",
+        "https://dubailand.gov.ae/en/open-data/real-estate-data/"
+      ],
+      "viewport": [
+        946,
+        847
+      ],
+      "overflow": 0,
+      "images": 31,
+      "imagesWithoutAlt": 1
+    },
+    {
+      "url": "https://zenithdeveloper.com/top-investment-projects-in-dubai/",
+      "title": "Investment Projects in Dubai | Property Options",
+      "description": "Explore investment projects in Dubai by location and property type, including Zenith’s developments. Request current project details and payment terms.",
+      "canonical": "https://zenithdeveloper.com/top-investment-projects-in-dubai/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "Investment Projects in Dubai: How to Compare"
+      ],
+      "h2": 17,
+      "types": [
+        "BreadcrumbList",
+        "BlogPosting"
+      ],
+      "article": {
+        "dateModified": "2026-12-17T09:00:48+00:00",
+        "description": "Explore investment projects in Dubai by location and property type, including Zenith’s developments. Request current project details and payment terms.",
+        "headline": "Investment Projects in Dubai: How to Compare"
+      },
+      "times": [
+        "2026-03-25T11:25:57+00:00",
+        "2026-12-17T09:00:48+00:00"
+      ],
+      "tocCount": 13,
+      "tocMissing": [],
+      "externalDLD": [
+        "https://dubailand.gov.ae/en/eservices/real-estate-project-status-landing",
+        "https://dubailand.gov.ae/en/open-data/real-estate-data/"
+      ],
+      "viewport": [
+        946,
+        847
+      ],
+      "overflow": 0,
+      "images": 31,
+      "imagesWithoutAlt": 1
+    },
+    {
+      "url": "https://zenithdeveloper.com/best-dubai-property-for-investors-uae/",
+      "title": "Best Property Investment in Dubai: How to Choose",
+      "description": "Find the best property investment in Dubai for your goals. Compare ready and off-plan homes, areas, ownership costs and risks with a buying checklist.",
+      "canonical": "https://zenithdeveloper.com/best-dubai-property-for-investors-uae/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "How to Choose the Best Property Investment in Dubai"
+      ],
+      "h2": 15,
+      "types": [
+        "BreadcrumbList",
+        "BlogPosting"
+      ],
+      "article": {
+        "dateModified": "2026-12-18",
+        "description": "Find the best property investment in Dubai for your goals. Compare ready and off-plan homes, areas, ownership costs and risks with a buying checklist.",
+        "headline": "How to Choose the Best Property Investment in Dubai"
+      },
+      "times": [
+        "2026-04-16T06:50:58+00:00",
+        "2026-12-18"
+      ],
+      "tocCount": 11,
+      "tocMissing": [],
+      "externalDLD": [
+        "https://dubailand.gov.ae/en/open-data/real-estate-data/",
+        "https://dubailand.gov.ae/en/eservices/real-estate-project-status-landing"
+      ],
+      "viewport": [
+        946,
+        847
+      ],
+      "overflow": 0,
+      "images": 31,
+      "imagesWithoutAlt": 1
+    },
+    {
+      "url": "https://zenithdeveloper.com/zenith-j1/",
+      "title": "Zenith J1 Dubai | Apartment Booking & Enquiries",
+      "description": "Explore Zenith J1 in Jumeirah Village Circle, Dubai. Request the brochure, enquire about apartments and confirm booking details with Zenith.",
+      "canonical": "https://zenithdeveloper.com/zenith-j1/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "Zenith J1 Apartment Booking In JVC"
+      ],
+      "h2": 17,
+      "types": [
+        "BreadcrumbList"
+      ],
+      "article": null,
+      "times": [],
+      "tocCount": 0,
+      "tocMissing": [],
+      "externalDLD": [],
+      "viewport": [
+        1920,
+        855
+      ],
+      "overflow": 0,
+      "images": 120,
+      "imagesWithoutAlt": 1
+    },
+    {
+      "url": "https://zenithdeveloper.com/zenith-armas/",
+      "title": "Armas by Zenith | Dubai South Apartments",
+      "description": "Discover Armas by Zenith in Dubai South, with studio, one- and two-bedroom apartments, floor plans, leisure amenities and payment-plan options.",
+      "canonical": "https://zenithdeveloper.com/zenith-armas/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "Armas"
+      ],
+      "h2": 19,
+      "types": [
+        "BreadcrumbList"
+      ],
+      "article": null,
+      "times": [],
+      "tocCount": 0,
+      "tocMissing": [],
+      "externalDLD": [],
+      "viewport": [
+        1920,
+        855
+      ],
+      "overflow": 0,
+      "images": 65,
+      "imagesWithoutAlt": 1
+    },
+    {
+      "url": "https://zenithdeveloper.com/manarina/",
+      "title": "Manarina Dubai South | Apartments by Zenith Developer",
+      "description": "Explore Manarina in Dubai South: studio, one- and two-bedroom residences, floor plans, amenities and payment options. Enquire with Zenith.",
+      "canonical": "https://zenithdeveloper.com/manarina/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "Manarina"
+      ],
+      "h2": 26,
+      "types": [
+        "BreadcrumbList"
+      ],
+      "article": null,
+      "times": [],
+      "tocCount": 0,
+      "tocMissing": [],
+      "externalDLD": [],
+      "viewport": [
+        1920,
+        855
+      ],
+      "overflow": 0,
+      "images": 43,
+      "imagesWithoutAlt": 1
+    },
+    {
+      "url": "https://zenithdeveloper.com/contact/",
+      "title": "Contact Zenith Developer | Dubai Sales & Enquiries",
+      "description": "Contact Zenith Developer for Dubai property enquiries, project availability, floor plans and payment options. Arrange a visit or speak with our sales team.",
+      "canonical": "https://zenithdeveloper.com/contact/",
+      "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "Your next chapter\nstarts here."
+      ],
+      "h2": 3,
+      "types": [
+        "Place",
+        [
+          "LocalBusiness",
+          "Organization"
+        ],
+        "WebSite",
+        "ImageObject",
+        "BreadcrumbList",
+        "ContactPage"
+      ],
+      "article": null,
+      "times": [],
+      "tocCount": 0,
+      "tocMissing": [],
+      "externalDLD": [],
+      "viewport": [
+        1920,
+        855
+      ],
+      "overflow": 0,
+      "images": 26,
+      "imagesWithoutAlt": 1
+    },
+    {
+      "url": "https://zenithdeveloper.com/zenith-pooled-investment-offer/",
+      "title": "Pooled Investment in Dubai Property | Zenith Developer",
+      "description": "Explore pooled investment in Dubai property with Zenith Developer, including development-stage entry, resale support and project-specific investment options.",
+      "canonical": "https://zenithdeveloper.com/zenith-pooled-investment-offer/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "h1": [
+        "ZENITH POOLED INVESTMENT OFFER"
+      ],
+      "h2": 9,
+      "types": [
+        "BreadcrumbList"
+      ],
+      "article": null,
+      "times": [],
+      "tocCount": 0,
+      "tocMissing": [],
+      "externalDLD": [],
+      "viewport": [
+        1920,
+        855
+      ],
+      "overflow": 0,
+      "images": 28,
+      "imagesWithoutAlt": 1
+    }
+  ],
+  "robotsText": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://zenithdeveloper.com/sitemap_index.xml",
+  "sitemapIndex": [
+    "https://zenithdeveloper.com/post-sitemap.xml",
+    "https://zenithdeveloper.com/page-sitemap.xml"
+  ],
+  "pageSitemap": [
+    "https://zenithdeveloper.com/",
+    "https://zenithdeveloper.com/property-investment-partnership-in-dubai/",
+    "https://zenithdeveloper.com/millionaires-invest-in-dubai-property/",
+    "https://zenithdeveloper.com/dubai-property-investment-strategies/",
+    "https://zenithdeveloper.com/best-dubai-property-for-investors-uae/",
+    "https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/",
+    "https://zenithdeveloper.com/zenith-j1/",
+    "https://zenithdeveloper.com/zenith-j1-apartments/",
+    "https://zenithdeveloper.com/zenith-j1-tower/",
+    "https://zenithdeveloper.com/inhouse-property-development-services-in-dubai/",
+    "https://zenithdeveloper.com/real-estate-joint-venture-opportunities/",
+    "https://zenithdeveloper.com/benefits-of-dubai-joint-venture-property/",
+    "https://zenithdeveloper.com/full-service-dubai-real-estate-developer/",
+    "https://zenithdeveloper.com/full-inhouse-construction-services-in-dubai/",
+    "https://zenithdeveloper.com/real-estate-development-partnerships/",
+    "https://zenithdeveloper.com/zenith-j1-plan/",
+    "https://zenithdeveloper.com/project-zenith-developer/",
+    "https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/",
+    "https://zenithdeveloper.com/dubai-family-investment-properties/",
+    "https://zenithdeveloper.com/best-off-plan-developers-in-dubai/",
+    "https://zenithdeveloper.com/top-20-property-developers-in-dubai/",
+    "https://zenithdeveloper.com/top-investment-projects-in-dubai/",
+    "https://zenithdeveloper.com/investment-properties-in-dubai-south/",
+    "https://zenithdeveloper.com/dubai-south-property-developers/",
+    "https://zenithdeveloper.com/dubais-top-20-selected-developers/",
+    "https://zenithdeveloper.com/how-does-zenith-add-value-to-the-property/",
+    "https://zenithdeveloper.com/zenith-j1-2/",
+    "https://zenithdeveloper.com/joint-venture-partnership/",
+    "https://zenithdeveloper.com/zenith-pooled-investment-offer/",
+    "https://zenithdeveloper.com/zenith-development-partnership/",
+    "https://zenithdeveloper.com/blog/",
+    "https://zenithdeveloper.com/property-investment-opportunities-in-dubai/",
+    "https://zenithdeveloper.com/contact/",
+    "https://zenithdeveloper.com/best-real-estate-developer-in-dubai/",
+    "https://zenithdeveloper.com/armas-zenith-virtual-tour/",
+    "https://zenithdeveloper.com/zenith-armas/",
+    "https://zenithdeveloper.com/manarina/",
+    "https://zenithdeveloper.com/dubai-investors-property-partnerships/",
+    "https://zenithdeveloper.com/invest-in-dubai-real-estate-partnership/",
+    "https://zenithdeveloper.com/dubai-investment-ready-properties/",
+    "https://zenithdeveloper.com/dubai-south-property-development/",
+    "https://zenithdeveloper.com/in-house-project-execution-dubai/",
+    "https://zenithdeveloper.com/modern-luxury-interior-designs-dubai/",
+    "https://zenithdeveloper.com/dubai-south-investment-projects-for-investors/",
+    "https://zenithdeveloper.com/dubai-real-estate-partnership-benefits/",
+    "https://zenithdeveloper.com/luxury-interior-design-services-dubai/",
+    "https://zenithdeveloper.com/dubai-premium-property-developments/",
+    "https://zenithdeveloper.com/dubai-real-estate-joint-venture-partnerships/",
+    "https://zenithdeveloper.com/one-of-the-top-10-developers-in-dubai/",
+    "https://zenithdeveloper.com/joint-venture-in-property-development/",
+    "https://zenithdeveloper.com/dubai-pool-investment-opportunities/",
+    "https://zenithdeveloper.com/best-developer-with-full-inhouse-services/",
+    "https://zenithdeveloper.com/high-roi-projects-in-dubai-south/",
+    "https://zenithdeveloper.com/luxury-interior-design-dubai/",
+    "https://zenithdeveloper.com/high-roi-property-projects-in-dubai-south/",
+    "https://zenithdeveloper.com/one-of-top-20-developers-in-dubai/",
+    "https://zenithdeveloper.com/joint-venture-partnership-in-dubai/",
+    "https://zenithdeveloper.com/real-estate-investment-partnership/",
+    "https://zenithdeveloper.com/dubai-south-residential-developers/",
+    "https://zenithdeveloper.com/dubai-commercial-property-developers/",
+    "https://zenithdeveloper.com/best-dubai-south-property-developers/",
+    "https://zenithdeveloper.com/dubai-south-real-estate-developers/",
+    "https://zenithdeveloper.com/top-developers-in-dubai-south/",
+    "https://zenithdeveloper.com/dubai-south-developer-projects/",
+    "https://zenithdeveloper.com/top-profitable-businesses-in-dubai/",
+    "https://zenithdeveloper.com/apartment-buying-tips-for-families/",
+    "https://zenithdeveloper.com/affordable-family-apartment-tips/",
+    "https://zenithdeveloper.com/pool-investment-partnership-in-dubai/",
+    "https://zenithdeveloper.com/residential-and-commercial-projects-in-dubai/",
+    "https://zenithdeveloper.com/zenith-subdevelopment-offer/",
+    "https://zenithdeveloper.com/zenith-plot-owner-offer/",
+    "https://zenithdeveloper.com/zenith-off-plan-offer/",
+    "https://zenithdeveloper.com/terms-condition/",
+    "https://zenithdeveloper.com/privacy-policy/",
+    "https://zenithdeveloper.com/zenith/",
+    "https://zenithdeveloper.com/top-investment-projects-in-dubai-south/",
+    "https://zenithdeveloper.com/dubai-real-estate-innovation-developers/",
+    "https://zenithdeveloper.com/setup-property-development-company/",
+    "https://zenithdeveloper.com/what-risks-are-involved-in-real-estate-investments/",
+    "https://zenithdeveloper.com/understanding-the-ai-revolution-impacting-jobs-and-economies/",
+    "https://zenithdeveloper.com/how-to-invest-in-real-estate-in-uae/",
+    "https://zenithdeveloper.com/properties-for-sale-in-dubai/",
+    "https://zenithdeveloper.com/competition/"
+  ],
+  "postSitemap": [
+    "https://zenithdeveloper.com/2024/03/why-choose-zenith-group-for-real-estate-investment-in-the-uae/",
+    "https://zenithdeveloper.com/2024/03/how-can-we-ensure-that-an-off-plan-project-meets-the-clients-expectations-2/",
+    "https://zenithdeveloper.com/2024/05/how-nfts-are-transforming-real-estate-industry/"
+  ],
+  "score": {
+    "overall": 85,
+    "range": [
+      81,
+      88
+    ],
+    "method": "Rounded equal-weight mean of nine editorial category estimates; not official or measured. Range is judgmental, not statistical.",
+    "categories": [
+      {
+        "category": "On-page SEO",
+        "estimate": 94,
+        "target": 98
+      },
+      {
+        "category": "Content SEO",
+        "estimate": 93,
+        "target": 95
+      },
+      {
+        "category": "Internal linking",
+        "estimate": 94,
+        "target": 95
+      },
+      {
+        "category": "Technical SEO",
+        "estimate": 86,
+        "target": 100
+      },
+      {
+        "category": "Keyword differentiation",
+        "estimate": 85,
+        "target": 95
+      },
+      {
+        "category": "AEO optimization",
+        "estimate": 88,
+        "target": 95
+      },
+      {
+        "category": "GEO optimization",
+        "estimate": 82,
+        "target": 95
+      },
+      {
+        "category": "Google indexing",
+        "estimate": 75,
+        "target": 95
+      },
+      {
+        "category": "Off-page SEO & authority",
+        "estimate": 70,
+        "target": 95
+      }
+    ]
+  },
+  "limitations": [
+    "Current public search extraction showed historical copies for two guides and could not retrieve homepage; not an independent live anonymous check.",
+    "Mobile performance, CWV lab and field verification, sitewide schema validation, business profile audit and independent link acquisition remain unresolved.",
+    "No authenticated Search Console data or identifiers newly published. No ranking effect claimed."
+  ]
+}
