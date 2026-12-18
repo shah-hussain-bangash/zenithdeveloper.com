@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 89 (18 December 2026)
+### Latest live SEO implementation — Phase 90 (18 December 2026)
+
+A private cluster-level search report and three exact-query page-distribution checks identified overlapping developer and investment research intent. Assigned four distinct public page roles: developer selection, investment feasibility, location/community research, and project-level shortlisting. Rewrote the selected investment-projects guide: 18 differentiated sections, 35 paragraphs, six contextual links including two named portfolio examples and links to distinct guide destinations, 18/18 matching contents targets, one H1, aligned SEO title/description and existing BlogPosting headline and visible/schema revision date. Final signed-in render verified after correcting a legacy whitespace mismatch. Original URL, self-canonical and index/follow retained; Open Graph timestamp still needs alignment.
+
+![Phase 90 Dubai South four-role content architecture and verified implementation](evidence/phase-90-dubai-south-cluster-architecture.svg)
+
+[Cluster audit and implementation verification](evidence/phase-90-dubai-south-cluster-audit-2026-12-18.md) · [Live project shortlist](https://zenithdeveloper.com/dubai-south-investment-projects-for-investors/). Private authenticated search metrics and inspection findings not published. Overlap does not establish causal cannibalization; ranking and traffic outcomes remain unmeasured.
+
+### Live SEO implementation — Phase 89 (18 December 2026)
 
 A private search-opportunity review identified overlap between the two Dubai South developer URLs, alongside investment-specific intent. Differentiated the second page around investment feasibility: acquisition budget, rental yield, payment schedules, ready/off-plan risks, scenario planning and exit strategy. Rewrote 14 sections and 27 paragraphs, added five contextual link placements including the developer-comparison guide, verified 14/14 matching contents targets, one H1, aligned SEO/OG title and description, existing BlogPosting headline and visible/schema revision date. Both URLs and their self-canonicals remain; index/follow retained. Open Graph modification timestamp remains a follow-up.
 
@@ -185,7 +193,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 89 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 90 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -244,6 +252,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 85 follow-up:** three named developer examples, five project reference links, seven evidence checks, 17/17 contents targets and aligned H1/Article metadata verified on the signed-in live guide. Score unchanged; post-change traffic impact remains unmeasured. [Report](evidence/phase-85-off-plan-developer-comparison-verification-2026-12-18.md).
 
 **Phase 86 follow-up:** three distinct J1 URL roles reviewed, two new prominent link placements, four retained project-resource links, updated SEO metadata and contact anchor movement verified. Wizard overlay may require dismissal; no enquiry submitted. Score unchanged; actual performance impact unmeasured. [Report](evidence/phase-86-zenith-j1-booking-path-verification-2026-12-18.md).
+
+**Phase 90 follow-up:** private cluster-level and three exact-query checks informed four distinct page roles. Verified 18 rewritten sections, 35 paragraphs, six contextual links and 18/18 navigation targets on the selected live project-shortlist guide. Provisional readiness unchanged; traffic and post-change query distribution pending. [Report](evidence/phase-90-dubai-south-cluster-audit-2026-12-18.md).
 
 **Phase 89 follow-up:** 14 rewritten investment sections, 27 paragraphs, 14/14 valid contents targets and five contextual links verified on the signed-in live page. Distinct investment-feasibility intent and aligned title, description and article headline. Provisional readiness remains unchanged; post-change query distribution and organic outcomes pending. [Report](evidence/phase-89-dubai-south-investment-intent-verification-2026-12-18.md).
 
