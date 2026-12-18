@@ -1,0 +1,75 @@
+name: Phase 54 homepage delivery diagnosis
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/phase-54-homepage-delivery.yml'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Compare public homepage request variants
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import urllib.request, urllib.error, json, datetime, time, hashlib
+          from html.parser import HTMLParser
+          from urllib.parse import urlsplit
+          BASE="https://zenithdeveloper.com/"
+          DESKTOP="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+          MOBILE="Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36"
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.stack=[]; self.heading=None; self.h1=[]; self.body=[]; self.title=[]; self.in_head=False; self.in_title=False; self.meta={}; self.canon=[]; self.page_ids=set()
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=="head": self.in_head=True
+                  if tag=="title" and self.in_head: self.in_title=True
+                  if tag=="body": self.body=a.get("class","").split()
+                  if tag=="meta" and a.get("name") in ("description","robots"): self.meta[a["name"]]=a.get("content","")
+                  if tag=="link" and "canonical" in a.get("rel","").split(): self.canon.append(a.get("href"))
+                  if a.get("data-elementor-type")=="wp-page" and a.get("data-elementor-id"): self.page_ids.add(a["data-elementor-id"])
+                  if tag=="h1":
+                      self.heading={"chunks":[],"class":a.get("class",""),"ancestor_elementor_ids":[x[1] for x in self.stack if x[1]][-5:]}
+                  if tag=="br" and self.heading is not None: self.heading["chunks"].append(" ")
+                  if tag not in ("area","base","br","col","embed","hr","img","input","link","meta","param","source","track","wbr"): self.stack.append((tag,a.get("data-id")))
+              def handle_endtag(self,tag):
+                  if tag=="title": self.in_title=False
+                  if tag=="head": self.in_head=False
+                  if tag=="h1" and self.heading is not None:
+                      self.heading["text"]=" ".join("".join(self.heading.pop("chunks")).split())
+                      self.h1.append(self.heading); self.heading=None
+                  for i in range(len(self.stack)-1,-1,-1):
+                      if self.stack[i][0]==tag: del self.stack[i:]; break
+              def handle_data(self,data):
+                  if self.in_title: self.title.append(data)
+                  if self.heading is not None: self.heading["chunks"].append(data)
+          def inspect(name,url,ua,revalidate=False):
+              result={"variant":name,"url":url}
+              headers={"User-Agent":ua,"Accept":"text/html,application/xhtml+xml","Accept-Language":"en-US,en;q=0.9"}
+              if revalidate: headers["Cache-Control"]="no-cache"
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=35) as r:
+                      raw=r.read(8000001)
+                      if len(raw)>8000000: raise ValueError("response too large")
+                      doc=Page(); doc.feed(raw.decode(r.headers.get_content_charset() or "utf-8",errors="replace"))
+                      result.update(status=r.status,final_url=r.geturl(),bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest(),
+                          headers={k:r.headers[k] for k in ("Content-Type","Cache-Control","Age","X-Nitro-Cache","X-Cache","CF-Cache-Status","Vary","Last-Modified") if k in r.headers},
+                          title=" ".join("".join(doc.title).split()),description=doc.meta.get("description"),robots=doc.meta.get("robots"),
+                          canonical=doc.canon,h1=doc.h1,body_page_classes=[c for c in doc.body if c in ("home","page","logged-in") or c.startswith(("page-id-","page-template-","elementor-page-"))],elementor_page_ids=sorted(doc.page_ids))
+              except Exception as e: result["error_type"]=type(e).__name__
+              return result
+          cases=[("audit",BASE,"ZenithSEOAudit/1.0 (independent public HTML verification)",False),("desktop",BASE,DESKTOP,False),("mobile",BASE,MOBILE,False),("desktop_revalidate",BASE,DESKTOP,True),("desktop_query",BASE+"?seo-parity-check=20261218",DESKTOP,False)]
+          results=[]
+          for case in cases:
+              results.append(inspect(*case)); time.sleep(0.6)
+          report={"timestamp_utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"results":results,"method":"Five unauthenticated GETs; no credentials or cookies. Query is a bounded diagnostic, not a canonical URL. Header and query variations are not proof of origin/cache bypass. Server HTML only."}
+          print("PHASE54_RESULT_BEGIN")
+          print(json.dumps(report,ensure_ascii=False,separators=(",",":")))
+          print("PHASE54_RESULT_END")
+          if not all(x.get("status")==200 and len(x.get("h1",[]))==1 for x in results): raise SystemExit(1)
+          PY
