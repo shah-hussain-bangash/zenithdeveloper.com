@@ -22,13 +22,14 @@ jobs:
           class Document(HTMLParser):
               def __init__(self):
                   super().__init__(convert_charrefs=True)
-                  self.title=[]; self.h1s=[]; self.in_title=False; self.h1=None
+                  self.title=[]; self.h1s=[]; self.in_title=False; self.in_head=False; self.h1=None
                   self.script=None; self.schemas=[]; self.meta={}; self.canonical=[]
                   self.ids=set(); self.toc=[]; self.text=[]; self.logged_in=False; self.times=[]
               def handle_starttag(self, tag, attrs):
                   a=dict(attrs)
                   if a.get("id"): self.ids.add(a["id"])
-                  if tag=="title": self.in_title=True
+                  if tag=="head": self.in_head=True
+                  if tag=="title" and self.in_head: self.in_title=True
                   if tag=="h1": self.h1=[]
                   if tag=="meta" and a.get("name"): self.meta[a["name"].lower()]=a.get("content","")
                   if tag=="link" and "canonical" in a.get("rel","").lower().split(): self.canonical.append(a.get("href"))
@@ -37,6 +38,7 @@ jobs:
                   if tag=="body": self.logged_in="logged-in" in a.get("class","").split()
                   if tag=="time" and a.get("datetime"): self.times.append(a["datetime"])
               def handle_endtag(self, tag):
+                  if tag=="head": self.in_head=False
                   if tag=="title": self.in_title=False
                   if tag=="h1" and self.h1 is not None:
                       self.h1s.append(norm(" ".join(self.h1))); self.h1=None
