@@ -14,13 +14,21 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 74 (18 December 2026)
+### Latest live SEO implementation — Phase 75 (18 December 2026)
+
+Rewrote 40 content sections and corresponding H2 headings across the two interior-design guides using a reversible page-scoped server-render correction. Verified 40/40 new paragraphs, 40/40 headings, 40/40 contents labels and 40/40 target anchors; four reciprocal contextual links and two neutral promotional banner corrections rendered. Each canonical, existing SEO title and index/follow was preserved. These are signed-in live implementation checks, not post-change traffic outcomes.
+
+![Phase 75 editorial separation and live navigation QA dashboard](evidence/phase-75-interior-editorial-qa.svg)
+
+[Full before-and-after heading evidence and verification](evidence/phase-75-interior-content-and-navigation-verification-2026-12-18.md). Anonymous parity, Article description/date review, Google live inspection and measured rankings/CTR remain pending.
+
+### Live SEO implementation — Phase 74 (18 December 2026)
 
 Two overlapping interior-design pages received distinct Rank Math titles and meta descriptions: concept inspiration vs. service selection. Both updated titles and descriptions were verified in freshly reloaded signed-in live HTML; both self-canonical URLs and index/follow remained intact. This is implementation evidence, not proof of CTR uplift or fully resolved keyword cannibalization.
 
 ![Before and after observed search snippets for two interior-design articles](evidence/phase-74-interior-intent-before-after.svg)
 
-[Detailed before-and-after metadata and QA record](evidence/phase-74-interior-intent-snippet-verification-2026-12-18.md) · [Live concepts page](https://zenithdeveloper.com/modern-luxury-interior-designs-dubai/) · [Live services page](https://zenithdeveloper.com/luxury-interior-design-services-dubai/). Body content, anonymous parity, Google recrawl and impact measurement remain pending.
+[Detailed before-and-after metadata and QA record](evidence/phase-74-interior-intent-snippet-verification-2026-12-18.md) · [Live concepts page](https://zenithdeveloper.com/modern-luxury-interior-designs-dubai/) · [Live services page](https://zenithdeveloper.com/luxury-interior-design-services-dubai/). The body content follow-up is documented in Phase 75; anonymous parity, Google recrawl and impact measurement remain pending.
 
 ### Before vs. after: performance measurement
 
@@ -65,7 +73,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 74 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 75 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -100,6 +108,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 72 follow-up:** explicitly approved Google live-test findings for the off-plan developer guide and current 20-developer comparison: both available to Google and eligible for indexing, with revised content and Article schema observed in tested HTML. This does not establish post-revision index inclusion or increased traffic. [Approved live-test evidence](evidence/phase-72-approved-google-live-tests-2026-12-18.md).
 
 **Phase 74 follow-up:** two interior-design snippets differentiated and verified live; titles, descriptions, canonicals and robots checked. Content rewrite deferred after Elementor timeout. No additional SEO readiness adjustment. [Evidence](evidence/phase-74-interior-intent-snippet-verification-2026-12-18.md).
+
+**Phase 75 follow-up:** 40/40 revised editorial sections, headings, matching contents labels and existing anchors verified; four contextual links and two neutral banner corrections rendered. No score increase or measured traffic improvement claimed. [Evidence](evidence/phase-75-interior-content-and-navigation-verification-2026-12-18.md).
 
 ## Search Console baseline
 
