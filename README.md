@@ -281,6 +281,8 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 40 (18 December):** targeted URL inspection workflow completed for three investment guides; the two recently revised guides were submitted for recrawl. [Workflow evidence](evidence/phase-40-priority-indexing-workflow-2026-12-18.md). No new authenticated metrics published.
 
+- **Phase 41 (18 December):** four specialist guide URL inspections completed, all seven cluster URLs verified in the public XML page sitemap, and one targeted strategy-guide refresh submitted. [Verification](evidence/phase-41-investment-cluster-sitemap-2026-12-18.md). No new authenticated metrics published.
+
 No new ranking or Google indexing outcomes claimed. Existing readiness scorecard remains a provisional estimate as of Phase 37; mobile, signed-out and further search outcome checks remain open.
 
 ## Critical findings
