@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 91 (18 December 2026)
+### Latest live SEO implementation — Phase 92 (18 December 2026)
+
+Private search-opportunity analysis identified comparison intent. Differentiated this landing page with a five-criterion, evidence-led developer scorecard, project registration and delivery checks, cost and location comparison, and a dated buyer worksheet. Verified 25 revised headings, 44 of 46 planned paragraph rewrites, 26/26 existing contents targets, three contextual links, one H1, aligned SEO/OG title and description, revised existing BlogPosting and visible/schema revision date. Original URL, self-canonical and index/follow retained. Two paragraph replacements and two planned links, external-link behavior and the older OG timestamp remain follow-up items.
+
+![Phase 92 developer comparison scorecard and live QA](evidence/phase-92-developer-comparison-scorecard.svg)
+
+[Implementation and QA evidence](evidence/phase-92-developer-comparison-verification-2026-12-18.md) · [Live comparison guide](https://zenithdeveloper.com/best-dubai-south-property-developers/). New authenticated metrics and inspection findings remain private. Post-change traffic and ranking outcomes remain unmeasured.
+
+### Live SEO implementation — Phase 91 (18 December 2026)
 
 A private search review identified question-based residential design and quality intent alongside broader builder discovery. Differentiated the residential developer page with two direct answers, named portfolio research examples, a residential quality scorecard, layout/daylight/privacy and specification checks, shared-facility and handover guidance. Verified 19 distinct revised sections, 38 paragraphs, 19/19 matching contents targets, seven contextual link placements, one H1, aligned SEO/OG title and description, existing BlogPosting headline and visible/schema revision date. A scoped Elementor widget-level fallback resolved ten legacy paragraph mismatches. Original URL, self-canonical and index/follow retained; Open Graph updated-time remains a follow-up.
 
@@ -201,7 +209,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 91 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 92 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -260,6 +268,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 85 follow-up:** three named developer examples, five project reference links, seven evidence checks, 17/17 contents targets and aligned H1/Article metadata verified on the signed-in live guide. Score unchanged; post-change traffic impact remains unmeasured. [Report](evidence/phase-85-off-plan-developer-comparison-verification-2026-12-18.md).
 
 **Phase 86 follow-up:** three distinct J1 URL roles reviewed, two new prominent link placements, four retained project-resource links, updated SEO metadata and contact anchor movement verified. Wizard overlay may require dismissal; no enquiry submitted. Score unchanged; actual performance impact unmeasured. [Report](evidence/phase-86-zenith-j1-booking-path-verification-2026-12-18.md).
+
+**Phase 92 follow-up:** comparative buyer scorecard and documented evidence criteria added. Verified 25 headings, 44/46 planned paragraph replacements, 26/26 anchors and three contextual links. Provisional readiness unchanged; two replacements remain. [Report](evidence/phase-92-developer-comparison-verification-2026-12-18.md).
 
 **Phase 91 follow-up:** two direct answers and a residential quality scorecard differentiate the residential developer guide. Verified 19 revised sections, 38 paragraphs, 19/19 navigation targets and seven contextual links; provisional readiness remains unchanged. [Report](evidence/phase-91-residential-design-aeo-verification-2026-12-18.md).
 
