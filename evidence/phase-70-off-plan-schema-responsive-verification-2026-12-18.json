@@ -1,0 +1,80 @@
+{
+  "phase": 70,
+  "date": "2026-12-18",
+  "url": "https://zenithdeveloper.com/best-off-plan-developers-in-dubai/",
+  "wordpress_snippet_active": true,
+  "verification": "fresh signed-in rendered DOM; viewport resizing",
+  "schema": {
+    "types": [
+      "BreadcrumbList",
+      "BlogPosting"
+    ],
+    "description_matches_meta": true,
+    "dateModified": "2026-12-18",
+    "visible_modified_date": "2026-12-18",
+    "datePublished": "2026-02-27T10:17:45+00:00",
+    "headline_matches_h1": true
+  },
+  "title_unchanged": true,
+  "canonical_self": true,
+  "index_follow": true,
+  "old_projection_present": false,
+  "responsive": [
+    {
+      "requested": 320,
+      "viewport": 320,
+      "client": 305,
+      "body": 305,
+      "root": 305,
+      "h1": 1,
+      "valid_toc_anchors": 17
+    },
+    {
+      "requested": 390,
+      "viewport": 390,
+      "client": 375,
+      "body": 375,
+      "root": 375,
+      "h1": 1,
+      "valid_toc_anchors": 17
+    },
+    {
+      "requested": 768,
+      "viewport": 768,
+      "client": 753,
+      "body": 753,
+      "root": 753,
+      "h1": 1,
+      "valid_toc_anchors": 17
+    },
+    {
+      "requested": 1024,
+      "viewport": 1024,
+      "client": 1009,
+      "body": 1009,
+      "root": 1009,
+      "h1": 1,
+      "valid_toc_anchors": 17
+    },
+    {
+      "requested": 1440,
+      "viewport": 1440,
+      "client": 1425,
+      "body": 1425,
+      "root": 1425,
+      "h1": 1,
+      "valid_toc_anchors": 17
+    }
+  ],
+  "viewport_reset": true,
+  "public_snapshot": {
+    "reported_crawled": "today; exact time unavailable",
+    "old_revision_date": "2026-12-17",
+    "legacy_headings_and_promotional_wording_present": true,
+    "anonymous_origin_parity_confirmed": false,
+    "cause_established": false
+  },
+  "cache_settings_changed": false,
+  "score_unchanged": 86.4,
+  "ranking_change_claimed": false
+}
