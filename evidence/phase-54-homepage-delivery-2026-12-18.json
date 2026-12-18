@@ -1,0 +1,104 @@
+{
+  "timestamp_utc": "2026-12-18T07:09:48.184389+00:00",
+  "results": [
+    {
+      "variant": "audit",
+      "url": "https://zenithdeveloper.com/",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/",
+      "bytes": 12008,
+      "sha256": "80158ee0f06e59600d6fc034892bf2956999785f6242d6fb67428c58492cb594",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Cache-Control": "private, no-cache, no-store, must-revalidate, max-age=0"
+      },
+      "title": "One moment, please...",
+      "description": null,
+      "robots": null,
+      "canonical": [],
+      "h1": [],
+      "body_page_classes": [],
+      "elementor_page_ids": []
+    },
+    {
+      "variant": "desktop",
+      "url": "https://zenithdeveloper.com/",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/",
+      "bytes": 11979,
+      "sha256": "c17b6b600d25000681bff23e87cde4c614aa18a39e9e5bb658a516f5559f7076",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Cache-Control": "private, no-cache, no-store, must-revalidate, max-age=0"
+      },
+      "title": "One moment, please...",
+      "description": null,
+      "robots": null,
+      "canonical": [],
+      "h1": [],
+      "body_page_classes": [],
+      "elementor_page_ids": []
+    },
+    {
+      "variant": "mobile",
+      "url": "https://zenithdeveloper.com/",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/",
+      "bytes": 11997,
+      "sha256": "39f161d5f837e5e7ad2531ab281febda25011ea5163aa3e4ad474da636b438f6",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Cache-Control": "private, no-cache, no-store, must-revalidate, max-age=0"
+      },
+      "title": "One moment, please...",
+      "description": null,
+      "robots": null,
+      "canonical": [],
+      "h1": [],
+      "body_page_classes": [],
+      "elementor_page_ids": []
+    },
+    {
+      "variant": "desktop_revalidate",
+      "url": "https://zenithdeveloper.com/",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/",
+      "bytes": 11988,
+      "sha256": "7e514d84a7cb39213fe0e95b856dcd4785044c0987979b399f92b70927bf94db",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Cache-Control": "private, no-cache, no-store, must-revalidate, max-age=0"
+      },
+      "title": "One moment, please...",
+      "description": null,
+      "robots": null,
+      "canonical": [],
+      "h1": [],
+      "body_page_classes": [],
+      "elementor_page_ids": []
+    },
+    {
+      "variant": "desktop_query",
+      "url": "https://zenithdeveloper.com/?seo-parity-check=20261218",
+      "status": 200,
+      "final_url": "https://zenithdeveloper.com/?seo-parity-check=20261218",
+      "bytes": 12092,
+      "sha256": "bd461e91b392bd4d771a8b779a7708676369737589f6b1e9c56d8871839038c6",
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "Cache-Control": "private, no-cache, no-store, must-revalidate, max-age=0"
+      },
+      "title": "One moment, please...",
+      "description": null,
+      "robots": null,
+      "canonical": [],
+      "h1": [],
+      "body_page_classes": [],
+      "elementor_page_ids": []
+    }
+  ],
+  "method": "Five unauthenticated GETs; no credentials or cookies. Query is a bounded diagnostic, not a canonical URL. Header and query variations are not proof of origin/cache bypass. Server HTML only.",
+  "workflow_run_id": 50245742988,
+  "workflow_job_id": 154968838397,
+  "classification": "All five responses were interstitial documents, not valid homepage content; public H1 comparison inconclusive."
+}
