@@ -10,13 +10,13 @@
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 50)
+## Current SEO readiness — 18 December 2026 (Phase 58)
 
-![Zenith Developer complete SEO readiness scorecard: estimated 85% readiness, nine category scores and targets, verification scope and pending checks](evidence/seo-readiness-scorecard-2026-12-18.svg)
+![Zenith Developer complete SEO readiness scorecard: estimated 86% readiness, nine category scores and targets, mobile verification and pending checks](evidence/seo-readiness-scorecard-phase-58-2026-12-18.svg)
 
-**Estimated overall readiness: 85% (81–88% judgmental range).** Rounded equal-weight mean of nine editorial category estimates (85.22% before rounding), not a measured Google or Lighthouse score. Earlier 84% was qualitative, not a directly comparable measured score. Fresh sample: 13/13 signed-in pages passed basic metadata/H1/canonical/directive checks, 7/7 investment article markup aligned, 134/134 TOC targets present, 86 current XML URL entries; Phase 51 subsequently verified seven public investment guides and found one homepage H1 wording discrepancy; full sitewide anonymous rendering, mobile/CWV, formal sitewide schema and local profile validation remain pending. No measured ranking or AI visibility increase claimed.
+**Estimated overall readiness: 86% (82–89% judgmental range).** Rounded equal-weight mean of nine editorial category estimates (85.89% before rounding, versus 85.22% at Phase 50), not a Google or Lighthouse score. Fresh signed-in mobile sample: 13/13 pages passed basic metadata/H1/canonical/directive and sitemap-membership checks; 12/13 body widths fit, with Zenith J1 body scroll width 535px versus 375px available (root width fit); 7/7 investment article markup aligned, 134/134 TOC targets present, and 86 XML URL entries. Phase 57 adjusted 35 promotional widgets. Anonymous rendering parity, J1 mobile overflow, Core Web Vitals, formal sitewide schema validation, local profile verification and independent authoritative backlinks remain unresolved. No measured ranking, indexing or AI visibility uplift claimed.
 
-[Full-size current scorecard](evidence/seo-readiness-scorecard-2026-12-18.svg) · [Phase 50 reassessment](evidence/phase-50-seo-reassessment-2026-12-18.md) · [Public verification sample](evidence/phase-50-public-verification-2026-12-18.json) · [Historical Phase 37 scorecard](evidence/seo-readiness-scorecard-2026-12-17.svg).
+[Full-size current scorecard](evidence/seo-readiness-scorecard-phase-58-2026-12-18.svg) · [Phase 58 reassessment](evidence/phase-58-seo-reassessment-2026-12-18.md) · [Mobile and sitemap verification](evidence/phase-58-mobile-and-sitemap-verification-2026-12-18.json) · [Historical Phase 50 scorecard](evidence/seo-readiness-scorecard-2026-12-18.svg) · [Phase 50 reassessment](evidence/phase-50-seo-reassessment-2026-12-18.md) · [Historical Phase 37 scorecard](evidence/seo-readiness-scorecard-2026-12-17.svg).
 
 ## Search Console baseline
 
@@ -317,7 +317,9 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 57 (18 December):** seven investment guides' promotional panels: 21 numeric projection placements replaced and 14 disclaimers strengthened; 35/35 target widgets, 134/134 TOC anchors, 7/7 metadata and Article/breadcrumb structures verified in fresh signed-in DOM. 28 existing CTA links present; calculator and commercial terms not verified. [Report](evidence/phase-57-investment-promotional-verification-2026-12-18.md) · [JSON](evidence/phase-57-investment-promotional-verification-2026-12-18.json) · [Implementation](implementation/phase-57-investment-promotional-wording.php).
 
-No new ranking or Google indexing outcomes claimed. The current Phase 50 estimate remains provisional; homepage parity, sitewide signed-out HTML, mobile and further search outcome checks remain open.
+- **Phase 58 (18 December):** comprehensive reassessment of the same 13-page signed-in sample at 390×844 mobile viewport; 13/13 metadata/H1/canonical/directive and sitemap checks, 7/7 aligned article markup, 134/134 anchors, 86 XML entries and 12/13 fitting body widths. J1 body width overflow identified. Estimated readiness 86% (82–89%), not a measured ranking score. [Report](evidence/phase-58-seo-reassessment-2026-12-18.md) · [JSON](evidence/phase-58-mobile-and-sitemap-verification-2026-12-18.json) · [Scorecard](evidence/seo-readiness-scorecard-phase-58-2026-12-18.svg).
+
+No new ranking or Google indexing outcomes claimed. The Phase 58 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, J1 body width overflow, Core Web Vitals and further search outcome checks remain open.
 
 ## Critical findings
 
