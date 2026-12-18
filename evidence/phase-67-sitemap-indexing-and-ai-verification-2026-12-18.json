@@ -1,0 +1,49 @@
+{
+  "phase": 67,
+  "date": "2026-12-18",
+  "public_scope": "User explicitly approved publishing two retained URL-level index findings and revised provisional score; other authenticated details excluded",
+  "site_xml": {
+    "page": 83,
+    "post": 3,
+    "unique_total": 86,
+    "robots_sitemap_reference": true
+  },
+  "approved_individual_findings": [
+    {
+      "url": "https://zenithdeveloper.com/2024/03/how-can-we-ensure-that-an-off-plan-project-meets-the-clients-expectations-2/",
+      "historical_coverage": "Discovered - currently not indexed",
+      "individual_index_status": "URL is on Google"
+    },
+    {
+      "url": "https://zenithdeveloper.com/2024/05/how-nfts-are-transforming-real-estate-industry/",
+      "historical_coverage": "Discovered - currently not indexed",
+      "individual_index_status": "URL is on Google"
+    }
+  ],
+  "ai_article": {
+    "url": "https://zenithdeveloper.com/understanding-the-ai-revolution-impacting-jobs-and-economies/",
+    "page_id": 2798,
+    "paragraphs_verified": 5,
+    "new_internal_links": 2,
+    "three_tested_unsupported_claims_absent": true,
+    "title": "AI, Jobs and Economic Change in the UAE | Zenith Developer",
+    "description": "Explore how AI may reshape jobs, business workflows and property development in the UAE, with practical examples, human oversight and skills development.",
+    "self_canonical": true,
+    "index_follow": true,
+    "h1_count": 2,
+    "heading_change_verified": false,
+    "width": {
+      "body": 931,
+      "root": 931,
+      "client": 931
+    }
+  },
+  "score": {
+    "method": "same nine-category editorial estimate",
+    "prior": 86.22,
+    "current": 86.44,
+    "indexing_prior": 75,
+    "indexing_current": 77,
+    "range": "82–89%"
+  }
+}
