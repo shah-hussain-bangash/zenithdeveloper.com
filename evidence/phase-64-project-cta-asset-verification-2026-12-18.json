@@ -1,0 +1,171 @@
+{
+  "phase": 64,
+  "date": "2026-12-18",
+  "scope": "Signed-in browser DOM and viewport observations; public asset URLs only",
+  "site_modified": false,
+  "seo_readiness_estimate_percent": 86,
+  "score_reassessed": false,
+  "asset_checks": [
+    {
+      "url": "https://zenithdeveloper.com/wp-content/uploads/2025/09/J1-Catalog-1.pdf",
+      "observed_content_type": "application/pdf",
+      "requested_url_matched": true,
+      "full_download_verified": false,
+      "http_status_verified": false,
+      "document_contents_verified": false,
+      "navigation_timeout": true
+    },
+    {
+      "url": "https://zenithdeveloper.com/wp-content/uploads/2025/09/J1-catalog-UP.pdf",
+      "observed_content_type": "application/pdf",
+      "requested_url_matched": true,
+      "full_download_verified": false,
+      "http_status_verified": false,
+      "document_contents_verified": false,
+      "navigation_timeout": true
+    },
+    {
+      "url": "https://zenithdeveloper.com/wp-content/uploads/2025/09/Specifications.pdf",
+      "observed_content_type": "application/pdf",
+      "requested_url_matched": true,
+      "full_download_verified": false,
+      "http_status_verified": false,
+      "document_contents_verified": false,
+      "navigation_timeout": true
+    },
+    {
+      "url": "https://zenithdeveloper.com/wp-content/uploads/2026/10/Armas-Digital-Cataloge.pdf",
+      "observed_content_type": "application/pdf",
+      "requested_url_matched": true,
+      "full_download_verified": false,
+      "http_status_verified": false,
+      "document_contents_verified": false,
+      "navigation_timeout": true
+    },
+    {
+      "url": "https://www.zenith-investment.com/documents/armas/catalogue.pdf",
+      "observed_content_type": "application/pdf",
+      "requested_url_matched": true,
+      "full_download_verified": false,
+      "http_status_verified": false,
+      "document_contents_verified": false,
+      "navigation_timeout": true
+    },
+    {
+      "url": "https://www.zenith-investment.com/documents/armas/layouts.pdf",
+      "observed_content_type": "application/pdf",
+      "requested_url_matched": true,
+      "full_download_verified": false,
+      "http_status_verified": false,
+      "document_contents_verified": false,
+      "navigation_timeout": true
+    },
+    {
+      "url": "https://www.zenith-investment.com/documents/manarina/catalogue.pdf",
+      "observed_content_type": "application/pdf",
+      "requested_url_matched": true,
+      "full_download_verified": false,
+      "http_status_verified": false,
+      "document_contents_verified": false,
+      "navigation_timeout": true
+    }
+  ],
+  "virtual_tour": {
+    "title": "Armas by Zenith Virtual Tour | Dubai South",
+    "loaded_panorama": true,
+    "h1_count": 1,
+    "self_canonical": true,
+    "index_follow": true,
+    "controls_observed": [
+      "zoom in",
+      "zoom out",
+      "fullscreen",
+      "keyboard guidance"
+    ],
+    "interaction_tested": false,
+    "width_checks": [
+      {
+        "viewport_px": 320,
+        "body_scroll_px": 320,
+        "root_scroll_px": 320,
+        "available_px": 320,
+        "canvas_width_px": 320,
+        "canvas_height_px": 400,
+        "passed": true
+      },
+      {
+        "viewport_px": 390,
+        "body_scroll_px": 390,
+        "root_scroll_px": 390,
+        "available_px": 390,
+        "canvas_width_px": 390,
+        "canvas_height_px": 400,
+        "passed": true
+      },
+      {
+        "viewport_px": 768,
+        "body_scroll_px": 768,
+        "root_scroll_px": 768,
+        "available_px": 768,
+        "canvas_width_px": 600,
+        "canvas_height_px": 400,
+        "passed": true
+      },
+      {
+        "viewport_px": 1025,
+        "body_scroll_px": 1025,
+        "root_scroll_px": 1025,
+        "available_px": 1025,
+        "canvas_width_px": 600,
+        "canvas_height_px": 400,
+        "passed": true
+      },
+      {
+        "viewport_px": 1440,
+        "body_scroll_px": 1440,
+        "root_scroll_px": 1440,
+        "available_px": 1440,
+        "canvas_width_px": 600,
+        "canvas_height_px": 400,
+        "passed": true
+      }
+    ]
+  },
+  "cta": {
+    "armas": {
+      "enquiry_targets_present": [
+        "#zp-live",
+        "#enquiry"
+      ],
+      "shared_contact_fragment": "#zb-enquiry"
+    },
+    "manarina": {
+      "enquiry_targets_present": [
+        "#zp-live",
+        "#enquiry",
+        "#connect"
+      ]
+    },
+    "j1": {
+      "desktop_register_dialog_opened": true,
+      "desktop_dialog_form_present": true,
+      "mobile_booking_trigger_and_target_present": true,
+      "mobile_booking_click_verified": false,
+      "hidden_legacy_brochure_href": "#",
+      "hidden_placeholder_modified": false
+    },
+    "shared_contact": {
+      "url": "https://zenithdeveloper.com/contact/#zb-enquiry",
+      "fragment_target_present": true,
+      "form_presence_in_checked_target": false,
+      "form_function_verified": false
+    }
+  },
+  "limitations": [
+    "No form entered or submitted",
+    "No tour interaction or PDF contents tested",
+    "No new search outcome or performance result",
+    "No anonymous parity verification",
+    "No site, hosting, cache or plugin settings changes"
+  ]
+}
