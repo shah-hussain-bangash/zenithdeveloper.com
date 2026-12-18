@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-18",
+  "phase": 59,
+  "page": "https://zenithdeveloper.com/zenith-j1/",
+  "scope": "Signed-in browser DOM responsive checks; no anonymous rendering or search outcome verification. Widths expressed as CSS px. Measurements after viewport resize except first 390 fresh and separate 768 fresh reload.",
+  "before": [
+    {
+      "requested": 320,
+      "available": 305,
+      "bodyScrollWidth": 465,
+      "rootScrollWidth": 305,
+      "brochureRight": 323
+    },
+    {
+      "requested": 390,
+      "available": 375,
+      "bodyScrollWidth": 535,
+      "rootScrollWidth": 375,
+      "widgetContainerRight": 535
+    }
+  ],
+  "after": [
+    {
+      "requested": 320,
+      "available": 305,
+      "bodyScrollWidth": 290,
+      "rootScrollWidth": 305,
+      "stylePresent": true,
+      "h1": [
+        "Zenith J1 Apartment Booking in JVC"
+      ],
+      "canonical": "https://zenithdeveloper.com/zenith-j1/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "title": "Zenith J1 Dubai | Apartment Booking & Enquiries",
+      "mobileCTAs": [
+        {
+          "id": "cd75d58",
+          "text": "Register Now",
+          "href": "#",
+          "width": 290,
+          "left": 86,
+          "right": 224,
+          "top": 1196,
+          "bottom": 1226,
+          "transform": "none",
+          "justify": "center",
+          "hasGeometry": true
+        },
+        {
+          "id": "c3e907e",
+          "text": "Download Brochure",
+          "href": "https://zenithdeveloper.com/wp-content/uploads/2025/09/J1-catalog-UP.pdf",
+          "width": 290,
+          "left": 71,
+          "right": 219,
+          "top": 1234,
+          "bottom": 1264,
+          "transform": "none",
+          "justify": "center",
+          "hasGeometry": true
+        }
+      ],
+      "bodyFits": true,
+      "rootFits": true
+    },
+    {
+      "requested": 375,
+      "available": 360,
+      "bodyScrollWidth": 345,
+      "rootScrollWidth": 360,
+      "stylePresent": true,
+      "h1": [
+        "Zenith J1 Apartment Booking in JVC"
+      ],
+      "canonical": "https://zenithdeveloper.com/zenith-j1/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "title": "Zenith J1 Dubai | Apartment Booking & Enquiries",
+      "mobileCTAs": [
+        {
+          "id": "cd75d58",
+          "text": "Register Now",
+          "href": "#",
+          "width": 345,
+          "left": 113,
+          "right": 252,
+          "top": 1118,
+          "bottom": 1148,
+          "transform": "none",
+          "justify": "center",
+          "hasGeometry": true
+        },
+        {
+          "id": "c3e907e",
+          "text": "Download Brochure",
+          "href": "https://zenithdeveloper.com/wp-content/uploads/2025/09/J1-catalog-UP.pdf",
+          "width": 345,
+          "left": 99,
+          "right": 246,
+          "top": 1156,
+          "bottom": 1186,
+          "transform": "none",
+          "justify": "center",
+          "hasGeometry": true
+        }
+      ],
+      "bodyFits": true,
+      "rootFits": true
+    },
+    {
+      "requested": 390,
+      "available": 375,
+      "bodyScrollWidth": 360,
+      "rootScrollWidth": 375,
+      "stylePresent": true,
+      "h1": [
+        "Zenith J1 Apartment Booking in JVC"
+      ],
+      "canonical": "https://zenithdeveloper.com/zenith-j1/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "title": "Zenith J1 Dubai | Apartment Booking & Enquiries",
+      "mobileCTAs": [
+        {
+          "id": "cd75d58",
+          "text": "Register Now",
+          "href": "#",
+          "width": 360,
+          "left": 121,
+          "right": 259,
+          "top": 1275,
+          "bottom": 1305,
+          "transform": "none",
+          "justify": "center",
+          "hasGeometry": true
+        },
+        {
+          "id": "c3e907e",
+          "text": "Download Brochure",
+          "href": "https://zenithdeveloper.com/wp-content/uploads/2025/09/J1-catalog-UP.pdf",
+          "width": 360,
+          "left": 106,
+          "right": 254,
+          "top": 1313,
+          "bottom": 1343,
+          "transform": "none",
+          "justify": "center",
+          "hasGeometry": true
+        }
+      ],
+      "bodyFits": true,
+      "rootFits": true
+    },
+    {
+      "requested": 430,
+      "available": 415,
+      "bodyScrollWidth": 400,
+      "rootScrollWidth": 415,
+      "stylePresent": true,
+      "h1": [
+        "Zenith J1 Apartment Booking in JVC"
+      ],
+      "canonical": "https://zenithdeveloper.com/zenith-j1/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "title": "Zenith J1 Dubai | Apartment Booking & Enquiries",
+      "mobileCTAs": [
+        {
+          "id": "cd75d58",
+          "text": "Register Now",
+          "href": "#",
+          "width": 400,
+          "left": 141,
+          "right": 279,
+          "top": 1118,
+          "bottom": 1148,
+          "transform": "none",
+          "justify": "center",
+          "hasGeometry": true
+        },
+        {
+          "id": "c3e907e",
+          "text": "Download Brochure",
+          "href": "https://zenithdeveloper.com/wp-content/uploads/2025/09/J1-catalog-UP.pdf",
+          "width": 400,
+          "left": 126,
+          "right": 274,
+          "top": 1156,
+          "bottom": 1186,
+          "transform": "none",
+          "justify": "center",
+          "hasGeometry": true
+        }
+      ],
+      "bodyFits": true,
+      "rootFits": true
+    },
+    {
+      "requested": 767,
+      "available": 752,
+      "bodyScrollWidth": 737,
+      "rootScrollWidth": 752,
+      "stylePresent": true,
+      "h1": [
+        "Zenith J1 Apartment Booking in JVC"
+      ],
+      "canonical": "https://zenithdeveloper.com/zenith-j1/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "title": "Zenith J1 Dubai | Apartment Booking & Enquiries",
+      "mobileCTAs": [
+        {
+          "id": "cd75d58",
+          "text": "Register Now",
+          "href": "#",
+          "width": 737,
+          "left": 309,
+          "right": 448,
+          "top": 951,
+          "bottom": 981,
+          "transform": "none",
+          "justify": "center",
+          "hasGeometry": true
+        },
+        {
+          "id": "c3e907e",
+          "text": "Download Brochure",
+          "href": "https://zenithdeveloper.com/wp-content/uploads/2025/09/J1-catalog-UP.pdf",
+          "width": 737,
+          "left": 295,
+          "right": 442,
+          "top": 989,
+          "bottom": 1019,
+          "transform": "none",
+          "justify": "center",
+          "hasGeometry": true
+        }
+      ],
+      "bodyFits": true,
+      "rootFits": true
+    },
+    {
+      "requested": 768,
+      "available": 753,
+      "bodyScrollWidth": 1518,
+      "rootScrollWidth": 753,
+      "stylePresent": true,
+      "h1": [
+        "Zenith J1 Apartment Booking in JVC"
+      ],
+      "canonical": "https://zenithdeveloper.com/zenith-j1/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "title": "Zenith J1 Dubai | Apartment Booking & Enquiries",
+      "mobileCTAs": [
+        {
+          "id": "cd75d58",
+          "text": "Register Now",
+          "href": "#",
+          "width": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "transform": "none",
+          "justify": "normal",
+          "hasGeometry": false
+        },
+        {
+          "id": "c3e907e",
+          "text": "Download Brochure",
+          "href": "https://zenithdeveloper.com/wp-content/uploads/2025/09/J1-catalog-UP.pdf",
+          "width": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "transform": "none",
+          "justify": "normal",
+          "hasGeometry": false
+        }
+      ],
+      "bodyFits": false,
+      "rootFits": true
+    },
+    {
+      "requested": 1024,
+      "available": 1009,
+      "bodyScrollWidth": 1009,
+      "rootScrollWidth": 1009,
+      "stylePresent": true,
+      "h1": [
+        "Zenith J1 Apartment Booking in JVC"
+      ],
+      "canonical": "https://zenithdeveloper.com/zenith-j1/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "title": "Zenith J1 Dubai | Apartment Booking & Enquiries",
+      "mobileCTAs": [
+        {
+          "id": "cd75d58",
+          "text": "Register Now",
+          "href": "#",
+          "width": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "transform": "none",
+          "justify": "normal",
+          "hasGeometry": false
+        },
+        {
+          "id": "c3e907e",
+          "text": "Download Brochure",
+          "href": "https://zenithdeveloper.com/wp-content/uploads/2025/09/J1-catalog-UP.pdf",
+          "width": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "transform": "none",
+          "justify": "normal",
+          "hasGeometry": false
+        }
+      ],
+      "bodyFits": true,
+      "rootFits": true
+    },
+    {
+      "requested": 1280,
+      "available": 1265,
+      "bodyScrollWidth": 1265,
+      "rootScrollWidth": 1265,
+      "stylePresent": true,
+      "h1": [
+        "Zenith J1 Apartment Booking in JVC"
+      ],
+      "canonical": "https://zenithdeveloper.com/zenith-j1/",
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "title": "Zenith J1 Dubai | Apartment Booking & Enquiries",
+      "mobileCTAs": [
+        {
+          "id": "cd75d58",
+          "text": "Register Now",
+          "href": "#",
+          "width": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "transform": "none",
+          "justify": "normal",
+          "hasGeometry": false
+        },
+        {
+          "id": "c3e907e",
+          "text": "Download Brochure",
+          "href": "https://zenithdeveloper.com/wp-content/uploads/2025/09/J1-catalog-UP.pdf",
+          "width": 0,
+          "left": 0,
+          "right": 0,
+          "top": 0,
+          "bottom": 0,
+          "transform": "none",
+          "justify": "normal",
+          "hasGeometry": false
+        }
+      ],
+      "bodyFits": true,
+      "rootFits": true
+    }
+  ],
+  "tabletFreshReload": {
+    "requested": 768,
+    "available": 753,
+    "bodyScrollWidth": 1375,
+    "rootScrollWidth": 753,
+    "result": "Separate body overflow observed; cause not confirmed."
+  },
+  "limitations": [
+    "Fresh signed-in 390px and 768px page loads; other dimensions were responsive resizing.",
+    "Mobile buttons had geometry inside viewport and retained existing link and popup classes; no CTA click/form submission or downloads tested.",
+    "No cache, hosting, plugin settings or indexing requests changed.",
+    "No new readiness score or ranking uplift claimed."
+  ]
+}
