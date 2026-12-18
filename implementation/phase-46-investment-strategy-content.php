@@ -1,0 +1,54 @@
+<?php
+// Phase 46: Page-specific strategy editorial cleanup. Deactivate to roll back.
+add_filter('elementor/widget/render_content', function($content, $widget) {
+    if (is_admin() || !is_page(8350)) { return $content; }
+    $id = $widget->get_id();
+    $blocks = array(
+        'b13991f' => array('A successful dubai property market strategy', '<p>Start with recorded sales and rental data, then compare similar properties by unit size, building age, location and condition. Asking prices alone do not establish market value. Check <a href="https://dubailand.gov.ae/en/open-data/real-estate-data/" target="_blank" rel="noopener noreferrer">Dubai Land Department real estate data</a> and document the date and assumptions behind your comparisons.</p>'),
+        'ae4fff1' => array('Sustainable growth depends', '<p>For a long holding period, consider the building’s maintenance outlook, future competing supply and the cash required to hold through a weaker market. Capital appreciation is uncertain; compare a flat-price scenario with growth and decline scenarios before committing.</p>'),
+        '204b4e3' => array('Many buyers use an off plan investment strategy', '<p>An off-plan purchase may spread payments before handover, but delivery delays, final instalments and resale restrictions can affect the outcome. Review the project’s recorded status and contract terms, and compare the cash schedule with a ready property. See the <a href="/top-investment-projects-in-dubai/">investment projects guide</a>.</p>'),
+        '999093a' => array('Premium buyers focus on', '<p>Luxury and waterfront properties may appeal to a narrower buyer or tenant segment. Compare actual transactions, service charges, view premiums and comparable rents rather than assuming a premium price produces a premium yield. Read the <a href="/millionaires-invest-in-dubai-property/">luxury property investment guide</a>.</p>'),
+        '15c8443' => array('Risk control is essential', '<p>Check the developer, project, title or registration status, payment instructions and contractual obligations before paying a deposit. Consider independent legal advice on ownership, fees and tax obligations in your own circumstances. Use the <a href="/safe-property-investment-in-dubai-uae/">property investment risk guide</a> as a due diligence starting point.</p>'),
+        'fa207cf' => array('New investors benefit', '<p>First-time and overseas buyers should prepare a total acquisition budget, identify the intended use and arrange independent verification of documents. Confirm the applicable ownership and registration rules for the specific property, and make a plan for management if you will not live locally.</p>'),
+        '9b14497' => array('Professional investors apply', '<p>List each holding by location, property type, tenant exposure, financing and payment dates. Compare overlapping risks: two properties in the same development may depend on similar demand and delivery conditions. Keep liquidity needs separate from expected resale proceeds.</p>'),
+        'd7c9e1d' => array('Income-focused buyers explore', '<p>Compare long-term leasing with an eligible short-term letting model using annual net income rather than headline nightly rates. Account for vacancy, management, cleaning, maintenance and applicable permissions. Neither model guarantees occupancy.</p>'),
+        '1038349' => array('Choosing the right location is critical', '<p>Shortlist communities using travel time to employment, transport access, nearby services, competing supply and comparable occupancy. Then inspect the actual building and unit; performance can differ within one neighborhood.</p>'),
+        '5024b77' => array('Successful investors start', '<p>Create a decision checklist: objective, maximum acquisition cost, holding period, cash reserve, due diligence, and exit conditions. Reject options that fail a required criterion before comparing projected returns. Record your reasons so later changes can be reviewed.</p>'),
+        '13a1a1b' => array('Return-focused investors prioritize', '<p>Calculate gross rental yield as annual rent ÷ purchase price × 100. For a more useful operating comparison, subtract vacancy and recurring property expenses, then divide by total acquisition cost; report financing separately. Use the same definitions for every property.</p>'),
+        '2352c1a' => array('Building sustainable assets requires', '<p>Review a long-term holding annually against its original assumptions: actual net rent, maintenance, outstanding financing and current comparable transactions. Include disposal costs when assessing the proceeds of a possible sale; unrealized appreciation is not cash income.</p>'),
+        '9c2d73a' => array('Many buyers enter the market', '<p>Before reserving an off-plan unit, check the developer’s delivery record, planned payment milestones and project registration. Confirm the current project status through the <a href="https://dubailand.gov.ae/en/eservices/real-estate-project-status-landing/real-estate-project-status" target="_blank" rel="noopener noreferrer">DLD project status service</a>; also review the agreement and escrow instructions independently.</p>'),
+        '70f9dc4' => array('High-net-worth individuals pursue', '<p>For higher-priced assets, distinguish the value of a specific unit from broad luxury-market trends. Check usable floor area, view protection where relevant, finishing quality, annual charges and resale liquidity. A lifestyle purchase can have different objectives from an income investment.</p>'),
+        'ef58158' => array('Risk management plays a vital role', '<p>Maintain a due diligence file containing the signed agreement, verified payment details, relevant registration records, handover terms and correspondence. Where a dispute or unclear obligation arises, consult an independent qualified professional rather than relying on a marketing description.</p>'),
+        'bb1e5c1' => array('New investors can explore', '<p>A beginner’s sequence is to establish a budget, select ready or off-plan property, compare like-for-like listings with recorded transactions, inspect or review the unit specification, and verify documents before payment. Seek clarification on unfamiliar terms before signing.</p>'),
+        'b34d83b' => array('Experienced investors use', '<p>Before adding a second asset, evaluate whether it changes concentration risk or simply increases exposure to the same market. Compare total commitments and reserves across holdings. For shared ownership or development structures, review the <a href="/property-investment-partnership-in-dubai/">property investment partnership guide</a> and obtain independent advice.</p>'),
+        '32d54fa' => array('Income generation is enhanced', '<p>Track actual collected rent, vacancy days, service charges, repairs and management spending each reporting period. Compare results with the acquisition model and adjust assumptions if conditions change. Review comparable rentals using the <a href="https://dubailand.gov.ae/en/eservices/rental-index-overview/rental-index/?lang=en" target="_blank" rel="noopener noreferrer">DLD rental index</a> where applicable.</p>'),
+        '6a711ae' => array('Choosing the right neighborhood', '<p>Build a location comparison with comparable recorded prices, rents, ongoing fees, transport, competing developments and expected completion schedules. Visit the community where practical and record drawbacks alongside amenities; no location is automatically the best for every strategy.</p>'),
+        '2de784f' => array('Tracking dubai property investment trends', '<p>Monitor changes in recorded transaction prices, volumes, rents and available supply across comparable property segments. Use dated evidence and distinguish completed sales from asking prices. Describe future demand as a scenario, not a measured outcome.</p>'),
+        'b7c2cfd' => array('Investors focus on dubai real estate returns guide', '<p>Estimate sale proceeds after applicable brokerage, financing settlement and transaction expenses. Compare those proceeds with the original cash invested and cash received during ownership. Use downside and break-even scenarios alongside any assumed price increase.</p>'),
+        '7187dcb' => array('Modern buyers apply', '<p>Prepare a monthly cash-flow schedule that identifies when rent is collected, fees are due and financing payments fall. Include a reserve for repairs and vacancy; an attractive annual average can conceal months with negative cash flow.</p>'),
+        '2cf435c' => array('Some investors adopt', '<p>A short-hold resale depends on the purchase price, transaction costs, timing and the availability of a buyer. Off-plan resale may also depend on contractual conditions. Calculate the break-even resale price and a delayed-exit scenario before considering this approach.</p>'),
+        '7f2589f' => array('Forward-looking investors evaluate', '<p>Revisit the assumptions behind each strategy as transaction evidence, costs, financing conditions or project schedules change. Compare a base case with slower demand and higher costs rather than treating a positive market forecast as certain.</p>'),
+        '512336d' => array('In conclusion, combining', '<p>Choose a strategy by matching your objective, budget, time horizon and ability to absorb losses with the specific property\'s evidence. Compare net cash flow, potential appreciation, delivery and exit risks on consistent assumptions. Start with the <a href="/dubai-real-estate-investment-opportunities/">Dubai real estate investment overview</a> and use the relevant due diligence guide before committing.</p>'),
+    );
+    if (isset($blocks[$id]) && strpos(wp_strip_all_tags($content), $blocks[$id][0]) !== false) {
+        return $blocks[$id][1];
+    }
+    $headings = array(
+        '95b1192' => array('Safe and Secure Investment Planning', 'Investment Risk and Due Diligence'),
+        '45494b4' => array('Maximizing Returns Through ROI Optimization', 'Comparing Gross and Net Rental Yield'),
+        '18026f0' => array('Safe Investment Structure and Legal Protection', 'Contract and Registration Checks'),
+        'b60da8b' => array('Market Trends and Growth Forecast', 'Monitoring Market Trends and Supply'),
+        'defb425' => array('Capital Gains and Return Optimization', 'Estimating Net Resale Proceeds'),
+        '2180c3a' => array('Property Flipping and Short-Term Gains', 'Short-Hold Resale: Costs and Risks'),
+        '409697d' => array('Conclusion – Comprehensive Wealth Model', 'Choosing a Strategy: Final Checklist'),
+    );
+    if (isset($headings[$id])) {
+        $content = str_replace($headings[$id][0], $headings[$id][1], $content);
+    }
+    if ($id === 'ff9b8b4') {
+        foreach ($headings as $pair) {
+            $content = str_replace('>'.$pair[0].'</span>', '>'.$pair[1].'</span>', $content);
+        }
+    }
+    return $content;
+}, 170, 2);
