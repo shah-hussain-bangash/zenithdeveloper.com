@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 83 (18 December 2026)
+### Latest live SEO implementation — Phase 84 (18 December 2026)
+
+A private search-opportunity review identified beginner UAE property investment and development participation intent. Replaced the broad opening with a six-step preparation roadmap and two clearly separated purchase/partnership routes. Added two H2 and two H3 headings, one new contextual Dubai South guide link (eight total), and revised SEO/OG title and description. Verified a single H1, original URL, self-canonical, index/follow and existing BreadcrumbList. No new Article schema was fabricated.
+
+![Phase 84 UAE property beginner roadmap and verified checks](evidence/phase-84-uae-real-estate-beginner-roadmap.svg)
+
+[Before-and-after implementation and live QA](evidence/phase-84-uae-real-estate-beginner-roadmap-verification-2026-12-18.md) · [Live UAE investment guide](https://zenithdeveloper.com/how-to-invest-in-real-estate-in-uae/). Signed-in live QA completed. New authenticated search metrics and inspection findings remain private. No post-change traffic, ranking or conversion gains claimed.
+
+### Live SEO implementation — Phase 83 (18 December 2026)
 
 A private search-opportunity review prioritized the Dubai South investment-properties guide. Rewrote four sections that repeated keywords or implied assured outcomes: four unit-type comparisons, three location verification checks, a distinction between operating and future infrastructure, and a six-input decision checklist. Verified six contextual link placements (five internal and one external DLD), matching four H2/contents labels, 15/15 navigation targets, one H1 and one existing BlogPosting with aligned metadata, updated revision date, and retained title, canonical and index/follow.
 
@@ -137,7 +145,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 83 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 84 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -190,6 +198,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 82 follow-up:** three named project comparisons, three contextual links, six comparison fields, 13/13 original navigation targets and aligned Article metadata verified on the signed-in live guide. Score unchanged; traffic impact remains unmeasured. [Report](evidence/phase-82-investment-project-shortlist-verification-2026-12-18.md).
 
 **Phase 83 follow-up:** four rewritten sections, four property categories, three location checks, six decision inputs and six contextual link placements; 15/15 contents targets and aligned existing Article metadata verified on the signed-in live guide. Score unchanged; remaining content and broader traffic impact require follow-up. [Report](evidence/phase-83-dubai-south-buyer-guide-verification-2026-12-18.md).
+
+**Phase 84 follow-up:** six preparation steps, two investment routes, two H2/two H3 headings, eight contextual link placements, aligned SEO and social metadata and original BreadcrumbList verified on the signed-in live guide. Score unchanged; post-change performance remains unmeasured. [Report](evidence/phase-84-uae-real-estate-beginner-roadmap-verification-2026-12-18.md).
 
 ## Search Console baseline
 
