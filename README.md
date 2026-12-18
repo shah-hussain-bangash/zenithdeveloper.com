@@ -14,9 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 92 (18 December 2026)
+### Latest live SEO implementation — Phase 93 (18 December 2026)
 
-Private search-opportunity analysis identified comparison intent. Differentiated this landing page with a five-criterion, evidence-led developer scorecard, project registration and delivery checks, cost and location comparison, and a dated buyer worksheet. Verified 25 revised headings, 44 of 46 planned paragraph rewrites, 26/26 existing contents targets, three contextual links, one H1, aligned SEO/OG title and description, revised existing BlogPosting and visible/schema revision date. Original URL, self-canonical and index/follow retained. Two paragraph replacements and two planned links, external-link behavior and the older OG timestamp remain follow-up items.
+**AEO/GEO measurement:** reviewed the authenticated Google Search generative AI features report (beta) to prioritize an investment research page. Added a visible four-route comparison matrix after the existing direct answer: residential, commercial, off-plan and development participation; timing, evidence and key risk criteria. Verified one table with four rows, four column and four scoped row headings, one decision paragraph, one H1, existing self-canonical, index/follow, SEO metadata and BlogPosting. Horizontal scrolling is contained at the sampled 946px viewport. Full mobile testing remains open. No guaranteed returns or new ranking claims.
+
+![Phase 93 AI search comparison matrix and implementation QA](evidence/phase-93-ai-search-comparison.svg)
+
+[Implementation, QA and measurement plan](evidence/phase-93-ai-search-comparison-verification-2026-12-18.md) · [Live investment opportunities guide](https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/). New authenticated metrics and inspection findings remain private. Post-change AI search clicks, traffic and conversion uplift are unmeasured.
+
+### Live SEO implementation — Phase 92 (18 December 2026)
+
+Private search-opportunity analysis identified comparison intent. Differentiated this landing page with a five-criterion, evidence-led developer scorecard, project registration and delivery checks, cost and location comparison, and a dated buyer worksheet. Verified 25 revised headings, 44 of 46 planned paragraph rewrites, 26/26 existing contents targets, three contextual links, one H1, aligned SEO/OG title and description, revised existing BlogPosting and visible/schema revision date. Original URL, self-canonical and index/follow retained. Phase 93 follow-up verified the DLD external link opens in a new tab with noopener. Two paragraph replacements, two planned links and the older OG timestamp remain; the attempted correction was rolled back after the Elementor editor timed out.
 
 ![Phase 92 developer comparison scorecard and live QA](evidence/phase-92-developer-comparison-scorecard.svg)
 
@@ -209,7 +217,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 92 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 93 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -268,6 +276,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 85 follow-up:** three named developer examples, five project reference links, seven evidence checks, 17/17 contents targets and aligned H1/Article metadata verified on the signed-in live guide. Score unchanged; post-change traffic impact remains unmeasured. [Report](evidence/phase-85-off-plan-developer-comparison-verification-2026-12-18.md).
 
 **Phase 86 follow-up:** three distinct J1 URL roles reviewed, two new prominent link placements, four retained project-resource links, updated SEO metadata and contact anchor movement verified. Wizard overlay may require dismissal; no enquiry submitted. Score unchanged; actual performance impact unmeasured. [Report](evidence/phase-86-zenith-j1-booking-path-verification-2026-12-18.md).
+
+**Phase 93 follow-up:** AI-search opportunity prioritization and visible four-route comparison matrix verified. Provisional readiness remains unchanged. [Report](evidence/phase-93-ai-search-comparison-verification-2026-12-18.md).
 
 **Phase 92 follow-up:** comparative buyer scorecard and documented evidence criteria added. Verified 25 headings, 44/46 planned paragraph replacements, 26/26 anchors and three contextual links. Provisional readiness unchanged; two replacements remain. [Report](evidence/phase-92-developer-comparison-verification-2026-12-18.md).
 
