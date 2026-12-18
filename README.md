@@ -14,13 +14,21 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 75 (18 December 2026)
+### Latest live SEO implementation — Phase 76 (18 December 2026)
+
+Aligned the existing BlogPosting descriptions and modification date on both revised interior-design articles. Both pages retain a single BlogPosting, original datePublished, image, publisher, existing SEO title and self-canonical. **Both Google live tests reported availability and index eligibility; tested HTML contained the revised navigation heading and the updated BlogPosting description/date.** These two URL-level findings are approved for public disclosure; they do not establish post-revision index inclusion or traffic growth.
+
+![Phase 76 approved Google live validation findings](evidence/phase-76-interior-google-live-validation.svg)
+
+[Detailed schema and approved live-test evidence](evidence/phase-76-interior-schema-and-approved-google-live-tests-2026-12-18.md). Recrawl completion, broader anonymous parity, traffic and ranking impact remain unconfirmed.
+
+### Live SEO implementation — Phase 75 (18 December 2026)
 
 Rewrote 40 content sections and corresponding H2 headings across the two interior-design guides using a reversible page-scoped server-render correction. Verified 40/40 new paragraphs, 40/40 headings, 40/40 contents labels and 40/40 target anchors; four reciprocal contextual links and two neutral promotional banner corrections rendered. Each canonical, existing SEO title and index/follow was preserved. These are signed-in live implementation checks, not post-change traffic outcomes.
 
 ![Phase 75 editorial separation and live navigation QA dashboard](evidence/phase-75-interior-editorial-qa.svg)
 
-[Full before-and-after heading evidence and verification](evidence/phase-75-interior-content-and-navigation-verification-2026-12-18.md). Anonymous parity, Article description/date review, Google live inspection and measured rankings/CTR remain pending.
+[Full before-and-after heading evidence and verification](evidence/phase-75-interior-content-and-navigation-verification-2026-12-18.md). Article description/date alignment and Google live inspection completed in Phase 76; broader anonymous parity and measured rankings/CTR remain pending.
 
 ### Live SEO implementation — Phase 74 (18 December 2026)
 
@@ -73,7 +81,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 75 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 76 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -110,6 +118,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 74 follow-up:** two interior-design snippets differentiated and verified live; titles, descriptions, canonicals and robots checked. Content rewrite deferred after Elementor timeout. No additional SEO readiness adjustment. [Evidence](evidence/phase-74-interior-intent-snippet-verification-2026-12-18.md).
 
 **Phase 75 follow-up:** 40/40 revised editorial sections, headings, matching contents labels and existing anchors verified; four contextual links and two neutral banner corrections rendered. No score increase or measured traffic improvement claimed. [Evidence](evidence/phase-75-interior-content-and-navigation-verification-2026-12-18.md).
+
+**Phase 76 follow-up:** two existing BlogPosting schema nodes aligned with revised metadata; both approved Google live tests confirmed availability, index eligibility, revised navigation heading and updated schema. No additional SEO readiness adjustment. [Evidence](evidence/phase-76-interior-schema-and-approved-google-live-tests-2026-12-18.md).
 
 ## Search Console baseline
 
