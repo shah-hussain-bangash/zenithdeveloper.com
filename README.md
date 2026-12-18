@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 78 (18 December 2026)
+### Latest live SEO implementation — Phase 79 (18 December 2026)
+
+A private search-opportunity review identified high-net-worth buyer service intent on the existing luxury property guide. Added four distinct service-provider categories, evidence and scope questions, clearer next-step guidance, two new contextual link placements alongside two retained guide links, and aligned SEO description and existing BlogPosting metadata. Verified matching heading and contents label, 24/24 navigation targets, one H1, one BlogPosting, self-canonical and index/follow; title and URL retained.
+
+![Phase 79 luxury property service comparison and live QA](evidence/phase-79-luxury-services-comparison.svg)
+
+[Before-and-after implementation and live QA](evidence/phase-79-luxury-services-comparison-verification-2026-12-18.md) · [Live luxury investment guide](https://zenithdeveloper.com/millionaires-invest-in-dubai-property/). Signed-in live QA completed; new authenticated inspection and search-performance findings remain private pending disclosure approval. No post-change ranking, CTR, traffic or enquiry uplift claimed.
+
+### Live SEO implementation — Phase 78 (18 December 2026)
 
 A private search-opportunity review prioritized the existing Dubai investment opportunities guide. Replaced the broad opening with four distinct property investment routes and a four-step decision checklist. Verified three contextual link placements, matching H2 and contents label, 19/19 navigation targets, one H1, one existing BlogPosting with aligned meta description, self-canonical and index/follow. Title and URL retained.
 
@@ -97,7 +105,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 78 follow-up)
+## Current SEO readiness — 18 December 2026 (Phase 79 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -140,6 +148,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 77 follow-up:** business-guide direct answer and comparison improved, 23/23 target anchors preserved, contextual link and metadata/schema alignment verified. No additional SEO readiness adjustment. [Evidence](evidence/phase-77-business-guide-editorial-and-metadata-verification-2026-12-18.md).
 
 **Phase 78 follow-up:** four investment routes and four decision steps, three contextual link placements, 19/19 navigation targets and aligned existing Article metadata verified on the signed-in live guide. Score unchanged; fresh anonymous retrieval and traffic impact remain unconfirmed. [Report](evidence/phase-78-investment-route-comparison-verification-2026-12-18.md).
+
+**Phase 79 follow-up:** four luxury property service categories, four contextual link placements, 24/24 navigation targets and aligned existing Article metadata verified on the signed-in live guide. Score unchanged; post-change index selection and traffic impact remain unverified. [Report](evidence/phase-79-luxury-services-comparison-verification-2026-12-18.md).
 
 ## Search Console baseline
 
