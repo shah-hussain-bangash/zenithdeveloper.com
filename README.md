@@ -297,6 +297,8 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 48 (18 December):** risk guide rewritten across nine legacy sections; ten H2s and matching contents labels/anchors verified; four internal and four official DLD reference links added; hypothetical rental stress test and risk-aware financing, document and exit guidance; existing Article and breadcrumb schema retained. [Verification](evidence/phase-48-investment-risk-verification-2026-12-18.md) · [Implementation](implementation/phase-48-investment-risk-guide.php) · [Heading correction](implementation/phase-48b-risk-heading-synchronization.php).
 
+- **Phase 49 (18 December):** partnership guide rewritten across 25 legacy sections; 25 H2s, corresponding contents labels and anchor targets verified; five internal and four government/regulator reference links added; hypothetical financial example and risk-aware governance, funding and exit guidance; existing Article and breadcrumb schema retained. [Verification](evidence/phase-49-partnership-guide-verification-2026-12-18.md) · [Implementation](implementation/phase-49-partnership-guide.php).
+
 No new ranking or Google indexing outcomes claimed. Existing readiness scorecard remains a provisional estimate as of Phase 37; mobile, signed-out and further search outcome checks remain open.
 
 ## Critical findings
