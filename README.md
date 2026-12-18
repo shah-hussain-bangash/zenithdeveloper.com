@@ -14,7 +14,7 @@
 
 ![Zenith Developer complete SEO readiness scorecard: estimated 85% readiness, nine category scores and targets, verification scope and pending checks](evidence/seo-readiness-scorecard-2026-12-18.svg)
 
-**Estimated overall readiness: 85% (81–88% judgmental range).** Rounded equal-weight mean of nine editorial category estimates (85.22% before rounding), not a measured Google or Lighthouse score. Earlier 84% was qualitative, not a directly comparable measured score. Fresh sample: 13/13 signed-in pages passed basic metadata/H1/canonical/directive checks, 7/7 investment article markup aligned, 134/134 TOC targets present, 86 current XML URL entries; current anonymous rendering, mobile/CWV, formal sitewide schema and local profile validation remain pending. No measured ranking or AI visibility increase claimed.
+**Estimated overall readiness: 85% (81–88% judgmental range).** Rounded equal-weight mean of nine editorial category estimates (85.22% before rounding), not a measured Google or Lighthouse score. Earlier 84% was qualitative, not a directly comparable measured score. Fresh sample: 13/13 signed-in pages passed basic metadata/H1/canonical/directive checks, 7/7 investment article markup aligned, 134/134 TOC targets present, 86 current XML URL entries; Phase 51 subsequently verified seven public investment guides and found one homepage H1 wording discrepancy; full sitewide anonymous rendering, mobile/CWV, formal sitewide schema and local profile validation remain pending. No measured ranking or AI visibility increase claimed.
 
 [Full-size current scorecard](evidence/seo-readiness-scorecard-2026-12-18.svg) · [Phase 50 reassessment](evidence/phase-50-seo-reassessment-2026-12-18.md) · [Public verification sample](evidence/phase-50-public-verification-2026-12-18.json) · [Historical Phase 37 scorecard](evidence/seo-readiness-scorecard-2026-12-17.svg).
 
@@ -303,7 +303,9 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 50 (18 December):** fresh 13-page signed-in sample, seven matching investment Article schemas, 134 intact TOC anchor targets, two sitemap children and 86 XML locations; editorial readiness recalculated as 85% (81–88%). [Report](evidence/phase-50-seo-reassessment-2026-12-18.md) · [Verification JSON](evidence/phase-50-public-verification-2026-12-18.json). No new authenticated metrics published.
 
-No new ranking or Google indexing outcomes claimed. The current Phase 50 estimate remains provisional; mobile, current signed-out HTML and further search outcome checks remain open.
+- **Phase 51 (18 December):** independent public HTML parity workflow: 11/12 requests matched all checks, seven investment pages passed, homepage H1 wording discrepancy remains; all eight titles, canonicals and meta descriptions matched. [Verification](evidence/phase-51-public-seo-parity-verification-2026-12-18.md) · [JSON](evidence/phase-51-public-seo-parity-2026-12-18.json) · [Workflow run](https://github.com/shah-hussain-bangash/zenithdeveloper.com/actions/runs/50244334097).
+
+No new ranking or Google indexing outcomes claimed. The current Phase 50 estimate remains provisional; homepage parity, sitewide signed-out HTML, mobile and further search outcome checks remain open.
 
 ## Critical findings
 
