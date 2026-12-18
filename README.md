@@ -315,6 +315,8 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 56 (18 December):** final two legacy buyer-guide sections rewritten; two H2 and TOC labels synchronized; 11/11 anchors verified; three internal and one official DLD link, hypothetical rental sensitivity calculation, neutral enquiry CTA and existing Article/breadcrumb metadata preserved. Fresh signed-in DOM verified; no form submission or new search outcome claimed. [Report](evidence/phase-56-buyer-guide-verification-2026-12-18.md) · [JSON](evidence/phase-56-buyer-guide-verification-2026-12-18.json) · [Implementation](implementation/phase-56-buyer-guide-editorial.php).
 
+- **Phase 57 (18 December):** seven investment guides' promotional panels: 21 numeric projection placements replaced and 14 disclaimers strengthened; 35/35 target widgets, 134/134 TOC anchors, 7/7 metadata and Article/breadcrumb structures verified in fresh signed-in DOM. 28 existing CTA links present; calculator and commercial terms not verified. [Report](evidence/phase-57-investment-promotional-verification-2026-12-18.md) · [JSON](evidence/phase-57-investment-promotional-verification-2026-12-18.json) · [Implementation](implementation/phase-57-investment-promotional-wording.php).
+
 No new ranking or Google indexing outcomes claimed. The current Phase 50 estimate remains provisional; homepage parity, sitewide signed-out HTML, mobile and further search outcome checks remain open.
 
 ## Critical findings
