@@ -28,6 +28,8 @@
 
 **Phase 63 follow-up:** J1 Tower and floor-plan pages repaired; 15/15 measured responsive widths passed. CTA and asset functional verification pending. [Verification](evidence/phase-63-j1-tower-and-floorplan-verification-2026-12-18.md).
 
+**Phase 64 follow-up:** seven PDF URLs presented PDF MIME; Armas virtual tour passed five responsive width checks; desktop J1 registration dialog opened. Mobile booking and shared contact functionality remain unverified. No live changes or score increase. [Verification](evidence/phase-64-project-cta-and-virtual-tour-verification-2026-12-18.md).
+
 ## Search Console baseline
 
 Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
@@ -339,7 +341,9 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 63 (18 December):** J1 Tower mobile and desktop hero CTA offsets removed; compact desktop header width fixed on Tower and floor plans. Floor-plan URL successfully loaded. Tower 8/8 and floor plans 7/7 body/root checks passed (15/15), metadata and link destinations preserved. Signed-in viewport resize checks only. [Report](evidence/phase-63-j1-tower-and-floorplan-verification-2026-12-18.md) · [JSON](evidence/phase-63-responsive-verification-2026-12-18.json) · [Implementation](implementation/phase-63-j1-tower-floorplan-responsive.php).
 
-No new ranking or Google indexing outcomes claimed. The Phase 58 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, CTA functionality, broader responsive checks, Core Web Vitals and further search outcome checks remain open.
+- **Phase 64 (18 December):** 7/7 requested PDF resources presented PDF MIME, without HTTP status, full download or content verification; Armas tour loaded canvas and fit 5/5 tested widths; J1 desktop registration dialog opened. Mobile booking and shared contact functionality pending; hidden legacy brochure placeholder retained. No live edits. [Report](evidence/phase-64-project-cta-and-virtual-tour-verification-2026-12-18.md) · [JSON](evidence/phase-64-project-cta-asset-verification-2026-12-18.json).
+
+No new ranking or Google indexing outcomes claimed. The Phase 58 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, remaining mobile/contact CTA functionality, broader responsive checks, Core Web Vitals and further search outcome checks remain open.
 
 ## Critical findings
 
