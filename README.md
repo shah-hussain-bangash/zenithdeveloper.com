@@ -277,6 +277,8 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 - **Phase 37 (17 December):** risk, project comparison and partnership guides; two H1s, five H2s, six sections and eight new internal link placements verified. [Verification](evidence/phase-37-risk-project-partnership-verification-2026-12-17.md) · [Implementation](implementation/phase-37-risk-project-partnership-intent.php).
 - **Phase 38 (18 December):** partnership metadata aligned with risk-aware content; three buyer-guide sections, three question H2s and five internal link placements verified. All seven investment cluster pages observed with distinct titles and H1s, self-canonicals and index/follow. [Verification](evidence/phase-38-investment-cluster-verification-2026-12-18.md) · [Implementation](implementation/phase-38-buyer-guide-specialist-questions.php).
 
+- **Phase 39 (18 December):** seven legacy/content URLs checked; four existing replacement destinations and two active 410 retirement configurations verified. One incomplete article's per-post noindex saved and confirmed in signed-in HTML; anonymous response and Google recrawl remain pending. [Verification](evidence/phase-39-legacy-url-remediation-2026-12-18.md).
+
 No new ranking or Google indexing outcomes claimed. Existing readiness scorecard remains a provisional estimate as of Phase 37; mobile, signed-out and further search outcome checks remain open.
 
 ## Critical findings
