@@ -279,6 +279,8 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 39 (18 December):** seven legacy/content URLs checked; four existing replacement destinations and two active 410 retirement configurations verified. One incomplete article's per-post noindex saved and confirmed in signed-in HTML; anonymous response and Google recrawl remain pending. [Verification](evidence/phase-39-legacy-url-remediation-2026-12-18.md).
 
+- **Phase 40 (18 December):** targeted URL inspection workflow completed for three investment guides; the two recently revised guides were submitted for recrawl. [Workflow evidence](evidence/phase-40-priority-indexing-workflow-2026-12-18.md). No new authenticated metrics published.
+
 No new ranking or Google indexing outcomes claimed. Existing readiness scorecard remains a provisional estimate as of Phase 37; mobile, signed-out and further search outcome checks remain open.
 
 ## Critical findings
