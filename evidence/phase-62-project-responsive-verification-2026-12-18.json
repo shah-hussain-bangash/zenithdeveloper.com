@@ -1,0 +1,1148 @@
+{
+  "phase": 62,
+  "date": "2026-12-18",
+  "scope": "Signed-in DOM at exact CSS viewport widths, responsive resize measurements. No anonymous/functional/performance testing.",
+  "before": {
+    "armas": [
+      {
+        "actual": 390,
+        "admin": true,
+        "available": 375,
+        "body": 375,
+        "bodyPage": "page-id-12041",
+        "canonical": "https://zenithdeveloper.com/zenith-armas/",
+        "h1": [
+          "Armas"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 375,
+        "title": "Armas by Zenith | Dubai South Apartments",
+        "url": "https://zenithdeveloper.com/zenith-armas/"
+      },
+      {
+        "actual": 768,
+        "admin": true,
+        "available": 753,
+        "body": 753,
+        "bodyPage": "page-id-12041",
+        "canonical": "https://zenithdeveloper.com/zenith-armas/",
+        "h1": [
+          "Armas"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 753,
+        "title": "Armas by Zenith | Dubai South Apartments",
+        "url": "https://zenithdeveloper.com/zenith-armas/"
+      },
+      {
+        "actual": 1025,
+        "admin": true,
+        "available": 1010,
+        "body": 1010,
+        "bodyPage": "page-id-12041",
+        "canonical": "https://zenithdeveloper.com/zenith-armas/",
+        "h1": [
+          "Armas"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 1010,
+        "title": "Armas by Zenith | Dubai South Apartments",
+        "url": "https://zenithdeveloper.com/zenith-armas/"
+      },
+      {
+        "actual": 1440,
+        "admin": true,
+        "available": 1425,
+        "body": 1425,
+        "bodyPage": "page-id-12041",
+        "canonical": "https://zenithdeveloper.com/zenith-armas/",
+        "h1": [
+          "Armas"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 1425,
+        "title": "Armas by Zenith | Dubai South Apartments",
+        "url": "https://zenithdeveloper.com/zenith-armas/"
+      }
+    ],
+    "manarina": [
+      {
+        "actual": 390,
+        "admin": true,
+        "available": 375,
+        "body": 375,
+        "bodyPage": "page-id-12499",
+        "canonical": "https://zenithdeveloper.com/manarina/",
+        "h1": [
+          "Manarina"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 375,
+        "title": "Manarina Dubai South | Apartments by Zenith Developer",
+        "url": "https://zenithdeveloper.com/manarina/"
+      },
+      {
+        "actual": 768,
+        "admin": true,
+        "available": 753,
+        "body": 753,
+        "bodyPage": "page-id-12499",
+        "canonical": "https://zenithdeveloper.com/manarina/",
+        "h1": [
+          "Manarina"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 753,
+        "title": "Manarina Dubai South | Apartments by Zenith Developer",
+        "url": "https://zenithdeveloper.com/manarina/"
+      },
+      {
+        "actual": 1025,
+        "admin": true,
+        "available": 1010,
+        "body": 1010,
+        "bodyPage": "page-id-12499",
+        "canonical": "https://zenithdeveloper.com/manarina/",
+        "h1": [
+          "Manarina"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 1010,
+        "title": "Manarina Dubai South | Apartments by Zenith Developer",
+        "url": "https://zenithdeveloper.com/manarina/"
+      },
+      {
+        "actual": 1440,
+        "admin": true,
+        "available": 1425,
+        "body": 1425,
+        "bodyPage": "page-id-12499",
+        "canonical": "https://zenithdeveloper.com/manarina/",
+        "h1": [
+          "Manarina"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 1425,
+        "title": "Manarina Dubai South | Apartments by Zenith Developer",
+        "url": "https://zenithdeveloper.com/manarina/"
+      }
+    ],
+    "project": [
+      {
+        "actual": 390,
+        "admin": true,
+        "available": 375,
+        "body": 375,
+        "bodyPage": "page-id-11590",
+        "canonical": "https://zenithdeveloper.com/project-zenith-developer/",
+        "h1": [
+          "Zenith Projects In Dubai"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 375,
+        "title": "Zenith Projects in Dubai | Residential Developments",
+        "url": "https://zenithdeveloper.com/project-zenith-developer/"
+      },
+      {
+        "actual": 768,
+        "admin": true,
+        "available": 753,
+        "body": 753,
+        "bodyPage": "page-id-11590",
+        "canonical": "https://zenithdeveloper.com/project-zenith-developer/",
+        "h1": [
+          "Zenith Projects In Dubai"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 753,
+        "title": "Zenith Projects in Dubai | Residential Developments",
+        "url": "https://zenithdeveloper.com/project-zenith-developer/"
+      },
+      {
+        "actual": 1025,
+        "admin": true,
+        "available": 1010,
+        "body": 1010,
+        "bodyPage": "page-id-11590",
+        "canonical": "https://zenithdeveloper.com/project-zenith-developer/",
+        "h1": [
+          "Zenith Projects In Dubai"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 1010,
+        "title": "Zenith Projects in Dubai | Residential Developments",
+        "url": "https://zenithdeveloper.com/project-zenith-developer/"
+      },
+      {
+        "actual": 1440,
+        "admin": true,
+        "available": 1425,
+        "body": 1425,
+        "bodyPage": "page-id-11590",
+        "canonical": "https://zenithdeveloper.com/project-zenith-developer/",
+        "h1": [
+          "Zenith Projects In Dubai"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 1425,
+        "title": "Zenith Projects in Dubai | Residential Developments",
+        "url": "https://zenithdeveloper.com/project-zenith-developer/"
+      }
+    ],
+    "j1overview": [
+      {
+        "actual": 390,
+        "admin": true,
+        "available": 375,
+        "body": 375,
+        "bodyPage": "page-id-11925",
+        "canonical": "https://zenithdeveloper.com/zenith-j1-2/",
+        "h1": [
+          "Zenith J1"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 375,
+        "title": "Zenith J1 | Apartments in Jumeirah Village Circle",
+        "url": "https://zenithdeveloper.com/zenith-j1-2/"
+      },
+      {
+        "actual": 768,
+        "admin": true,
+        "available": 753,
+        "body": 753,
+        "bodyPage": "page-id-11925",
+        "canonical": "https://zenithdeveloper.com/zenith-j1-2/",
+        "h1": [
+          "Zenith J1"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 753,
+        "title": "Zenith J1 | Apartments in Jumeirah Village Circle",
+        "url": "https://zenithdeveloper.com/zenith-j1-2/"
+      },
+      {
+        "actual": 1025,
+        "admin": true,
+        "available": 1010,
+        "body": 1010,
+        "bodyPage": "page-id-11925",
+        "canonical": "https://zenithdeveloper.com/zenith-j1-2/",
+        "h1": [
+          "Zenith J1"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 1010,
+        "title": "Zenith J1 | Apartments in Jumeirah Village Circle",
+        "url": "https://zenithdeveloper.com/zenith-j1-2/"
+      },
+      {
+        "actual": 1440,
+        "admin": true,
+        "available": 1425,
+        "body": 1425,
+        "bodyPage": "page-id-11925",
+        "canonical": "https://zenithdeveloper.com/zenith-j1-2/",
+        "h1": [
+          "Zenith J1"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 1425,
+        "title": "Zenith J1 | Apartments in Jumeirah Village Circle",
+        "url": "https://zenithdeveloper.com/zenith-j1-2/"
+      }
+    ],
+    "list": [
+      {
+        "actual": 390,
+        "admin": true,
+        "available": 375,
+        "body": 514,
+        "bodyPage": "page-id-8208",
+        "canonical": "https://zenithdeveloper.com/zenith-j1-apartments/",
+        "h1": [
+          "Zenith J1 Apartment List by Floor"
+        ],
+        "overflow": [
+          {
+            "cls": "elementor-element elementor-element-25f1db0 elementor-hidden-desktop e-flex e-con-boxed e-con e-parent",
+            "cw": 360,
+            "id": "25f1db0",
+            "right": 360,
+            "sw": 514,
+            "text": "Contact\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t800 ZENITH\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n"
+          },
+          {
+            "cls": "e-con-inner",
+            "cw": 320,
+            "id": null,
+            "right": 340,
+            "sw": 494,
+            "text": "Contact\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t800 ZENITH\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n"
+          },
+          {
+            "cls": "elementor-element elementor-element-9e0b60b e-transform elementor-widget elementor-widget-image",
+            "cw": 86,
+            "id": "9e0b60b",
+            "right": 106,
+            "sw": 108,
+            "text": ""
+          },
+          {
+            "cls": "elementor-element elementor-element-7a89095 e-transform elementor-widget elementor-widget-image",
+            "cw": 86,
+            "id": "7a89095",
+            "right": 211,
+            "sw": 100,
+            "text": ""
+          },
+          {
+            "cls": "elementor-element elementor-element-defe17b e-transform elementor-widget elementor-widget-image",
+            "cw": 86,
+            "id": "defe17b",
+            "right": 317,
+            "sw": 99,
+            "text": ""
+          },
+          {
+            "cls": "elementor-element elementor-element-c8d1a77 e-con-full e-flex e-con e-child",
+            "cw": 320,
+            "id": "c8d1a77",
+            "right": 340,
+            "sw": 494,
+            "text": ""
+          },
+          {
+            "cls": "elementor-element elementor-element-32d0186 e-con-full e-flex e-con e-child",
+            "cw": 320,
+            "id": "32d0186",
+            "right": 340,
+            "sw": 494,
+            "text": ""
+          }
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 375,
+        "title": "Zenith J1 Apartment List | Floor-by-Floor Units",
+        "url": "https://zenithdeveloper.com/zenith-j1-apartments/"
+      },
+      {
+        "actual": 768,
+        "admin": true,
+        "available": 753,
+        "body": 760,
+        "bodyPage": "page-id-8208",
+        "canonical": "https://zenithdeveloper.com/zenith-j1-apartments/",
+        "h1": [
+          "Zenith J1 Apartment List by Floor"
+        ],
+        "overflow": [
+          {
+            "cls": "elementor-element elementor-element-25f1db0 elementor-hidden-desktop e-flex e-con-boxed e-con e-parent",
+            "cw": 738,
+            "id": "25f1db0",
+            "right": 738,
+            "sw": 760,
+            "text": "Contact\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t800 ZENITH\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n"
+          },
+          {
+            "cls": "e-con-inner",
+            "cw": 698,
+            "id": null,
+            "right": 718,
+            "sw": 740,
+            "text": "Contact\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t800 ZENITH\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n"
+          },
+          {
+            "cls": "elementor-element elementor-element-c8d1a77 e-con-full e-flex e-con e-child",
+            "cw": 698,
+            "id": "c8d1a77",
+            "right": 718,
+            "sw": 740,
+            "text": ""
+          },
+          {
+            "cls": "elementor-element elementor-element-32d0186 e-con-full e-flex e-con e-child",
+            "cw": 698,
+            "id": "32d0186",
+            "right": 718,
+            "sw": 740,
+            "text": ""
+          }
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 753,
+        "title": "Zenith J1 Apartment List | Floor-by-Floor Units",
+        "url": "https://zenithdeveloper.com/zenith-j1-apartments/"
+      },
+      {
+        "actual": 1025,
+        "admin": true,
+        "available": 1010,
+        "body": 1039,
+        "bodyPage": "page-id-8208",
+        "canonical": "https://zenithdeveloper.com/zenith-j1-apartments/",
+        "h1": [
+          "Zenith J1 Apartment List by Floor"
+        ],
+        "overflow": [
+          {
+            "cls": "elementor-element elementor-element-2558783 elementor-hidden-tablet elementor-hidden-mobile e-flex e-con-boxed e-con e-parent",
+            "cw": 1010,
+            "id": "2558783",
+            "right": 1010,
+            "sw": 1039,
+            "text": "Apartment List\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tBelow Are The List Of "
+          },
+          {
+            "cls": "e-con-inner",
+            "cw": 1010,
+            "id": null,
+            "right": 1010,
+            "sw": 1039,
+            "text": "Apartment List\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tBelow Are The List Of "
+          },
+          {
+            "cls": "elementor-element elementor-element-51f83fd e-con-full e-flex e-con e-child",
+            "cw": 1010,
+            "id": "51f83fd",
+            "right": 1010,
+            "sw": 1039,
+            "text": "Apartment List\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tBelow Are The List Of "
+          }
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 1039,
+        "title": "Zenith J1 Apartment List | Floor-by-Floor Units",
+        "url": "https://zenithdeveloper.com/zenith-j1-apartments/"
+      },
+      {
+        "actual": 1440,
+        "admin": true,
+        "available": 1425,
+        "body": 1425,
+        "bodyPage": "page-id-8208",
+        "canonical": "https://zenithdeveloper.com/zenith-j1-apartments/",
+        "h1": [
+          "Zenith J1 Apartment List by Floor"
+        ],
+        "overflow": [
+          {
+            "cls": "e-con-inner",
+            "cw": 1140,
+            "id": null,
+            "right": 1283,
+            "sw": 1169,
+            "text": "Apartment List\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tBelow Are The List Of "
+          },
+          {
+            "cls": "elementor-element elementor-element-51f83fd e-con-full e-flex e-con e-child",
+            "cw": 1140,
+            "id": "51f83fd",
+            "right": 1283,
+            "sw": 1169,
+            "text": "Apartment List\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\tBelow Are The List Of "
+          }
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 1425,
+        "title": "Zenith J1 Apartment List | Floor-by-Floor Units",
+        "url": "https://zenithdeveloper.com/zenith-j1-apartments/"
+      }
+    ],
+    "tower": [
+      {
+        "actual": 390,
+        "admin": true,
+        "available": 375,
+        "body": 535,
+        "bodyPage": "page-id-7704",
+        "canonical": "https://zenithdeveloper.com/zenith-j1-tower/",
+        "h1": [
+          "Zenith J1 Tower Construction Updates"
+        ],
+        "overflow": [
+          {
+            "cls": "elementor-element elementor-element-4be31c9 elementor-hidden-desktop elementor-hidden-tablet e-flex e-con-boxed e-con e-paren",
+            "cw": 360,
+            "id": "4be31c9",
+            "right": 360,
+            "sw": 535,
+            "text": "Zenith J1\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tA place where strengthmeets ele"
+          },
+          {
+            "cls": "e-con-inner",
+            "cw": 360,
+            "id": null,
+            "right": 360,
+            "sw": 535,
+            "text": "Zenith J1\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tA place where strengthmeets ele"
+          },
+          {
+            "cls": "elementor-element elementor-element-670058c popmake-4650 e-transform elementor-invisible elementor-widget elementor-widget-bu",
+            "cw": 360,
+            "id": "670058c",
+            "right": 360,
+            "sw": 380,
+            "text": "Download Brochure"
+          },
+          {
+            "cls": "elementor-element elementor-element-8d71f8e popmake-4650 e-transform elementor-invisible elementor-widget elementor-widget-bu",
+            "cw": 360,
+            "id": "8d71f8e",
+            "right": 360,
+            "sw": 535,
+            "text": "Download Specification"
+          },
+          {
+            "cls": "elementor-element elementor-element-7588392 e-transform elementor-widget elementor-widget-image",
+            "cw": 86,
+            "id": "7588392",
+            "right": 106,
+            "sw": 108,
+            "text": ""
+          },
+          {
+            "cls": "elementor-element elementor-element-f31b0ae e-transform elementor-widget elementor-widget-image",
+            "cw": 86,
+            "id": "f31b0ae",
+            "right": 211,
+            "sw": 100,
+            "text": ""
+          },
+          {
+            "cls": "elementor-element elementor-element-ffd9b5c e-transform elementor-widget elementor-widget-image",
+            "cw": 86,
+            "id": "ffd9b5c",
+            "right": 317,
+            "sw": 99,
+            "text": ""
+          }
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 375,
+        "title": "Zenith J1 Tower JVC | Construction & Project Updates",
+        "url": "https://zenithdeveloper.com/zenith-j1-tower/"
+      },
+      {
+        "actual": 768,
+        "admin": true,
+        "available": 753,
+        "body": 738,
+        "bodyPage": "page-id-7704",
+        "canonical": "https://zenithdeveloper.com/zenith-j1-tower/",
+        "h1": [
+          "Zenith J1 Tower Construction Updates"
+        ],
+        "overflow": [],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 753,
+        "title": "Zenith J1 Tower JVC | Construction & Project Updates",
+        "url": "https://zenithdeveloper.com/zenith-j1-tower/"
+      },
+      {
+        "actual": 1025,
+        "admin": true,
+        "available": 1010,
+        "body": 1177,
+        "bodyPage": "page-id-7704",
+        "canonical": "https://zenithdeveloper.com/zenith-j1-tower/",
+        "h1": [
+          "Zenith J1 Tower Construction Updates"
+        ],
+        "overflow": [
+          {
+            "cls": "elementor-element elementor-element-522530f elementor-hidden-mobile elementor-hidden-tablet e-flex e-con-boxed e-con e-parent",
+            "cw": 1010,
+            "id": "522530f",
+            "right": 1010,
+            "sw": 1177,
+            "text": "Zenith J1\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tA place where strengthmeets ele"
+          },
+          {
+            "cls": "e-con-inner",
+            "cw": 1010,
+            "id": null,
+            "right": 1010,
+            "sw": 1177,
+            "text": "Zenith J1\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tA place where strengthmeets ele"
+          },
+          {
+            "cls": "elementor-element elementor-element-31e0633 e-transform elementor-invisible elementor-widget elementor-widget-button",
+            "cw": 1010,
+            "id": "31e0633",
+            "right": 1010,
+            "sw": 1177,
+            "text": "Download Specification"
+          }
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 1177,
+        "title": "Zenith J1 Tower JVC | Construction & Project Updates",
+        "url": "https://zenithdeveloper.com/zenith-j1-tower/"
+      },
+      {
+        "actual": 1440,
+        "admin": true,
+        "available": 1425,
+        "body": 1450,
+        "bodyPage": "page-id-7704",
+        "canonical": "https://zenithdeveloper.com/zenith-j1-tower/",
+        "h1": [
+          "Zenith J1 Tower Construction Updates"
+        ],
+        "overflow": [
+          {
+            "cls": "elementor-element elementor-element-522530f elementor-hidden-mobile elementor-hidden-tablet e-flex e-con-boxed e-con e-parent",
+            "cw": 1425,
+            "id": "522530f",
+            "right": 1425,
+            "sw": 1450,
+            "text": "Zenith J1\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tA place where strengthmeets ele"
+          },
+          {
+            "cls": "e-con-inner",
+            "cw": 1140,
+            "id": null,
+            "right": 1283,
+            "sw": 1307,
+            "text": "Zenith J1\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\tA place where strengthmeets ele"
+          },
+          {
+            "cls": "elementor-element elementor-element-31e0633 e-transform elementor-invisible elementor-widget elementor-widget-button",
+            "cw": 1140,
+            "id": "31e0633",
+            "right": 1283,
+            "sw": 1307,
+            "text": "Download Specification"
+          }
+        ],
+        "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+        "root": 1450,
+        "title": "Zenith J1 Tower JVC | Construction & Project Updates",
+        "url": "https://zenithdeveloper.com/zenith-j1-tower/"
+      }
+    ]
+  },
+  "afterApartmentList": [
+    {
+      "requested": 320,
+      "actual": 320,
+      "admin": true,
+      "available": 305,
+      "body": 290,
+      "bodyPage": "page-id-8208",
+      "canonical": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "h1": [
+        "Zenith J1 Apartment List by Floor"
+      ],
+      "overflow": [
+        {
+          "cls": "elementor-element elementor-element-9e0b60b e-transform elementor-widget elementor-widget-image",
+          "cw": 63,
+          "id": "9e0b60b",
+          "right": 83,
+          "sw": 85,
+          "text": ""
+        },
+        {
+          "cls": "elementor-element elementor-element-7a89095 e-transform elementor-widget elementor-widget-image",
+          "cw": 63,
+          "id": "7a89095",
+          "right": 165,
+          "sw": 77,
+          "text": ""
+        },
+        {
+          "cls": "elementor-element elementor-element-defe17b e-transform elementor-widget elementor-widget-image",
+          "cw": 63,
+          "id": "defe17b",
+          "right": 248,
+          "sw": 76,
+          "text": ""
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "root": 305,
+      "title": "Zenith J1 Apartment List | Floor-by-Floor Units",
+      "url": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "geometry": {
+        "desktop": [
+          {
+            "client": 0,
+            "id": "51f83fd",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          },
+          {
+            "client": 0,
+            "id": "c354dc3",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          },
+          {
+            "client": 0,
+            "id": "06d2a9e",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          }
+        ],
+        "footer": {
+          "client": 163,
+          "left": 108,
+          "right": 270,
+          "scroll": 163,
+          "width": 163
+        },
+        "style": true
+      }
+    },
+    {
+      "requested": 390,
+      "actual": 390,
+      "admin": true,
+      "available": 375,
+      "body": 360,
+      "bodyPage": "page-id-8208",
+      "canonical": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "h1": [
+        "Zenith J1 Apartment List by Floor"
+      ],
+      "overflow": [
+        {
+          "cls": "elementor-element elementor-element-9e0b60b e-transform elementor-widget elementor-widget-image",
+          "cw": 86,
+          "id": "9e0b60b",
+          "right": 106,
+          "sw": 108,
+          "text": ""
+        },
+        {
+          "cls": "elementor-element elementor-element-7a89095 e-transform elementor-widget elementor-widget-image",
+          "cw": 86,
+          "id": "7a89095",
+          "right": 211,
+          "sw": 100,
+          "text": ""
+        },
+        {
+          "cls": "elementor-element elementor-element-defe17b e-transform elementor-widget elementor-widget-image",
+          "cw": 86,
+          "id": "defe17b",
+          "right": 317,
+          "sw": 99,
+          "text": ""
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "root": 375,
+      "title": "Zenith J1 Apartment List | Floor-by-Floor Units",
+      "url": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "geometry": {
+        "desktop": [
+          {
+            "client": 0,
+            "id": "51f83fd",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          },
+          {
+            "client": 0,
+            "id": "c354dc3",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          },
+          {
+            "client": 0,
+            "id": "06d2a9e",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          }
+        ],
+        "footer": {
+          "client": 208,
+          "left": 132,
+          "right": 340,
+          "scroll": 208,
+          "width": 208
+        },
+        "style": true
+      }
+    },
+    {
+      "requested": 430,
+      "actual": 430,
+      "admin": true,
+      "available": 415,
+      "body": 400,
+      "bodyPage": "page-id-8208",
+      "canonical": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "h1": [
+        "Zenith J1 Apartment List by Floor"
+      ],
+      "overflow": [
+        {
+          "cls": "elementor-element elementor-element-9e0b60b e-transform elementor-widget elementor-widget-image",
+          "cw": 99,
+          "id": "9e0b60b",
+          "right": 119,
+          "sw": 121,
+          "text": ""
+        },
+        {
+          "cls": "elementor-element elementor-element-7a89095 e-transform elementor-widget elementor-widget-image",
+          "cw": 99,
+          "id": "7a89095",
+          "right": 238,
+          "sw": 113,
+          "text": ""
+        },
+        {
+          "cls": "elementor-element elementor-element-defe17b e-transform elementor-widget elementor-widget-image",
+          "cw": 99,
+          "id": "defe17b",
+          "right": 356,
+          "sw": 112,
+          "text": ""
+        }
+      ],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "root": 415,
+      "title": "Zenith J1 Apartment List | Floor-by-Floor Units",
+      "url": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "geometry": {
+        "desktop": [
+          {
+            "client": 0,
+            "id": "51f83fd",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          },
+          {
+            "client": 0,
+            "id": "c354dc3",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          },
+          {
+            "client": 0,
+            "id": "06d2a9e",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          }
+        ],
+        "footer": {
+          "client": 234,
+          "left": 146,
+          "right": 380,
+          "scroll": 234,
+          "width": 234
+        },
+        "style": true
+      }
+    },
+    {
+      "requested": 768,
+      "actual": 768,
+      "admin": true,
+      "available": 753,
+      "body": 738,
+      "bodyPage": "page-id-8208",
+      "canonical": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "h1": [
+        "Zenith J1 Apartment List by Floor"
+      ],
+      "overflow": [],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "root": 753,
+      "title": "Zenith J1 Apartment List | Floor-by-Floor Units",
+      "url": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "geometry": {
+        "desktop": [
+          {
+            "client": 0,
+            "id": "51f83fd",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          },
+          {
+            "client": 0,
+            "id": "c354dc3",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          },
+          {
+            "client": 0,
+            "id": "06d2a9e",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          }
+        ],
+        "footer": {
+          "client": 454,
+          "left": 264,
+          "right": 718,
+          "scroll": 454,
+          "width": 454
+        },
+        "style": true
+      }
+    },
+    {
+      "requested": 1024,
+      "actual": 1024,
+      "admin": true,
+      "available": 1009,
+      "body": 1009,
+      "bodyPage": "page-id-8208",
+      "canonical": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "h1": [
+        "Zenith J1 Apartment List by Floor"
+      ],
+      "overflow": [],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "root": 1009,
+      "title": "Zenith J1 Apartment List | Floor-by-Floor Units",
+      "url": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "geometry": {
+        "desktop": [
+          {
+            "client": 0,
+            "id": "51f83fd",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          },
+          {
+            "client": 0,
+            "id": "c354dc3",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          },
+          {
+            "client": 0,
+            "id": "06d2a9e",
+            "left": 0,
+            "right": 0,
+            "scroll": 0,
+            "width": 0
+          }
+        ],
+        "footer": {
+          "client": 630,
+          "left": 359,
+          "right": 989,
+          "scroll": 630,
+          "width": 630
+        },
+        "style": true
+      }
+    },
+    {
+      "requested": 1025,
+      "actual": 1025,
+      "admin": true,
+      "available": 1010,
+      "body": 1010,
+      "bodyPage": "page-id-8208",
+      "canonical": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "h1": [
+        "Zenith J1 Apartment List by Floor"
+      ],
+      "overflow": [],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "root": 1010,
+      "title": "Zenith J1 Apartment List | Floor-by-Floor Units",
+      "url": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "geometry": {
+        "desktop": [
+          {
+            "client": 1010,
+            "id": "51f83fd",
+            "left": 0,
+            "right": 1010,
+            "scroll": 1010,
+            "width": 1010
+          },
+          {
+            "client": 491,
+            "id": "c354dc3",
+            "left": 0,
+            "right": 491,
+            "scroll": 491,
+            "width": 491
+          },
+          {
+            "client": 491,
+            "id": "06d2a9e",
+            "left": 519,
+            "right": 1010,
+            "scroll": 491,
+            "width": 491
+          }
+        ],
+        "footer": {
+          "client": 0,
+          "left": 0,
+          "right": 0,
+          "scroll": 0,
+          "width": 0
+        },
+        "style": true
+      }
+    },
+    {
+      "requested": 1280,
+      "actual": 1280,
+      "admin": true,
+      "available": 1265,
+      "body": 1265,
+      "bodyPage": "page-id-8208",
+      "canonical": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "h1": [
+        "Zenith J1 Apartment List by Floor"
+      ],
+      "overflow": [],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "root": 1265,
+      "title": "Zenith J1 Apartment List | Floor-by-Floor Units",
+      "url": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "geometry": {
+        "desktop": [
+          {
+            "client": 1140,
+            "id": "51f83fd",
+            "left": 63,
+            "right": 1203,
+            "scroll": 1140,
+            "width": 1140
+          },
+          {
+            "client": 556,
+            "id": "c354dc3",
+            "left": 63,
+            "right": 619,
+            "scroll": 556,
+            "width": 556
+          },
+          {
+            "client": 556,
+            "id": "06d2a9e",
+            "left": 647,
+            "right": 1203,
+            "scroll": 556,
+            "width": 556
+          }
+        ],
+        "footer": {
+          "client": 0,
+          "left": 0,
+          "right": 0,
+          "scroll": 0,
+          "width": 0
+        },
+        "style": true
+      }
+    },
+    {
+      "requested": 1440,
+      "actual": 1440,
+      "admin": true,
+      "available": 1425,
+      "body": 1425,
+      "bodyPage": "page-id-8208",
+      "canonical": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "h1": [
+        "Zenith J1 Apartment List by Floor"
+      ],
+      "overflow": [],
+      "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "root": 1425,
+      "title": "Zenith J1 Apartment List | Floor-by-Floor Units",
+      "url": "https://zenithdeveloper.com/zenith-j1-apartments/",
+      "geometry": {
+        "desktop": [
+          {
+            "client": 1140,
+            "id": "51f83fd",
+            "left": 143,
+            "right": 1283,
+            "scroll": 1140,
+            "width": 1140
+          },
+          {
+            "client": 556,
+            "id": "c354dc3",
+            "left": 143,
+            "right": 699,
+            "scroll": 556,
+            "width": 556
+          },
+          {
+            "client": 556,
+            "id": "06d2a9e",
+            "left": 727,
+            "right": 1283,
+            "scroll": 556,
+            "width": 556
+          }
+        ],
+        "footer": {
+          "client": 0,
+          "left": 0,
+          "right": 0,
+          "scroll": 0,
+          "width": 0
+        },
+        "style": true
+      }
+    }
+  ],
+  "plan": {
+    "url": "https://zenithdeveloper.com/zenith-j1-plan/",
+    "result": "Navigation timed out; unverified."
+  },
+  "limitation": "Three local mobile image widget overflow measurements remain on apartment-list but both body and root fit and viewport geometry of main corrected elements fits. No visual or interaction audit of those images. Tower remediation pending."
+}
