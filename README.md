@@ -24,6 +24,8 @@
 
 **Phase 61 follow-up:** ten J1 responsive widths passed, including the 1025px desktop boundary. Score unchanged pending comprehensive retest. [Desktop verification](evidence/phase-61-j1-desktop-verification-2026-12-18.md).
 
+**Phase 62 follow-up:** six project pages tested, five now passing all width checks; J1 apartment list repaired; J1 Tower and floor-plan follow-up pending. [Project audit](evidence/phase-62-project-responsive-audit-2026-12-18.md).
+
 ## Search Console baseline
 
 Web search, 15 Sep–14 Dec 2026; all-known indexing report last updated 11 Dec.
@@ -331,7 +333,9 @@ Three existing investment-opportunity pages differentiated: 15 targeted widgets,
 
 - **Phase 61 (18 December):** J1 compact desktop 1025–1279px scoped CSS plus separate header Register button width adjustment. At 1025px, previously observed body/root 1476px after resize now 1010px, matching client width. Ten responsive widths passed, including phone/tablet regressions and 1280/1440px wide desktop. Final verification by resizing a freshly loaded signed-in page; anonymous and fresh exact-width initial rendering not reverified. [Report](evidence/phase-61-j1-desktop-verification-2026-12-18.md) · [JSON](evidence/phase-61-j1-responsive-verification-2026-12-18.json) · [Implementation](implementation/phase-61-j1-compact-desktop.php).
 
-No new ranking or Google indexing outcomes claimed. The Phase 58 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, CTA functionality, broader project responsive verification, Core Web Vitals and further search outcome checks remain open.
+- **Phase 62 (18 December):** responsive checks across six project pages at four widths. Armas, Manarina, project hub and J1 overview fit; J1 apartment list repaired (decorative footer spacer and desktop two-column gap), 8/8 post-fix body/root width checks passed. J1 Tower button overflows remain; floor-plan navigation timed out. [Report](evidence/phase-62-project-responsive-audit-2026-12-18.md) · [JSON](evidence/phase-62-project-responsive-verification-2026-12-18.json) · [Implementation](implementation/phase-62-j1-apartment-list-responsive.php).
+
+No new ranking or Google indexing outcomes claimed. The Phase 58 estimate remains provisional; anonymous homepage parity, sitewide signed-out HTML, CTA functionality, J1 Tower overflow, floor-plan verification, broader responsive checks, Core Web Vitals and further search outcome checks remain open.
 
 ## Critical findings
 
