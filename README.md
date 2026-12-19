@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 110 (19 December 2026)
+### Latest traffic-growth workstream — Phase 111 (19 December 2026)
+
+**Competitor content-gap analysis and qualified project discovery.** Benchmarked official Emaar South and Dubai South Properties content, then reviewed the existing Armas and Manarina landing pages. Preserved their catalogue, floor-plan access and availability tools; improved the Armas residence overview with a contextual floor-plan link, layout comparison criteria and guidance to obtain dated project progress and written terms. No duplicate pages were created.
+
+![Phase 111 competitor benchmark and project discovery workflow](evidence/phase-111-project-search-gap.svg)
+
+[Phase 111 public evidence and benchmark sources](evidence/phase-111-competitor-content-gap-2026-12-19.md) · [Live Armas project page](https://zenithdeveloper.com/zenith-armas/)
+
+**Outcome:** Implemented and rendered verified; approved dated construction evidence, PDF download validation, full mobile/anonymous QA and measured traffic/lead uplift remain pending. No new private search metrics or URL inspection findings published.
+
+### Traffic-growth workstream — Phase 110 (19 December 2026)
 
 **Dubai South keyword architecture and project-return comparison.** Reviewed existing developer, investment and residential guides, preserving five recently revised pages for measurement. Updated the older ROI guide with clearer metadata, H1, three buyer-focused sections, a four-field return comparison worksheet and five contextual guide/project links. No new competing page added; canonical and indexing directives retained.
 
