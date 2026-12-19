@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 106 (19 December 2026)
+### Latest traffic-growth workstream — Phase 107 (19 December 2026)
+
+**Organic lead measurement readiness.** Audited the existing Google tag, live contact links and enquiry surfaces; documented an event taxonomy that separates contact intent, successful enquiries and CRM-qualified leads. Matching Analytics property access remains an implementation gate. Existing configuration preserved; no new events or tracking tags deployed.
+
+![Organic lead measurement architecture](evidence/phase-107-organic-lead-measurement.svg)
+
+[Phase 107 readiness audit and measurement specification](evidence/phase-107-organic-lead-measurement-readiness-2026-12-19.md)
+
+**Outcome:** Readiness audit completed; actual conversion attribution and measured traffic impact pending. No new private analytics information published.
+
+### Traffic-growth workstream — Phase 106 (19 December 2026)
 
 **Near-page-one keyword traffic recovery: residential construction search intent.** Selected an existing ranking landing page rather than creating another article. Revised its title, description, H1 and opening content to directly answer service-scope intent, added a three-stage construction checklist and two contextual links, and verified the normal rendered page. Recent investment and luxury-guide rewrites were preserved for measurement.
 
