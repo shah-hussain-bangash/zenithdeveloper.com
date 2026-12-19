@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 113 (19 December 2026)
+### Latest traffic-growth workstream — Phase 114 (19 December 2026)
+
+**Non-branded partner-selection search visibility.** Private query-to-page mapping selected an existing joint venture guide after preserving recently revised developer and investor pages. Revised title, description, H1, four section headings and nine individual paragraphs; added a five-point partner comparison checklist and five contextual links. Replaced selected unsupported tax and profitability language without introducing new commercial terms.
+
+![Phase 114 non-branded partner-selection search intent](evidence/phase-114-nonbranded-partner-intent.svg)
+
+[Phase 114 public implementation evidence](evidence/phase-114-jv-partner-search-intent-2026-12-19.md) · [Live joint venture guide](https://zenithdeveloper.com/joint-venture-partnership-in-dubai/)
+
+**Outcome:** Implemented and rendered verified; no duplicate landing pages created, canonical/indexing directives preserved. Other JV pages, shared promotional claims, mobile/anonymous QA and actual search/lead uplift remain outstanding. No new private Search Console metrics or inspection findings published.
+
+### Traffic-growth workstream — Phase 113 (19 December 2026)
 
 **Independent editorial coverage and backlink acquisition.** Benchmarked public coverage of Dubai South developers across Property News International, TradeArabia/Gulf Construction, MEED and Zawya. Compared the prospect set with a private link report, but did not publish authenticated link metrics. Prepared three individually tailored unsent pitch templates with project evidence requirements; treated related syndicated outlets as one campaign. Zawya retained as an existing prospect rather than duplicating outreach.
 
