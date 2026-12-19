@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 119 (19 December 2026)
+### Latest traffic-growth workstream — Phase 120 (19 December 2026)
+
+**External-link destination optimization.** Reviewed current external-link distribution privately against the historical baseline, keeping link acquisition and referral performance separate. An already-linked [Zenith Group portfolio](https://zenithdeveloper.com/zenith/) received a distinct title and description, responsive main headings, two revised introductory copies and contextual links to project resources and enquiries. Verified normal URL rendering, metadata, self-canonical and index/follow. Two H1s exist in complementary legacy responsive containers; one visible in the observed desktop viewport. Full mobile, anonymous and conversion verification remains pending. No new independent link placement or traffic uplift claimed.
+
+![Phase 120 referral landing optimization](evidence/phase-120-referral-landing-flow.svg)
+
+[Implementation and rollback evidence](evidence/phase-120-portfolio-referral-landing-2026-12-19.md)
+
+### Traffic-growth workstream — Phase 119 (19 December 2026)
 
 **Near-page-one keyword screening and J1 booking accuracy.** Reviewed 50 impression-leading queries, screened positions 4–20 and mapped relevant terms to existing URLs. Preserved two recently optimized guides to allow meaningful measurement. Published a page-scoped correction of the [J1 booking page](https://zenithdeveloper.com/zenith-j1/): removed an unrelated project reference and neutralized two pairs of responsive booking and certificate headings. Verified corrected normal URL rendering while retaining the original SEO metadata, canonical, index/follow, brochure, project resource links and enquiry anchor. No new private performance metrics published; traffic and enquiry uplift remain unmeasured.
 
