@@ -14,7 +14,18 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 99 (19 December 2026)
+### Latest traffic-growth workstream — Phase 100 (19 December 2026)
+
+**Organic click recovery — historical developer comparison.** A matched-period private search performance audit prioritized an existing historical developer review for recovering clicks. Revised its search title and description to clarify the historical selection criteria, while preserving the current 2026 guide link, self-canonical and H1. The updated metadata was observed on the normal URL after an initial stale response.
+
+![Phase 100 organic traffic recovery workflow](evidence/phase-100-traffic-recovery-workflow.svg)
+
+- [Public before/after implementation and QA evidence](evidence/phase-100-traffic-recovery-verification-2026-12-19.md)
+- [Historical 2025 review](https://zenithdeveloper.com/dubais-top-20-selected-developers/) · [Current 2026 comparison](https://zenithdeveloper.com/top-20-property-developers-in-dubai/)
+- Anonymous delivery and Google live test remain pending. No new private performance counts published and no post-change click lift claimed.
+- Next: recover clicks across priority landing pages, then compare matched periods and qualified enquiries.
+
+### Traffic-growth workstream — Phase 99 (19 December 2026)
 
 **Independent editorial backlinks and referral growth.** Researched three publicly documented editorial outlets relevant to Dubai South development and property buyer research. Prepared a reusable project comparison worksheet as a public portfolio resource, alongside a measurement protocol for independent coverage, referrals and qualified enquiries.
 
