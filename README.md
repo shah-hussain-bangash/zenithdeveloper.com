@@ -14,7 +14,21 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 96 (19 December 2026)
+### Latest live SEO implementation — Phase 97 (19 December 2026)
+
+**Organic traffic growth — near-first-page premium lifestyle query alignment.** Improved the existing [premium property landing page](https://zenithdeveloper.com/dubai-premium-property-developments/) instead of creating another competing page.
+
+- Replaced 20 repetitive editorial content widgets with buyer-focused criteria, a comparison worksheet, ready/off-plan checks and realistic ownership-cost information.
+- Revised search title and meta description; maintained the canonical and H1.
+- Verified two official DLD reference links and contextual navigation to relevant investment guides.
+- Pending: original H2 wording remains on the public page due to an existing layout override. Separate commercial modules remain unchanged.
+- Measure organic clicks, CTR, rankings and enquiries after recrawl; no traffic lift claimed.
+
+![Phase 97 premium lifestyle before and after](evidence/phase-97-premium-lifestyle-before-after.svg)
+
+[Public implementation and verification report](evidence/phase-97-premium-lifestyle-verification-2026-12-19.md)
+
+### Live SEO implementation — Phase 96 (19 December 2026)
 
 **Organic traffic growth — investment topic cluster and internal navigation.** The broad investment overview has already been revised; this phase preserves that work and strengthens a missing contextual pathway from the real estate investment risk guide. Existing links from the luxury, strategies and project comparison pages were confirmed and left intact.
 
@@ -245,7 +259,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 19 December 2026 (Phase 96 follow-up)
+## Current SEO readiness — 19 December 2026 (Phase 97 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -304,6 +318,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 85 follow-up:** three named developer examples, five project reference links, seven evidence checks, 17/17 contents targets and aligned H1/Article metadata verified on the signed-in live guide. Score unchanged; post-change traffic impact remains unmeasured. [Report](evidence/phase-85-off-plan-developer-comparison-verification-2026-12-18.md).
 
 **Phase 86 follow-up:** three distinct J1 URL roles reviewed, two new prominent link placements, four retained project-resource links, updated SEO metadata and contact anchor movement verified. Wizard overlay may require dismissal; no enquiry submitted. Score unchanged; actual performance impact unmeasured. [Report](evidence/phase-86-zenith-j1-booking-path-verification-2026-12-18.md).
+
+**Phase 97 follow-up:** buyer-intent metadata and 20 editorial content widgets verified on the public page. Legacy H2 wording pending; readiness estimate unchanged; traffic impact unmeasured. [Report](evidence/phase-97-premium-lifestyle-verification-2026-12-19.md).
 
 **Phase 96 follow-up:** contextual investment cluster link implemented and verified on the public site; existing supporting links retained. Provisional readiness unchanged and post-change traffic unmeasured. [Report](evidence/phase-96-investment-cluster-linking-verification-2026-12-19.md).
 
