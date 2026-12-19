@@ -14,7 +14,19 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 114 (19 December 2026)
+### Latest traffic-growth workstream — Phase 115 (19 December 2026)
+
+**Organic search traffic recovery — project collection**
+
+![Phase 115 organic traffic recovery workflow](evidence/phase-115-project-collection-recovery.svg)
+
+- **Diagnosis:** matched 28-day performance windows, landing-page and query trend analysis.
+- **Implementation:** refined the existing [project collection](https://zenithdeveloper.com/residential-and-commercial-projects-in-dubai/) with a brand-specific title, meta description, four content paragraphs and three contextual resource links.
+- **Verification:** revised normal URL rendering, canonical, one H1, index/follow directives and retained project enquiry paths.
+- **Business objective:** recover relevant project searches, qualified visits and enquiry opportunities. Post-change traffic and conversions are not yet measured.
+- [Implementation evidence and measurement plan](evidence/phase-115-project-collection-traffic-recovery-2026-12-19.md)
+
+### Traffic-growth workstream — Phase 114 (19 December 2026)
 
 **Non-branded partner-selection search visibility.** Private query-to-page mapping selected an existing joint venture guide after preserving recently revised developer and investor pages. Revised title, description, H1, four section headings and nine individual paragraphs; added a five-point partner comparison checklist and five contextual links. Replaced selected unsupported tax and profitability language without introducing new commercial terms.
 
