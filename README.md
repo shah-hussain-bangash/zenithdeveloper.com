@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 112 (19 December 2026)
+### Latest traffic-growth workstream — Phase 113 (19 December 2026)
+
+**Independent editorial coverage and backlink acquisition.** Benchmarked public coverage of Dubai South developers across Property News International, TradeArabia/Gulf Construction, MEED and Zawya. Compared the prospect set with a private link report, but did not publish authenticated link metrics. Prepared three individually tailored unsent pitch templates with project evidence requirements; treated related syndicated outlets as one campaign. Zawya retained as an existing prospect rather than duplicating outreach.
+
+![Phase 113 independent editorial acquisition and measurement](evidence/phase-113-independent-editorial-acquisition.svg)
+
+[Public competitor coverage benchmark and acquisition protocol](evidence/phase-113-editorial-coverage-gap-2026-12-19.md) · [Three unsent editorial templates](evidence/phase-113-unsent-editorial-pitches.md)
+
+**Outcome:** Research and templates completed; no outreach sent, website changes or independent placements verified. Fresh approved milestones, source images, owner permission and traffic/referral measurements remain pending. Coverage is not proof of a competitor's followed backlink.
+
+### Traffic-growth workstream — Phase 112 (19 December 2026)
 
 **Construction evidence and project search credibility.** Located the original Zenith J1 catalogue's 15 September 2025 report and photograph. Corrected the previously undated progress narrative in both responsive content variants, renamed the section to a construction update archive and added dated source attribution. Existing project navigation, search title, H1, self-canonical and indexing directives retained.
 
