@@ -14,7 +14,18 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 101 (19 December 2026)
+### Latest traffic-growth workstream — Phase 102 (19 December 2026)
+
+**High-impression investment opportunities: ranking and click recovery.** Private matched-period search analysis prioritized the broad investment guide. Rather than rewrite its newly updated four-route comparison again, improved the contextual pathway from the off-plan developer guide.
+
+![Phase 102 investment topic cluster and visitor pathway](evidence/phase-102-investment-topic-cluster.svg)
+
+- Before: no link to the investment overview in the inspected off-plan guide. After: one contextual body link; clicked and verified the correct canonical destination.
+- Existing links from the 2026 developer comparison and investment project guide preserved. Source and destination title, single H1, self-canonical, index/follow and destination comparison table retained.
+- [Before/after implementation and verification](evidence/phase-102-investment-traffic-recovery-2026-12-19.md) · [Off-plan developer guide](https://zenithdeveloper.com/best-off-plan-developers-in-dubai/) · [Investment opportunities](https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/).
+- Private search metrics excluded. Anonymous verification and Google retest pending; post-change rankings, clicks, referral navigation and qualified enquiries unmeasured.
+
+### Traffic-growth workstream — Phase 101 (19 December 2026)
 
 **Homepage traffic recovery — branded discovery and Dubai residential search relevance.** Reviewed private matched-period search performance and implemented a controlled homepage improvement targeting brand identity and property discovery. Preserved the new homepage design and project navigation.
 
