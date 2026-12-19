@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 127 (19 December 2026)
+### Latest traffic-growth workstream — Phase 128 (19 December 2026)
+
+**Commercial search intent: official reference integrity.** Reviewed the existing guide and tested four external project references. Replaced a generic corporate redirect and a gateway-error destination with relevant official project sources, preserving the existing page-specific snippet logic and metadata. Normal production response and Google-tested HTML confirmed the updated links.
+
+![Phase 128 commercial reference integrity](evidence/phase-128-commercial-reference-recovery.svg)
+
+[Public implementation evidence](evidence/phase-128-commercial-reference-recovery-2026-12-19.md)
+
+Measured traffic growth remains pending. No new private performance metrics are included.
+
+### Traffic-growth workstream — Phase 127 (19 December 2026)
 
 **Developer-directory traffic recovery: historical relevance and visitor journeys.** Reviewed competitor comparison formats, published neutral historical criteria and corrected unsupported return wording on the 2025 directory. Added contextual links to the current 2026 comparison and project portfolio while preserving canonical and metadata. Browser verified and Google live-tested; revised criteria found in tested HTML.
 
