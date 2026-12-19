@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 120 (19 December 2026)
+### Latest traffic-growth workstream — Phase 121 (19 December 2026)
+
+**Organic acquisition and qualified-lead attribution.** Read-only verification of the existing Google tracking integration and public-facing J1 contact routes (WhatsApp, phone, email and direct enquiry form). Preserved the current tag; matching analytics stream access and event validation remain release gates. No test enquiries, duplicate tags or artificial traffic generated. Distinguish search clicks, organic sessions, contact intent, confirmed enquiries and qualified CRM leads before claiming commercial impact.
+
+![Phase 121 organic attribution measurement funnel](evidence/phase-121-organic-attribution-flow.svg)
+
+[Phase 121 validation evidence and release gates](evidence/phase-121-organic-attribution-validation-2026-12-19.md) · [J1 project landing page](https://zenithdeveloper.com/zenith-j1/). No new private metrics or account-level configuration disclosed. No post-change uplift claimed.
+
+### Traffic-growth workstream — Phase 120 (19 December 2026)
 
 **External-link destination optimization.** Reviewed current external-link distribution privately against the historical baseline, keeping link acquisition and referral performance separate. An already-linked [Zenith Group portfolio](https://zenithdeveloper.com/zenith/) received a distinct title and description, responsive main headings, two revised introductory copies and contextual links to project resources and enquiries. Verified normal URL rendering, metadata, self-canonical and index/follow. Two H1s exist in complementary legacy responsive containers; one visible in the observed desktop viewport. Full mobile, anonymous and conversion verification remains pending. No new independent link placement or traffic uplift claimed.
 
