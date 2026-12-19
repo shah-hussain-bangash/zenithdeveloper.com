@@ -14,7 +14,18 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 103 (19 December 2026)
+### Latest traffic-growth workstream — Phase 104 (19 December 2026)
+
+**Commercial real estate search-intent improvement.** Private search analysis prioritized an existing commercial development guide. Added four source-backed project examples to the existing developer-shortlist section: ICD Brookfield Place, Dubai CommerCity, Dubai South Logistics District and Bay Square. Each includes an asset-specific comparison consideration and an official reference.
+
+![Phase 104 commercial project evidence and search-intent comparison](evidence/phase-104-commercial-project-evidence.svg)
+
+- Verified a single new section with four secure new-tab external links on the normal canonical URL after an initial stale response.
+- Prior development-stage matrix, single H1, SEO title, self-canonical, index/follow and existing BlogPosting presence retained. No new rankings, investment claims or inbound links claimed.
+- [Public implementation, official references and QA report](evidence/phase-104-commercial-ranking-recovery-2026-12-19.md) · [Live commercial guide](https://zenithdeveloper.com/dubai-commercial-property-developers/).
+- New authenticated metrics and inspection findings excluded. Modification dates synchronization, full mobile and anonymous QA remain open. Actual ranking, traffic and qualified enquiry uplift remain unmeasured.
+
+### Traffic-growth workstream — Phase 103 (19 December 2026)
 
 **Zenith J1 project discovery and booking navigation.** Reviewed the distinct overview, booking and construction-update pages to avoid destructive consolidation. Added two visible contextual links to the main project overview and corrected its Home breadcrumb to the canonical homepage.
 
