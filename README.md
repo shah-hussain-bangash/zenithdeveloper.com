@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 125 (19 December 2026)
+### Latest traffic-growth workstream — Phase 126 (19 December 2026)
+
+**Organic search analysis: non-branded demand and landing-page prioritization.** Configured a matched 28-day Search Console comparison excluding known brand/project terms, mapped query opportunities to actual landing pages, and reviewed recently updated public content. Preserved those recent changes to allow an appropriate observation window.
+
+![Phase 126 non-branded search analysis workflow](evidence/phase-126-nonbranded-search-workflow.svg)
+
+[Sanitized analysis methodology and public page evidence](evidence/phase-126-nonbranded-search-analysis-2026-12-19.md)
+
+No new WordPress changes or traffic uplift are claimed. Newly observed private search-performance metrics are withheld.
+
+### Traffic-growth workstream — Phase 125 (19 December 2026)
 
 **Technical SEO: sitemap integrity and indexing reconciliation.** Reviewed historical exclusions and current canonical sitemap membership. Preserved intentional exclusions and existing redirect decisions; resubmitted the updated sitemap index successfully. Google processing and actual traffic impact remain pending.
 
