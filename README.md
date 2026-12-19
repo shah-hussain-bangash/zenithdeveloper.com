@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 122 (19 December 2026)
+### Latest traffic-growth workstream — Phase 123 (19 December 2026)
+
+**Measured homepage render-path optimization.** Deployed a scoped mobile hero font preload and asynchronous delivery of six WPVR stylesheets, with original-link no-JavaScript fallbacks. A font-only lab run stayed at 40/100; the combined change returned 45/100 with first-party render-blocking transfer size reduced from 1,684.1 to 1,481.3 KiB. LCP 15.7 → 15.1 s, CLS 0.295 → 0.209 versus Phase 122. Basic Lighthouse SEO and accessibility remained 100. Total page payload unchanged; mobile speed remains poor. Preserved homepage identity, slideshow selection, existing enquiry form and project booking page scope; no global cache or tracking modifications.
+
+![Phase 123 before-and-after public mobile laboratory performance](evidence/phase-123-mobile-render-path-comparison.svg)
+
+[Implementation, laboratory results, regression evidence and rollback](evidence/phase-123-homepage-mobile-render-path-2026-12-19.md) · [Public PageSpeed test](https://pagespeed.web.dev/report?url=https%3A%2F%2Fzenithdeveloper.com%2F). Single-run observations, not real-user field results or proven search traffic uplift; further mobile and anonymous QA required.
+
+### Traffic-growth workstream — Phase 122 (19 December 2026)
 
 **Mobile performance and indexing triage.** A fresh public homepage PageSpeed Insights mobile laboratory run returned Lighthouse performance 40/100, basic SEO checks 100/100, LCP 15.7 s and CLS 0.295. Identified render-blocking assets and homepage hero layout shifts; verified that the legacy project directory already navigates to the current project collection. Prioritize scoped hero geometry, asset delivery and regression testing; distinguish genuine missing pages from intentional exclusions. No cache migration, tracking changes or production edits made.
 
