@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 109 (19 December 2026)
+### Latest traffic-growth workstream — Phase 110 (19 December 2026)
+
+**Dubai South keyword architecture and project-return comparison.** Reviewed existing developer, investment and residential guides, preserving five recently revised pages for measurement. Updated the older ROI guide with clearer metadata, H1, three buyer-focused sections, a four-field return comparison worksheet and five contextual guide/project links. No new competing page added; canonical and indexing directives retained.
+
+![Phase 110 Dubai South keyword architecture](evidence/phase-110-dubai-south-keyword-architecture.svg)
+
+[Phase 110 public implementation evidence](evidence/phase-110-dubai-south-return-comparison-2026-12-19.md) · [Live Dubai South property ROI comparison](https://zenithdeveloper.com/high-roi-property-projects-in-dubai-south/)
+
+**Outcome:** Implemented and rendered verified. Traffic, ranking and conversion outcomes pending matched-period measurement. No new private Search Console numbers or URL inspection findings published.
+
+### Traffic-growth workstream — Phase 109 (19 December 2026)
 
 **Commercial search intent: full-service real estate development and property management.** Improved the existing canonical guide with a focused search title, description, H1, three practical sections, a four-stage scope checklist and four contextual internal links. The content distinguishes development from separately agreed post-handover management and replaces broad promotional assurances in the opening. Normal rendered page verified; canonical and indexing directives preserved.
 
