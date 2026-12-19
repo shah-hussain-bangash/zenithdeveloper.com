@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 121 (19 December 2026)
+### Latest traffic-growth workstream — Phase 122 (19 December 2026)
+
+**Mobile performance and indexing triage.** A fresh public homepage PageSpeed Insights mobile laboratory run returned Lighthouse performance 40/100, basic SEO checks 100/100, LCP 15.7 s and CLS 0.295. Identified render-blocking assets and homepage hero layout shifts; verified that the legacy project directory already navigates to the current project collection. Prioritize scoped hero geometry, asset delivery and regression testing; distinguish genuine missing pages from intentional exclusions. No cache migration, tracking changes or production edits made.
+
+![Phase 122 mobile laboratory baseline and remediation gates](evidence/phase-122-mobile-performance-baseline.svg)
+
+[Phase 122 public baseline and remediation queue](evidence/phase-122-mobile-performance-and-indexing-triage-2026-12-19.md) · [Public homepage PageSpeed report](https://pagespeed.web.dev/report?url=https%3A%2F%2Fzenithdeveloper.com%2F). Single-run lab observations are not field performance; private authenticated metrics are excluded. No traffic or ranking uplift claimed.
+
+### Traffic-growth workstream — Phase 121 (19 December 2026)
 
 **Organic acquisition and qualified-lead attribution.** Read-only verification of the existing Google tracking integration and public-facing J1 contact routes (WhatsApp, phone, email and direct enquiry form). Preserved the current tag; matching analytics stream access and event validation remain release gates. No test enquiries, duplicate tags or artificial traffic generated. Distinguish search clicks, organic sessions, contact intent, confirmed enquiries and qualified CRM leads before claiming commercial impact.
 
