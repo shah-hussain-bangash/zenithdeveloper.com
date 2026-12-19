@@ -14,15 +14,23 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
+### Latest traffic-growth workstream — Phase 118 (19 December 2026)
+
+**Joint venture informational search-intent differentiation.** Authorized matched-cohort page analysis resumed; topical overlap supports differentiating the existing JV structures guide from partner selection and transactional proposals. Published updated title, description, H1, two H2s, four paragraphs and two contextual links. Normal URL rendering verified with self-canonical, index/follow, updated contents anchors and Open Graph metadata. Initial guard safely prevented a duplicate match; corrected and reverified. Existing commercial and partner-selection pages preserved. Traffic and conversion impact remains unmeasured.
+
+![Phase 118 joint venture search intent workflow](evidence/phase-118-jv-search-intent.svg)
+
+[Implementation and rollback evidence](evidence/phase-118-jv-structure-intent-implementation-2026-12-19.md) · [Live informational guide](https://zenithdeveloper.com/dubai-real-estate-joint-venture-partnerships/)
+
 ### Traffic-growth workstream — Phase 117 (19 December 2026; analytics automation)
 
 **Search traffic opportunity automation.** Implemented a dependency-free Python query-page analyzer with four reports: observed click losses, high-impression positions 4–20, multiple-URL overlap signals and unmatched rows. Five unit tests passed and a CLI smoke test succeeded on synthetic example.com data. This is reproducible engineering evidence, not measured Zenith traffic growth. Actual evaluation awaits matched private exports or restored authenticated access.
 
 [Source code](automation/phase-117/search_traffic_opportunities.py) · [Unit tests](automation/phase-117/test_search_traffic_opportunities.py) · [Workflow diagram, reproduction guide and test evidence](evidence/phase-117-search-traffic-opportunity-automation-2026-12-19.md)
 
-### Next traffic-growth workstream — Phase 116 (19 December 2026; prepared, not deployed)
+### Traffic-growth workstream — Phase 116 (19 December 2026; original draft, superseded by Phase 118 implementation)
 
-**Joint venture search-intent separation:** historical public crawl evidence and Phase 114 documentation support a proposed three-URL intent map: informational JV structure guide → commercial partner comparison → Zenith partnership enquiry. Draft title, description, H1, due-diligence discussion prompts and contextual links prepared for the informational guide. Actual cannibalization requires fresh query-to-URL analysis. WordPress implementation awaits restored access; no production or performance changes claimed.
+**Joint venture search-intent separation:** historical public crawl evidence and Phase 114 documentation support a proposed three-URL intent map: informational JV structure guide → commercial partner comparison → Zenith partnership enquiry. Draft title, description, H1, due-diligence discussion prompts and contextual links prepared for the informational guide. Actual cannibalization requires fresh query-to-URL analysis. At the time of this draft WordPress access was unavailable; the subsequent scoped implementation is documented in Phase 118. No traffic gains are claimed.
 
 [Phase 116 audit, draft and deployment gate](evidence/phase-116-jv-intent-audit-and-draft-2026-12-19.md)
 
