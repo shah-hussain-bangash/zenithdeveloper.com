@@ -14,7 +14,18 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 102 (19 December 2026)
+### Latest traffic-growth workstream — Phase 103 (19 December 2026)
+
+**Zenith J1 project discovery and booking navigation.** Reviewed the distinct overview, booking and construction-update pages to avoid destructive consolidation. Added two visible contextual links to the main project overview and corrected its Home breadcrumb to the canonical homepage.
+
+![Phase 103 Zenith J1 search recovery and visitor navigation](evidence/phase-103-zenith-j1-traffic-cluster.svg)
+
+- Verified the normal project URL now displays both links, with its original SEO title, one H1, self-canonical, index/follow and existing hero calls to action retained.
+- Kept all three customer journeys and URLs distinct; no redirects or commercial terms changed. Initial content-filter attempt was ineffective and corrected via the same page-specific snippet.
+- [Public implementation and QA record](evidence/phase-103-zenith-j1-traffic-recovery-2026-12-19.md) · [Main J1 project overview](https://zenithdeveloper.com/zenith-j1-2/) · [Booking](https://zenithdeveloper.com/zenith-j1/) · [Construction updates](https://zenithdeveloper.com/zenith-j1-tower/).
+- New authenticated metrics and Google inspection observations excluded; anonymous browser and full mobile QA open. No traffic, ranking or enquiry uplift claimed.
+
+### Traffic-growth workstream — Phase 102 (19 December 2026)
 
 **High-impression investment opportunities: ranking and click recovery.** Private matched-period search analysis prioritized the broad investment guide. Rather than rewrite its newly updated four-route comparison again, improved the contextual pathway from the off-plan developer guide.
 
