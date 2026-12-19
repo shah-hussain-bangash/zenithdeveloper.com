@@ -1,7 +1,7 @@
 # Zenith Developer | Organic Search Growth & Technical SEO Case Study
 
 **Website:** [https://zenithdeveloper.com/](https://zenithdeveloper.com/)  
-**Initial assessment:** 16 December 2026 (Dubai) · **Portfolio update:** 18 December 2026 · **Status: Implementation in progress**  
+**Initial assessment:** 16 December 2026 (Dubai) · **Portfolio update:** 19 December 2026 · **Status: Implementation in progress**  
 **Platform:** WordPress / Elementor / Rank Math SEO. Four redirect rules have been saved and browser destination navigation verified. The earlier cryptocurrency omission from XML was verified; the AI article sitemap omission was verified after a settings refresh. The 17 December automated check below confirms the sampled AI article redirect. Broader redirect coverage, Google recrawl and ranking outcomes remain open.
 
 **17 December 2026 — Public technical verification:** GitHub Actions confirmed the homepage canonical and indexing directives, the robots sitemap declaration, and a three-entry post sitemap excluding the dated AI article. The dated URL returned HTTP 301 and the replacement returned HTTP 200. [Passing run](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/actions/runs/49952693967) · [Permanent result](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/blob/main/evidence/2026-12-17-two-site-github-actions.json).
@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest live SEO implementation — Phase 94 (18 December 2026)
+### Latest live SEO implementation — Phase 95 (19 December 2026)
+
+**Traffic-first prioritization:** reviewed the current private 28-day Web search report and selected the highest-impression, very-low-click property investor landing page. Improved its search snippet with an areas-and-costs benefit, revised the opening answer, added an eight-row side-by-side hypothetical property cost/income comparison and three contextual guide/project/contact links. Verified one H1, 11/11 contents targets, SEO/OG metadata, original canonical and index/follow, and retained BlogPosting. The displayed and structured modification date needs synchronization; full mobile testing remains open.
+
+![Phase 95 organic search discovery-to-visitor framework](evidence/phase-95-traffic-priority-buyer-comparison.svg)
+
+[Traffic prioritization, implementation and measurement plan](evidence/phase-95-traffic-priority-verification-2026-12-19.md) · [Live investor property guide](https://zenithdeveloper.com/best-dubai-property-for-investors-uae/). New private metrics and inspection findings are not published. No actual post-change ranking, traffic or lead uplift claimed.
+
+### Live SEO implementation — Phase 94 (18 December 2026)
 
 Private Web and generative AI search review prioritized commercial development intent. Revised the search title and description, aligned the opening direct answer with commercial real estate development, added a four-stage evidence matrix (concept, construction, completed vacant and completed tenanted), and distinguished developer, contractor and landlord roles. Verified one matrix with accessible table headers, one H1, 12/12 contents targets, aligned SEO/OG metadata, original self-canonical and index/follow, and existing BlogPosting retained. Contained table scrolling at the sampled 946px viewport; full mobile and assistive-technology testing remains open.
 
@@ -225,7 +233,7 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 
 ![Actual Zenith Developer homepage](evidence/screenshots/live-homepage-2026-12-16.jpg)
 
-## Current SEO readiness — 18 December 2026 (Phase 94 follow-up)
+## Current SEO readiness — 19 December 2026 (Phase 95 follow-up)
 
 ![Zenith Developer SEO readiness scorecard: provisional 86.4%, nine category scores and targets, targeted indexing evidence](evidence/seo-readiness-scorecard-phase-67-2026-12-18.svg)
 
@@ -284,6 +292,8 @@ Technical SEO and WordPress delivery · search analytics diagnosis · query-to-p
 **Phase 85 follow-up:** three named developer examples, five project reference links, seven evidence checks, 17/17 contents targets and aligned H1/Article metadata verified on the signed-in live guide. Score unchanged; post-change traffic impact remains unmeasured. [Report](evidence/phase-85-off-plan-developer-comparison-verification-2026-12-18.md).
 
 **Phase 86 follow-up:** three distinct J1 URL roles reviewed, two new prominent link placements, four retained project-resource links, updated SEO metadata and contact anchor movement verified. Wizard overlay may require dismissal; no enquiry submitted. Score unchanged; actual performance impact unmeasured. [Report](evidence/phase-86-zenith-j1-booking-path-verification-2026-12-18.md).
+
+**Phase 95 follow-up:** traffic-first landing page prioritization, revised metadata, eight-row buyer comparison, three contextual links and 11/11 contents anchors verified. Provisional readiness unchanged. [Report](evidence/phase-95-traffic-priority-verification-2026-12-19.md).
 
 **Phase 94 follow-up:** commercial development search-intent title, direct answer and four-stage matrix verified, including 12/12 contents targets. Provisional readiness unchanged. [Report](evidence/phase-94-commercial-stage-verification-2026-12-18.md).
 
