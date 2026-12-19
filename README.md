@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 118 (19 December 2026)
+### Latest traffic-growth workstream — Phase 119 (19 December 2026)
+
+**Near-page-one keyword screening and J1 booking accuracy.** Reviewed 50 impression-leading queries, screened positions 4–20 and mapped relevant terms to existing URLs. Preserved two recently optimized guides to allow meaningful measurement. Published a page-scoped correction of the [J1 booking page](https://zenithdeveloper.com/zenith-j1/): removed an unrelated project reference and neutralized two pairs of responsive booking and certificate headings. Verified corrected normal URL rendering while retaining the original SEO metadata, canonical, index/follow, brochure, project resource links and enquiry anchor. No new private performance metrics published; traffic and enquiry uplift remain unmeasured.
+
+![Phase 119 J1 booking accuracy and traffic prioritization](evidence/phase-119-j1-booking-accuracy.svg)
+
+[Detailed implementation and rollback evidence](evidence/phase-119-j1-booking-accuracy-and-opportunity-review-2026-12-19.md)
+
+### Traffic-growth workstream — Phase 118 (19 December 2026)
 
 **Joint venture informational search-intent differentiation.** Authorized matched-cohort page analysis resumed; topical overlap supports differentiating the existing JV structures guide from partner selection and transactional proposals. Published updated title, description, H1, two H2s, four paragraphs and two contextual links. Normal URL rendering verified with self-canonical, index/follow, updated contents anchors and Open Graph metadata. Initial guard safely prevented a duplicate match; corrected and reverified. Existing commercial and partner-selection pages preserved. Traffic and conversion impact remains unmeasured.
 
@@ -34,7 +42,7 @@
 
 [Phase 116 audit, draft and deployment gate](evidence/phase-116-jv-intent-audit-and-draft-2026-12-19.md)
 
-### Latest traffic-growth workstream — Phase 115 (19 December 2026)
+### Traffic-growth workstream — Phase 115 (19 December 2026)
 
 **Organic search traffic recovery — project collection**
 
