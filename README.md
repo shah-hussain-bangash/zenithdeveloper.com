@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 128 (19 December 2026)
+### Latest traffic-growth workstream — Phase 129 (19 December 2026)
+
+**Investment content engagement: direct comparison navigation.** Reviewed exact-page search opportunities and the recent investment guide. Added one page-scoped shortcut from the opening heading to the existing four-route comparison. Tested anchor navigation, page isolation, official references, preserved canonical and Google-tested HTML.
+
+![Phase 129 investment comparison navigation](evidence/phase-129-investment-navigation.svg)
+
+[Public implementation and QA evidence](evidence/phase-129-investment-navigation-2026-12-19.md)
+
+No newly observed private metrics or unmeasured ranking/traffic uplift are included.
+
+### Traffic-growth workstream — Phase 128 (19 December 2026)
 
 **Commercial search intent: official reference integrity.** Reviewed the existing guide and tested four external project references. Replaced a generic corporate redirect and a gateway-error destination with relevant official project sources, preserving the existing page-specific snippet logic and metadata. Normal production response and Google-tested HTML confirmed the updated links.
 
