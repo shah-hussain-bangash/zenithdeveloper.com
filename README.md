@@ -14,7 +14,18 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 104 (19 December 2026)
+### Latest traffic-growth workstream — Phase 105 (19 December 2026)
+
+**Independent reference and referral acquisition.** Reviewed the current private link profile and researched four third-party websites already publishing project references. Prioritized relevant official J1 and Manarina source pages rather than indiscriminate homepage links. Distinguished research, property portal and brokerage references from editorial backlinks.
+
+![Phase 105 third-party source reference and deep-link acquisition](evidence/phase-105-deep-link-reclamation.svg)
+
+- Publicly researched Property Finder, Takween Aldar, DataDXB and Smart Finder project pages and contact routes.
+- Prepared four individually tailored, **unsent** source-reference messages for owner review; verify current project facts and appropriate sender before outreach.
+- [Public prospect research, message templates and verification protocol](evidence/phase-105-independent-link-reclamation-2026-12-19.md).
+- No new authenticated link metrics published, website edits made, outreach sent, links acquired or traffic lift claimed. Publisher decisions and actual referral/organic conversion results remain pending.
+
+### Traffic-growth workstream — Phase 104 (19 December 2026)
 
 **Commercial real estate search-intent improvement.** Private search analysis prioritized an existing commercial development guide. Added four source-backed project examples to the existing developer-shortlist section: ICD Brookfield Place, Dubai CommerCity, Dubai South Logistics District and Bay Square. Each includes an asset-specific comparison consideration and an official reference.
 
