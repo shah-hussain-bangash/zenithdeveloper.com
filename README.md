@@ -14,7 +14,19 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 100 (19 December 2026)
+### Latest traffic-growth workstream — Phase 101 (19 December 2026)
+
+**Homepage traffic recovery — branded discovery and Dubai residential search relevance.** Reviewed private matched-period search performance and implemented a controlled homepage improvement targeting brand identity and property discovery. Preserved the new homepage design and project navigation.
+
+![Phase 101 homepage search recovery before and after](evidence/phase-101-homepage-recovery.svg)
+
+- Revised SEO title: **Zenith Developer | Zenith Group Dubai Off-Plan Homes**.
+- Replaced the generic first H1 line with **Dubai Homes by Zenith.**; preserved the styled second line and hero layout markup.
+- Verified updated metadata, single H1, self-canonical, index/follow, matching Open Graph metadata, three project links and both hero anchors in an authenticated browser.
+- [Public before/after implementation and QA report](evidence/phase-101-homepage-traffic-recovery-2026-12-19.md) · [Live homepage](https://zenithdeveloper.com/).
+- New private query and inspection data excluded. Independent anonymous verification and full mobile QA remain open. Post-change clicks, CTR, rankings and qualified enquiries are not yet measured.
+
+### Traffic-growth workstream — Phase 100 (19 December 2026)
 
 **Organic click recovery — historical developer comparison.** A matched-period private search performance audit prioritized an existing historical developer review for recovering clicks. Revised its search title and description to clarify the historical selection criteria, while preserving the current 2026 guide link, self-canonical and H1. The updated metadata was observed on the normal URL after an initial stale response.
 
