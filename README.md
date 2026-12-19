@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 107 (19 December 2026)
+### Latest traffic-growth workstream — Phase 108 (19 December 2026)
+
+**Canonical and sitemap reconciliation for traffic growth.** Reviewed historical exclusions against the current rendered website, sitemap index and both child sitemaps. Legacy aliases resolve to intended destinations; the old crypto article is absent from current sitemaps and renders an exclusion directive. Preserved existing canonical content and recent investment guide improvements rather than forcing duplicate indexing or unnecessary changes.
+
+![Phase 108 canonical and sitemap triage](evidence/phase-108-indexing-recovery-triage.svg)
+
+[Phase 108 public website evidence and triage report](evidence/phase-108-canonical-sitemap-reconciliation-2026-12-19.md)
+
+**Outcome:** Audit completed; no new site changes required by these checks. No new private Search Console metrics or URL inspection findings published. Measured uplift remains pending.
+
+### Traffic-growth workstream — Phase 107 (19 December 2026)
 
 **Organic lead measurement readiness.** Audited the existing Google tag, live contact links and enquiry surfaces; documented an event taxonomy that separates contact intent, successful enquiries and CRM-qualified leads. Matching Analytics property access remains an implementation gate. Existing configuration preserved; no new events or tracking tags deployed.
 
