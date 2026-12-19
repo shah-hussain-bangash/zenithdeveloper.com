@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 124 (19 December 2026)
+### Latest traffic-growth workstream — Phase 125 (19 December 2026)
+
+**Technical SEO: sitemap integrity and indexing reconciliation.** Reviewed historical exclusions and current canonical sitemap membership. Preserved intentional exclusions and existing redirect decisions; resubmitted the updated sitemap index successfully. Google processing and actual traffic impact remain pending.
+
+![Phase 125 indexing reconciliation](evidence/phase-125-indexing-reconciliation.svg)
+
+[Phase 125 sanitized technical evidence](evidence/phase-125-indexing-reconciliation-2026-12-19.md)
+
+No private report metrics or authenticated screenshots were added.
+
+### Traffic-growth workstream — Phase 124 (19 December 2026)
 
 **Technical SEO: legacy project visitor recovery.** Seven publicly tested project URLs previously served the not-found page. Two active exact-match 301 entries now lead visitors to the existing relevant project portfolio: six to its portfolio section and D1 to the collection. All seven destination navigations were browser-tested successfully.
 
