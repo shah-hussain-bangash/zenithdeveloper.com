@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 123 (19 December 2026)
+### Latest traffic-growth workstream — Phase 124 (19 December 2026)
+
+**Technical SEO: legacy project visitor recovery.** Seven publicly tested project URLs previously served the not-found page. Two active exact-match 301 entries now lead visitors to the existing relevant project portfolio: six to its portfolio section and D1 to the collection. All seven destination navigations were browser-tested successfully.
+
+![Phase 124 project URL recovery](evidence/phase-124-project-url-recovery.svg)
+
+[Implementation evidence and URL-level validation](evidence/phase-124-project-url-recovery-2026-12-19.md)
+
+No broad redirect, cache migration, independent backlink acquisition or measured organic uplift is claimed. Raw HTTP header testing, anonymous/mobile verification and Google report refresh remain pending.
+
+### Traffic-growth workstream — Phase 123 (19 December 2026)
 
 **Measured homepage render-path optimization.** Deployed a scoped mobile hero font preload and asynchronous delivery of six WPVR stylesheets, with original-link no-JavaScript fallbacks. A font-only lab run stayed at 40/100; the combined change returned 45/100 with first-party render-blocking transfer size reduced from 1,684.1 to 1,481.3 KiB. LCP 15.7 → 15.1 s, CLS 0.295 → 0.209 versus Phase 122. Basic Lighthouse SEO and accessibility remained 100. Total page payload unchanged; mobile speed remains poor. Preserved homepage identity, slideshow selection, existing enquiry form and project booking page scope; no global cache or tracking modifications.
 
