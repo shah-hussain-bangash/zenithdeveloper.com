@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 105 (19 December 2026)
+### Latest traffic-growth workstream — Phase 106 (19 December 2026)
+
+**Near-page-one keyword traffic recovery: residential construction search intent.** Selected an existing ranking landing page rather than creating another article. Revised its title, description, H1 and opening content to directly answer service-scope intent, added a three-stage construction checklist and two contextual links, and verified the normal rendered page. Recent investment and luxury-guide rewrites were preserved for measurement.
+
+![Phase 106 search intent, implementation, verification and monitoring](evidence/phase-106-near-page-one-search-intent.svg)
+
+[Phase 106 implementation and verification evidence](evidence/phase-106-residential-construction-search-intent-2026-12-19.md) · [Live construction services page](https://zenithdeveloper.com/full-inhouse-construction-services-in-dubai/)
+
+**Outcome:** Implemented and rendered-page verified; traffic, rankings and conversion uplift remain pending matched-period measurement. No new private Search Console data published.
+
+### Traffic-growth workstream — Phase 105 (19 December 2026)
 
 **Independent reference and referral acquisition.** Reviewed the current private link profile and researched four third-party websites already publishing project references. Prioritized relevant official J1 and Manarina source pages rather than indiscriminate homepage links. Distinguished research, property portal and brokerage references from editorial backlinks.
 
