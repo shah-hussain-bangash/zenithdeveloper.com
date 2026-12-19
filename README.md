@@ -14,6 +14,12 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
+### Next traffic-growth workstream — Phase 116 (19 December 2026; prepared, not deployed)
+
+**Joint venture search-intent separation:** historical public crawl evidence and Phase 114 documentation support a proposed three-URL intent map: informational JV structure guide → commercial partner comparison → Zenith partnership enquiry. Draft title, description, H1, due-diligence discussion prompts and contextual links prepared for the informational guide. Actual cannibalization requires fresh query-to-URL analysis. WordPress implementation awaits restored access; no production or performance changes claimed.
+
+[Phase 116 audit, draft and deployment gate](evidence/phase-116-jv-intent-audit-and-draft-2026-12-19.md)
+
 ### Latest traffic-growth workstream — Phase 115 (19 December 2026)
 
 **Organic search traffic recovery — project collection**
