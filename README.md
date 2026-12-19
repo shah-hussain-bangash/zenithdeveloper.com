@@ -14,7 +14,17 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 126 (19 December 2026)
+### Latest traffic-growth workstream — Phase 127 (19 December 2026)
+
+**Developer-directory traffic recovery: historical relevance and visitor journeys.** Reviewed competitor comparison formats, published neutral historical criteria and corrected unsupported return wording on the 2025 directory. Added contextual links to the current 2026 comparison and project portfolio while preserving canonical and metadata. Browser verified and Google live-tested; revised criteria found in tested HTML.
+
+![Phase 127 developer directory referral journey](evidence/phase-127-directory-journey.svg)
+
+[Public implementation evidence](evidence/phase-127-directory-recovery-2026-12-19.md)
+
+Actual organic growth remains pending; no newly observed private metrics are included.
+
+### Traffic-growth workstream — Phase 126 (19 December 2026)
 
 **Organic search analysis: non-branded demand and landing-page prioritization.** Configured a matched 28-day Search Console comparison excluding known brand/project terms, mapped query opportunities to actual landing pages, and reviewed recently updated public content. Preserved those recent changes to allow an appropriate observation window.
 
