@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 164 (21 December 2026)
+### Latest traffic-growth workstream — Phase 165 (21 December 2026)
+
+**Search-intent optimization — live metadata verified.** Reviewed high-impression, low-CTR opportunities, preserved recently revised guides, and updated the risk guide's SEO title and description to accurately summarize six existing risk checks. Verified exact live metadata, canonical and indexability without changing the URL or article body. Search Console metrics remain private; Google recrawl and performance measurement are pending.
+
+- [Phase 165 implementation and verification](evidence/phase-165-high-impression-keyword-recovery-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 164 (21 December 2026)
 
 **Traffic quality correction — implemented and verified.** With owner approval, paused the existing automated direct-traffic test campaign for the production homepage. Verified the saved Paused status after reloading the provider dashboard. Historical analytics and tracking configurations remain unchanged; automated visits are not credited as SEO growth. Post-pause GA4 and Search Console measurement is pending.
 
