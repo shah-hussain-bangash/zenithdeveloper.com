@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 155 (21 December 2026)
+### Latest traffic-growth workstream — Phase 156 (21 December 2026)
+
+**GA4 lead measurement — configuration verified.** Accessed the correct existing Zenith Developer Analytics property, confirmed its production web stream and matching Site Kit measurement ID, and verified active data collection. Marked the existing dedicated `submit_lead_form` event as a GA4 key event and confirmed its saved status; preserved ordinary contact-click and generic form events as separate activity. Search Console integration was absent and is proposed separately. No new tagging, private metrics, conversion uplift or CRM lead validation claimed.
+
+- [Phase 156 GA4 stream and lead key-event evidence](evidence/phase-156-ga4-lead-key-event-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 155 (21 December 2026)
 
 **Google live verification — passed on both investment guides.** Existing index reports confirmed both source pages indexed, HTTPS and valid breadcrumbs. Fresh Google live tests confirmed the two URLs available and eligible; the fetched HTML on each contains both exact new Phase 154 calculator anchors (four links verified). No new website changes or indexing request submitted. Production recrawl of changed HTML, calculator indexing, anonymous/mobile QA and measured outcome remain pending.
 
