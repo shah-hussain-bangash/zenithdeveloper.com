@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 158 (21 December 2026)
+### Latest traffic-growth workstream — Phase 159 (21 December 2026)
+
+**Mobile Core Web Vitals — fresh diagnostic and tested engineering utility.** Google Lighthouse mobile performance 40/100, LCP 15.0 s, CLS 0.294, TBT 0 ms, SEO 100/100. Search Console reports insufficient field data. Primary opportunities include uncompressed HTML (estimated 674 KiB), render-blocking assets and caching; previous risky stylesheet trial remains rolled back. Added a read-only compression/cache audit utility with four passing unit tests and two passing local HTTP integration cases. Hosting backup/access and production remediation remain pending; no new live performance improvement claimed.
+
+- [Phase 159 measured audit and remediation plan](evidence/phase-159-mobile-cwv-compression-audit-2026-12-21.md) · [Tested HTTP audit utility](scripts/compression_audit.py)
+
+### Traffic-growth workstream — Phase 158 (21 December 2026)
 
 **GA4 and Search Console integration — connected and verified.** With owner approval, linked the exact verified production HTTPS URL-prefix Search Console property to the existing GA4 production web stream. Google confirmed link creation and the saved integration table displayed the matching website, stream and date. Existing tags and lead-event configuration were left unchanged. Linked report population, lead-event firing and commercial impact remain validation checkpoints.
 
