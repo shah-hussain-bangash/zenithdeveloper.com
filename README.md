@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 148 (21 December 2026)
+### Latest traffic-growth workstream — Phase 149 (21 December 2026)
+
+**Status: calculator published and validated.** [Live Dubai Property Rental Yield Calculator](https://zenithdeveloper.com/dubai-property-rental-yield-calculator/). Verified live calculations, metadata, canonical, single H1, indexable directives and sitemap inclusion. Google live test passed; actual indexing and traffic growth remain pending. The indexing request was attempted without confirmation.
+
+- [Phase 149 published calculator evidence](evidence/phase-149-rental-yield-calculator-publication-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 148 (21 December 2026)
 
 **Status: calculator developed and logic-tested; deployment blocked by WordPress connection loss.** Five editable inputs, gross and net operating yield, annual operating income, acquisition costs and transparent assumptions. Six calculation assertions passed in an isolated mock DOM test. Live mobile and desktop testing and publication remain pending.
 
