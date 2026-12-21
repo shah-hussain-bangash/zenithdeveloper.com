@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 143 (21 December 2026)
+### Latest traffic-growth workstream — Phase 144 (21 December 2026)
+
+**High-impression keyword recovery:** reviewed top 100 queries, selected Dubai South developer intent, and updated the corresponding buyer guide title to "Dubai South Property Developers | Buyer Checklist." Live metadata, H1, canonical, indexing directives, buyer checklist and project comparison link verified; Google live test passed and confirmed updated HTML title and valid breadcrumbs. Recent investment and developer comparison pages preserved. No traffic improvement claimed; new private Search Console metrics omitted.
+
+[Phase 144 implementation evidence](evidence/phase-144-dubai-south-buyer-checklist-title-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 143 (21 December 2026)
 
 **Top 20 Dubai property developers search-intent alignment:** updated the current 2026 comparison title and description, preserving H1, canonical, indexing directives, alphabetical editorial selection and publisher disclosure. Historical 2025 guide retained separately. Google live test passed and verified the new HTML metadata and valid breadcrumb item. No actual click uplift or official ranking claim. Newly retrieved private Search Console metrics omitted from public evidence.
 
