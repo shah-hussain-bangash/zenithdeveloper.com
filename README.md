@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 173 (21 December 2026)
+### Latest traffic-growth workstream — Phase 174 (21 December 2026)
+
+**Public mobile performance audit:** Compared same-day public PageSpeed Insights mobile lab reports for the homepage and luxury investment guide. Identified slow LCP, render-blocking resources, image payload and layout stability opportunities. Field data unavailable; no performance uplift or live optimization changes claimed.
+
+- [Phase 174 public PageSpeed evidence](evidence/phase-174-mobile-pagespeed-audit-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 173 (21 December 2026)
 
 **Google live-test and sitemap verification:** Google live inspection confirmed both new calculator anchors in the luxury investment guide's fetched HTML and indexing eligibility. Sitemap index and child reports successful; affected buyer guide now shows normal sitemap association. Current public XML includes both investment guides and both calculators. The refreshed indexed copy and next sitemap read remain monitoring items. No new sitemap submission, recrawl request, or measurable traffic uplift claimed.
 
