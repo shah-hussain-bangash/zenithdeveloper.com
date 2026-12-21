@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 174 (21 December 2026)
+### Latest traffic-growth workstream — Phase 175 (21 December 2026)
+
+**Free caching evaluation and public retest:** Evaluated official self-hosted cache alternatives and documented a reversible migration sequence. Fresh homepage mobile Lighthouse report remains 40/100, with LCP 14.7s and CLS 0.294. No production migration or speed uplift claimed; implementation awaits recovery-point verification.
+
+- [Phase 175 public retest and migration plan](evidence/phase-175-free-cache-migration-plan-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 174 (21 December 2026)
 
 **Public mobile performance audit:** Compared same-day public PageSpeed Insights mobile lab reports for the homepage and luxury investment guide. Identified slow LCP, render-blocking resources, image payload and layout stability opportunities. Field data unavailable; no performance uplift or live optimization changes claimed.
 
