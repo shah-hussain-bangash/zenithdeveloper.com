@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 139 (21 December 2026)
+### Latest traffic-growth workstream — Phase 140 (21 December 2026)
+
+**Mobile render-blocking experiment — tested and rolled back.** A scoped ACF stylesheet deferral removed 281.8 KiB from the Lighthouse first-party blocking list; estimated blocking delay 8.12 → 6.73 seconds and FCP 14.2 → 12.7 seconds. However, mobile LCP 15.0 → 16.6 seconds and performance remained 40/100. SEO remained 100. The original stylesheet delivery was restored and verified; no persistent Phase 140 optimization or new traffic uplift is claimed. Single lab comparison, no field data. Next: staging-based hero load and dependency investigation.
+
+[Phase 140 trial, measurements and rollback evidence](evidence/phase-140-mobile-render-blocking-acf-trial-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 139 (21 December 2026)
 
 **Homepage Core Web Vitals:** implemented and verified a scoped desktop Marcellus heading font preload, retaining existing mobile preload and canonical/indexing markup. Fresh Lighthouse comparison: desktop performance 47 → 49, LCP 2.7 → 2.6 seconds, CLS 0.511 → 0.426; mobile performance remained 40 and LCP 15.0 seconds. SEO remained 100 on both devices. Single laboratory comparison only; no field data or organic traffic uplift established. Render-blocking resources and hero layout stability remain priorities.
 
