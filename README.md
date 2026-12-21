@@ -16,9 +16,12 @@
 
 ### Latest traffic-growth workstream — Phase 175 (21 December 2026)
 
-**Free caching evaluation and public retest:** Evaluated official self-hosted cache alternatives and documented a reversible migration sequence. Fresh homepage mobile Lighthouse report remains 40/100, with LCP 14.7s and CLS 0.294. No production migration or speed uplift claimed; implementation awaits recovery-point verification.
+**Free caching evaluation and public retest:** Evaluated official self-hosted cache alternatives and documented a reversible migration sequence. Fresh homepage mobile Lighthouse report remains 40/100, with LCP 14.7s and CLS 0.294. No production migration or speed uplift claimed; implementation required recovery-point verification (subsequently completed before the controlled trial).
 
 - [Phase 175 public retest and migration plan](evidence/phase-175-free-cache-migration-plan-2026-12-21.md)
+- [Phase 175 controlled trial, rollback and follow-up public retest](evidence/phase-175-cache-migration-rollback-retest-2026-12-21.md)
+
+**Follow-up:** Controlled cache trial did not pass compatibility validation; prior state restored. Public mobile post-rollback report measured performance 54, LCP 14.4s and CLS 0.054; no durable improvement attributed to the trial.
 
 ### Traffic-growth workstream — Phase 174 (21 December 2026)
 
