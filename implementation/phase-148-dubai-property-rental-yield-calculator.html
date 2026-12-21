@@ -1,0 +1,33 @@
+<div id="zenith-yield-tool" style="max-width:1080px;margin:32px auto 60px;padding:clamp(16px,3vw,36px);font-family:Manrope,Arial,sans-serif;color:#252c31;line-height:1.65;">
+<p style="font-size:18px;color:#4c5358;max-width:780px;">Estimate the annual rental performance of a Dubai property using your own purchase price, expected rent, vacancy and operating costs. Compare gross yield with net operating yield before financing and tax.</p>
+<div style="background:#f6f4ef;border:1px solid #dfd9cc;border-radius:14px;padding:clamp(16px,3vw,32px);margin:24px 0;">
+<h2 style="font-size:26px;margin:0 0 8px;color:#252c31;">Rental yield calculator</h2>
+<p>All amounts are in AED. The starting figures are illustrative, not market averages or quotes.</p>
+<style>#zenith-yield-tool .zy-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}#zenith-yield-tool label{display:block;font-weight:600;margin-bottom:5px}#zenith-yield-tool input{width:100%;box-sizing:border-box;background:#fff;color:#252c31;border:1px solid #aaa395;border-radius:7px;padding:12px;min-height:48px;font:inherit}#zenith-yield-tool input:focus{outline:2px solid #735c2c;outline-offset:2px}#zenith-yield-tool .zy-result{background:#fff;border:1px solid #dfd9cc;border-radius:9px;padding:16px}#zenith-yield-tool output{display:block;font-size:clamp(21px,3vw,30px);font-weight:700;color:#604b25;overflow-wrap:anywhere}#zenith-yield-tool button{background:#604b25;color:#fff;border:0;border-radius:7px;padding:14px 24px;font:inherit;font-weight:600;cursor:pointer}#zenith-yield-tool button:focus-visible{outline:3px solid #252c31;outline-offset:3px}#zenith-yield-tool a{color:#604b25;text-decoration:underline}</style>
+<div class="zy-grid">
+<div><label for="zy-price">Purchase price (AED)</label><input id="zy-price" type="number" min="1" max="1000000000" step="any" value="1000000" inputmode="decimal" /></div>
+<div><label for="zy-cost">One-time acquisition costs (AED)</label><input id="zy-cost" type="number" min="0" max="1000000000" step="any" value="50000" inputmode="decimal" /></div>
+<div><label for="zy-rent">Annual rent at full occupancy (AED)</label><input id="zy-rent" type="number" min="0" max="1000000000" step="any" value="80000" inputmode="decimal" /></div>
+<div><label for="zy-vacancy">Expected vacancy (%)</label><input id="zy-vacancy" type="number" min="0" max="100" step="any" value="5" inputmode="decimal" /></div>
+<div><label for="zy-expense">Annual operating expenses (AED)</label><input id="zy-expense" type="number" min="0" max="1000000000" step="any" value="15000" inputmode="decimal" /></div>
+</div>
+<p style="font-size:14px;color:#53595d;margin:14px 0;">Include all expected service charges, repairs, insurance and management costs in operating expenses. Add your own estimated transaction costs; no fee is assumed to be mandatory or fixed.</p>
+<button id="zy-calculate" type="button">Calculate yield</button>
+<p id="zy-error" role="alert" style="color:#9b2424;min-height:1.5em;margin:10px 0;"></p>
+<div class="zy-grid" id="zy-results" aria-live="polite">
+<div class="zy-result"><span>Gross rental yield</span><output id="zy-gross">8.00%</output></div>
+<div class="zy-result"><span>Net operating yield</span><output id="zy-net">5.81%</output></div>
+<div class="zy-result"><span>Estimated annual net operating income</span><output id="zy-income">AED 61,000</output></div>
+<div class="zy-result"><span>Total acquisition cost</span><output id="zy-total">AED 1,050,000</output></div></div>
+<noscript><p>JavaScript is required for interactive recalculation. The example and formulas below remain available.</p></noscript>
+</div>
+<h2>How the calculation works</h2>
+<ul><li><strong>Gross rental yield:</strong> annual rent at full occupancy divided by purchase price, multiplied by 100.</li><li><strong>Effective rent:</strong> annual rent multiplied by (1 − vacancy percentage ÷ 100).</li><li><strong>Net operating income:</strong> effective rent minus annual operating expenses.</li><li><strong>Net operating yield:</strong> net operating income divided by purchase price plus acquisition costs, multiplied by 100.</li></ul>
+<h2>Example: a property priced at AED 1 million</h2>
+<p>With AED 80,000 annual rent, 5% vacancy, AED 15,000 operating expenses and AED 50,000 acquisition costs, gross yield is 8.00% and estimated net operating yield is 5.81%. At 15% vacancy, the net operating yield falls to 5.05% if other assumptions remain unchanged.</p>
+<h2>What does rental yield exclude?</h2>
+<p>These estimates exclude financing payments, tax, future price changes, resale costs and unplanned capital expenditure. Net operating yield is not total investment return or guaranteed income. Actual results depend on your contract, market conditions and costs. Verify assumptions with qualified advisers before making a decision.</p>
+<h2>Explore your Dubai property investment options</h2>
+<p>Use the <a href="/dubai-real-estate-investment-opportunities/">Dubai real estate investment guide</a> to explore considerations beyond rental yield, or review our <a href="/dubai-property-investment-strategies/">property investment strategies</a>. For a project-specific discussion, <a href="/contact/">contact Zenith Developer</a>.</p>
+<script>(function(){function init(){var root=document.getElementById('zenith-yield-tool');if(!root||root.dataset.zyReady)return;root.dataset.zyReady='1';var el=function(id){return root.querySelector('#zy-'+id);};var ids=['price','cost','rent','vacancy','expense'];var money=new Intl.NumberFormat('en-AE',{style:'currency',currency:'AED',maximumFractionDigits:0});function calculate(){var fields=ids.map(el);var values=fields.map(function(f){return f.valueAsNumber;});if(fields.some(function(f,i){return !Number.isFinite(values[i])||!f.checkValidity();})){el('error').textContent='Enter valid numbers: purchase price above zero, non-negative costs and rent, vacancy from 0 to 100.';['gross','net','income','total'].forEach(function(id){el(id).textContent='—';});return;}var p=values[0],c=values[1],r=values[2],v=values[3],e=values[4],total=p+c,income=r*(1-v/100)-e;el('error').textContent='';el('gross').textContent=(100*r/p).toFixed(2)+'%';el('net').textContent=(100*income/total).toFixed(2)+'%';el('income').textContent=money.format(income);el('total').textContent=money.format(total);}el('calculate').addEventListener('click',calculate);ids.forEach(function(id){el(id).addEventListener('input',calculate);});calculate();}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init);}else{init();}}());</script>
+</div>
