@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 160 (21 December 2026)
+### Latest traffic-growth workstream — Phase 161 (21 December 2026)
+
+**Independent editorial outreach — three approved pitches sent and verified.** With explicit owner authorization, sent the existing drafts to The National, MEED and Gulf Business and independently confirmed each Gmail SENT status. Offered relevant public Dubai South buyer/project resources and editorial discretion; no payment or link exchange. Bayut and Property Finder drafts remain unsent. Publisher delivery, responses, coverage, acquired links and actual traffic/lead growth remain unverified.
+
+- [Phase 161 verified outreach evidence and measurement criteria](evidence/phase-161-independent-editorial-outreach-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 160 (21 December 2026)
 
 **Hosting and cache readiness — root causes verified.** Reviewed production backup inventory, existing cache optimizer and completed WordPress Site Health checks. Recent database-only backups do not establish a current full recovery point. Existing optimization quota is exhausted with zero optimized pages; Site Health identifies slow server responses and autoloaded database options. Confirmed a hosting-level compression and cache remediation path, conditional on authorized host access and recovery validation. No production configuration or subscription changed.
 
