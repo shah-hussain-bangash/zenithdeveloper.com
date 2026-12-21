@@ -14,9 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 172 (21 December 2026)
+### Latest traffic-growth workstream — Phase 173 (21 December 2026)
 
-**Indexing and keyword recovery:** Verified three investment guides are indexed with matching canonicals, preserved their differentiated metadata, and deployed a reversible page/widget-scoped filter linking the luxury guide to both calculators. The new links and destinations rendered correctly in the connected browser; fresh Google live-test and anonymous-cache verification remain pending. No ranking or traffic gains claimed.
+**Google live-test and sitemap verification:** Google live inspection confirmed both new calculator anchors in the luxury investment guide's fetched HTML and indexing eligibility. Sitemap index and child reports successful; affected buyer guide now shows normal sitemap association. Current public XML includes both investment guides and both calculators. The refreshed indexed copy and next sitemap read remain monitoring items. No new sitemap submission, recrawl request, or measurable traffic uplift claimed.
+
+- [Phase 173 evidence](evidence/phase-173-google-live-calculator-sitemap-verification-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 172 (21 December 2026)
+
+**Indexing and keyword recovery:** Verified three investment guides are indexed with matching canonicals, preserved their differentiated metadata, and deployed a reversible page/widget-scoped filter linking the luxury guide to both calculators. The new links and destinations rendered correctly in the connected browser; Google live-test subsequently passed in Phase 173; anonymous-cache verification remains pending. No ranking or traffic gains claimed.
 
 - [Phase 172 implementation](implementation/phase-172-luxury-guide-calculator-links.php)
 - [Phase 172 evidence](evidence/phase-172-indexing-keyword-recovery-2026-12-21.md)
