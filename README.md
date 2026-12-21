@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 166 (21 December 2026)
+### Latest traffic-growth workstream — Phase 167 (21 December 2026)
+
+**Developer search-intent separation — two page-level metadata pairs verified.** Preserved the current 2026 comparison and historical 2025 review; differentiated the buyer-selection criteria guide and Zenith project overview with neutral, intent-specific titles and descriptions. Verified live metadata, self-canonicals, index/follow and existing links to the primary comparison. Article-body duplication, Google recrawl and impact measurement remain pending; no redirects or ranking-gain claims.
+
+- [Phase 167 implementation and live QA](evidence/phase-167-developer-search-intent-separation-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 166 (21 December 2026)
 
 **Google verification — existing index confirmed and live inspection passed.** Google's smartphone live test fetched the updated risk-guide title, description and canonical successfully. Attempted recrawl submission but received a daily quota exceeded response; retry when available. Adoption into the indexed version and subsequent performance remain pending.
 
