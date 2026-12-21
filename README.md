@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 167 (21 December 2026)
+### Latest traffic-growth workstream — Phase 168 (21 December 2026)
+
+**Independent backlink opportunity review:** Verified a public brokerage reference resolving to the Zenith homepage; checked relevant editorial and property-platform opportunities, and prepared targeted outreach using the current Property Finder profile and accessible Bayut project page. No new backlinks or attributable traffic gains were verified. No new messages sent.
+
+- [Phase 168 evidence](evidence/phase-168-independent-backlink-opportunity-review-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 167 (21 December 2026)
 
 **Developer search-intent separation — two page-level metadata pairs verified.** Preserved the current 2026 comparison and historical 2025 review; differentiated the buyer-selection criteria guide and Zenith project overview with neutral, intent-specific titles and descriptions. Verified live metadata, self-canonicals, index/follow and existing links to the primary comparison. Article-body duplication, Google recrawl and impact measurement remain pending; no redirects or ranking-gain claims.
 
