@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 157 (21 December 2026)
+### Latest traffic-growth workstream — Phase 158 (21 December 2026)
+
+**GA4 and Search Console integration — connected and verified.** With owner approval, linked the exact verified production HTTPS URL-prefix Search Console property to the existing GA4 production web stream. Google confirmed link creation and the saved integration table displayed the matching website, stream and date. Existing tags and lead-event configuration were left unchanged. Linked report population, lead-event firing and commercial impact remain validation checkpoints.
+
+- [Phase 158 GA4 and Search Console integration evidence](evidence/phase-158-ga4-search-console-integration-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 157 (21 December 2026)
 
 **High-impression search intent — diagnostic verified.** An authenticated 28-day Search Console opportunity review mapped two near-page-one queries to the luxury investment guide and Manarina project page. Both live pages already contain relevant metadata and intent-matched content from previous improvements. Preserved the existing work rather than repeatedly rewriting pages before measuring results. Matched-period query/page comparisons and qualified lead monitoring are the next validation gates; no private new metrics or traffic uplift claimed.
 
