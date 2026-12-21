@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 145 (21 December 2026)
+### Latest traffic-growth workstream — Phase 146 (21 December 2026)
+
+**Status: partial diagnostic; URL-level verification pending.** Reviewed the seven indexing exclusion categories and documented the recovery criteria. The Google report drill-down did not reliably open; no production changes, new indexing or traffic uplift claimed.
+
+- [Phase 146 indexing exclusion review](evidence/phase-146-indexing-exclusion-review-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 145 (21 December 2026)
 
 **Editorial backlink opportunity research:** reviewed linking-site distribution and researched publicly documented Dubai South competitor/sector coverage across six media outlets. Distinguished independent editorial prospects from partner content and press-release distribution; matched candidate buyer guides to relevant pitch angles. No outreach sent, paid placements purchased, or new backlinks acquired. No proprietary competitor link database available; newly retrieved private metrics omitted from public evidence.
 
