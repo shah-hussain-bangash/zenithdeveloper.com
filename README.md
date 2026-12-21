@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 138 (21 December 2026)
+### Latest traffic-growth workstream — Phase 139 (21 December 2026)
+
+**Homepage Core Web Vitals:** implemented and verified a scoped desktop Marcellus heading font preload, retaining existing mobile preload and canonical/indexing markup. Fresh Lighthouse comparison: desktop performance 47 → 49, LCP 2.7 → 2.6 seconds, CLS 0.511 → 0.426; mobile performance remained 40 and LCP 15.0 seconds. SEO remained 100 on both devices. Single laboratory comparison only; no field data or organic traffic uplift established. Render-blocking resources and hero layout stability remain priorities.
+
+[Phase 139 implementation and before/after evidence](evidence/phase-139-homepage-font-preload-and-performance-retest-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 138 (21 December 2026)
 
 **Homepage image-loading experiment — rolled back.** Inspected existing WebP hero preloads, rendered image sizes and missing intrinsic dimensions on selected homepage image elements. A reversible image-attribute filter did not produce the intended rendered markup changes after correction, including a cache-busting check. Deactivated the new filter and verified that the homepage, original hero priority, canonical/indexing signals and Phase 135 contextual links remained intact.
 
