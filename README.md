@@ -14,7 +14,14 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 147 (21 December 2026)
+### Latest traffic-growth workstream — Phase 148 (21 December 2026)
+
+**Status: calculator developed and logic-tested; deployment blocked by WordPress connection loss.** Five editable inputs, gross and net operating yield, annual operating income, acquisition costs and transparent assumptions. Six calculation assertions passed in an isolated mock DOM test. Live mobile and desktop testing and publication remain pending.
+
+- [Calculator source](implementation/phase-148-dubai-property-rental-yield-calculator.html)
+- [Phase 148 test evidence](evidence/phase-148-rental-yield-calculator-tests-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 147 (21 December 2026)
 
 **Status: sitemap inventory and legacy URL verification completed.** The public XML sitemaps contain 86 distinct URLs (83 pages and 3 posts). Historical exclusion examples were checked against the current sitemap and live destinations; existing redirects and noindex were retained. No new indexing or traffic uplift claimed.
 
