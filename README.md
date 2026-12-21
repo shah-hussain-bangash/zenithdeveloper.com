@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 146 (21 December 2026)
+### Latest traffic-growth workstream — Phase 147 (21 December 2026)
+
+**Status: sitemap inventory and legacy URL verification completed.** The public XML sitemaps contain 86 distinct URLs (83 pages and 3 posts). Historical exclusion examples were checked against the current sitemap and live destinations; existing redirects and noindex were retained. No new indexing or traffic uplift claimed.
+
+- [Phase 147 sitemap and legacy URL evidence](evidence/phase-147-sitemap-inventory-and-legacy-url-verification-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 146 (21 December 2026)
 
 **Status: partial diagnostic; URL-level verification pending.** Reviewed the seven indexing exclusion categories and documented the recovery criteria. The Google report drill-down did not reliably open; no production changes, new indexing or traffic uplift claimed.
 
