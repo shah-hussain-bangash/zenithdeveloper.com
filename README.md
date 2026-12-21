@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 136 (21 December 2026)
+### Latest traffic-growth workstream — Phase 137 (21 December 2026)
+
+**Independent editorial coverage opportunity research.** Reviewed the private linking-domain report and researched publicly available, relevant developer news examples, editorial contact routes and evidence-led pitch angles. Distinguished company press releases from independently authored reporting and proposed an unsent, source-backed outreach plan.
+
+[Public competitor coverage research and outreach plan](evidence/phase-137-editorial-coverage-opportunity-research-2026-12-21.md)
+
+No new private report metrics published, no competitor backlink export obtained, no pitches sent, and no external links or measured traffic uplift claimed.
+
+### Traffic-growth workstream — Phase 136 (21 December 2026)
 
 **Google live verification of homepage contextual links.** URL Inspection confirmed the homepage is indexed. Google’s live test reported availability and indexing eligibility; the tested HTML contained the exact new contextual link group and all three anchor/destination pairs. A fresh indexing request was accepted into the priority crawl queue.
 
