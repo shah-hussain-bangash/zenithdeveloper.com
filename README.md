@@ -14,7 +14,14 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 149 (21 December 2026)
+### Latest traffic-growth workstream — Phase 150 (21 December 2026)
+
+**Status: purchase cost calculator published and Google live-tested.** [Live Dubai Property Purchase Cost Calculator](https://zenithdeveloper.com/dubai-property-purchase-cost-calculator/). Verified calculations, metadata, canonical and sitemap inclusion (85 page URLs). Both calculators now link to each other. Actual indexing and traffic growth pending; CAPTCHA blocked confirmation of indexing request.
+
+- [Phase 150 calculator source](implementation/phase-150-dubai-property-purchase-cost-calculator.html)
+- [Phase 150 publication evidence](evidence/phase-150-property-purchase-cost-calculator-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 149 (21 December 2026)
 
 **Status: calculator published and validated.** [Live Dubai Property Rental Yield Calculator](https://zenithdeveloper.com/dubai-property-rental-yield-calculator/). Verified live calculations, metadata, canonical, single H1, indexable directives and sitemap inclusion. Google live test passed; actual indexing and traffic growth remain pending. The indexing request was attempted without confirmation.
 
