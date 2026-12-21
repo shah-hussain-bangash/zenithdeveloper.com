@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 154 (21 December 2026)
+### Latest traffic-growth workstream — Phase 155 (21 December 2026)
+
+**Google live verification — passed on both investment guides.** Existing index reports confirmed both source pages indexed, HTTPS and valid breadcrumbs. Fresh Google live tests confirmed the two URLs available and eligible; the fetched HTML on each contains both exact new Phase 154 calculator anchors (four links verified). No new website changes or indexing request submitted. Production recrawl of changed HTML, calculator indexing, anonymous/mobile QA and measured outcome remain pending.
+
+- [Phase 155 Google live-test evidence](evidence/phase-155-google-live-calculator-link-verification-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 154 (21 December 2026)
 
 **Contextual calculator discovery — implemented and rendered-page verified.** Restored WordPress access and added two descriptive same-tab calculator links to each of the existing investment opportunities and investment strategies guides (four new links total). A reversible page/widget-scoped Elementor filter preserves original text, titles, single H1s, canonicals, indexing directives and JSON-LD script counts. Both exact destination URLs independently opened; destination scope isolation verified. Link click-through, anonymous/mobile QA, Google live inspection and measured traffic uplift remain pending.
 
