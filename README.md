@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 142 (21 December 2026)
+### Latest traffic-growth workstream — Phase 143 (21 December 2026)
+
+**Top 20 Dubai property developers search-intent alignment:** updated the current 2026 comparison title and description, preserving H1, canonical, indexing directives, alphabetical editorial selection and publisher disclosure. Historical 2025 guide retained separately. Google live test passed and verified the new HTML metadata and valid breadcrumb item. No actual click uplift or official ranking claim. Newly retrieved private Search Console metrics omitted from public evidence.
+
+[Phase 143 implementation evidence](evidence/phase-143-current-developer-guide-ctr-alignment-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 142 (21 December 2026)
 
 **Dubai property investment search-intent alignment:** Phase 141 reviewed search traffic; Phase 142 updated the main investment guide SEO title to "Dubai Property Investment: Opportunities, Costs & Risks" to align with the existing H1 and relevant query intent. Preserved the live description, canonical, indexing directives and internal links. Google live test passed and fetched the revised HTML title. Related luxury and property-selection guides retain differentiated roles. No organic click uplift claimed; recent private Search Console metrics not published in this evidence.
 
