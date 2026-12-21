@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 161 (21 December 2026)
+### Latest traffic-growth workstream — Phase 162 (21 December 2026)
+
+**GA4 organic acquisition and lead measurement — data flow verified.** Search Console Queries and Google organic landing-page reports are populated for the existing production stream. Matched 28-day Traffic acquisition comparison and exact raw/key-event filters reveal a slight organic-session decline, reduced organic engagement and historical lead-form event activity; key-event counts are zero for the pre-configuration reporting windows. Overall session growth was concentrated in Direct, including an anomalous spike requiring investigation. No new private values or commercial uplift claimed; actual enquiry/CRM reconciliation remains pending.
+
+- [Phase 162 linked reporting and organic lead verification](evidence/phase-162-ga4-organic-lead-verification-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 161 (21 December 2026)
 
 **Independent editorial outreach — three approved pitches sent and verified.** With explicit owner authorization, sent the existing drafts to The National, MEED and Gulf Business and independently confirmed each Gmail SENT status. Offered relevant public Dubai South buyer/project resources and editorial discretion; no payment or link exchange. Bayut and Property Finder drafts remain unsent. Publisher delivery, responses, coverage, acquired links and actual traffic/lead growth remain unverified.
 
