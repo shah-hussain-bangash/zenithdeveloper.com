@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 137 (21 December 2026)
+### Latest traffic-growth workstream — Phase 138 (21 December 2026)
+
+**Homepage image-loading experiment — rolled back.** Inspected existing WebP hero preloads, rendered image sizes and missing intrinsic dimensions on selected homepage image elements. A reversible image-attribute filter did not produce the intended rendered markup changes after correction, including a cache-busting check. Deactivated the new filter and verified that the homepage, original hero priority, canonical/indexing signals and Phase 135 contextual links remained intact.
+
+[Diagnostic evidence, failed attempt and rollback](evidence/phase-138-homepage-image-attribute-remediation-attempt-2026-12-21.md)
+
+No active performance change, new measured performance scores or traffic uplift claimed. The existing Elementor autosave was not restored.
+
+### Traffic-growth workstream — Phase 137 (21 December 2026)
 
 **Independent editorial coverage opportunity research.** Reviewed the private linking-domain report and researched publicly available, relevant developer news examples, editorial contact routes and evidence-led pitch angles. Distinguished company press releases from independently authored reporting and proposed an unsent, source-backed outreach plan.
 
