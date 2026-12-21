@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 156 (21 December 2026)
+### Latest traffic-growth workstream — Phase 157 (21 December 2026)
+
+**High-impression search intent — diagnostic verified.** An authenticated 28-day Search Console opportunity review mapped two near-page-one queries to the luxury investment guide and Manarina project page. Both live pages already contain relevant metadata and intent-matched content from previous improvements. Preserved the existing work rather than repeatedly rewriting pages before measuring results. Matched-period query/page comparisons and qualified lead monitoring are the next validation gates; no private new metrics or traffic uplift claimed.
+
+- [Phase 157 search intent and CTR recovery evidence](evidence/phase-157-search-intent-recovery-checkpoint-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 156 (21 December 2026)
 
 **GA4 lead measurement — configuration verified.** Accessed the correct existing Zenith Developer Analytics property, confirmed its production web stream and matching Site Kit measurement ID, and verified active data collection. Marked the existing dedicated `submit_lead_form` event as a GA4 key event and confirmed its saved status; preserved ordinary contact-click and generic form events as separate activity. Search Console integration was absent and is proposed separately. No new tagging, private metrics, conversion uplift or CRM lead validation claimed.
 
