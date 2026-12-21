@@ -14,7 +14,14 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 153 (21 December 2026)
+### Latest traffic-growth workstream — Phase 154 (21 December 2026)
+
+**Contextual calculator discovery — implemented and rendered-page verified.** Restored WordPress access and added two descriptive same-tab calculator links to each of the existing investment opportunities and investment strategies guides (four new links total). A reversible page/widget-scoped Elementor filter preserves original text, titles, single H1s, canonicals, indexing directives and JSON-LD script counts. Both exact destination URLs independently opened; destination scope isolation verified. Link click-through, anonymous/mobile QA, Google live inspection and measured traffic uplift remain pending.
+
+- [Deployed PHP implementation](implementation/phase-154-contextual-calculator-links.php)
+- [Phase 154 implementation and verification evidence](evidence/phase-154-contextual-calculator-links-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 153 (21 December 2026)
 
 **Search visibility and measurement recovery — diagnostic verified.** Reviewed Google Search Console three-month and 28-day web-search reports, identifying high-impression non-brand investment and developer-comparison themes. WordPress Site Kit reports insufficient Analytics permissions; the open GA4 property differs from the Site Kit connection and the WordPress session expired. No tracking configuration changed. Priority: restore authenticated editing, verify the intended GA4 web stream and conversion attribution, deploy contextual calculator links, pursue approved independent outreach, and measure matched periods. No new private metrics or traffic uplift claimed.
 
