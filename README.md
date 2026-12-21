@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 140 (21 December 2026)
+### Latest traffic-growth workstream — Phase 142 (21 December 2026)
+
+**Dubai property investment search-intent alignment:** Phase 141 reviewed search traffic; Phase 142 updated the main investment guide SEO title to "Dubai Property Investment: Opportunities, Costs & Risks" to align with the existing H1 and relevant query intent. Preserved the live description, canonical, indexing directives and internal links. Google live test passed and fetched the revised HTML title. Related luxury and property-selection guides retain differentiated roles. No organic click uplift claimed; recent private Search Console metrics not published in this evidence.
+
+[Phase 142 implementation evidence](evidence/phase-142-investment-guide-search-title-alignment-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 140 (21 December 2026)
 
 **Mobile render-blocking experiment — tested and rolled back.** A scoped ACF stylesheet deferral removed 281.8 KiB from the Lighthouse first-party blocking list; estimated blocking delay 8.12 → 6.73 seconds and FCP 14.2 → 12.7 seconds. However, mobile LCP 15.0 → 16.6 seconds and performance remained 40/100. SEO remained 100. The original stylesheet delivery was restored and verified; no persistent Phase 140 optimization or new traffic uplift is claimed. Single lab comparison, no field data. Next: staging-based hero load and dependency investigation.
 
