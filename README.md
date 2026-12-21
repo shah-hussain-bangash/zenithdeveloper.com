@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 135 (21 December 2026)
+### Latest traffic-growth workstream — Phase 136 (21 December 2026)
+
+**Google live verification of homepage contextual links.** URL Inspection confirmed the homepage is indexed. Google’s live test reported availability and indexing eligibility; the tested HTML contained the exact new contextual link group and all three anchor/destination pairs. A fresh indexing request was accepted into the priority crawl queue.
+
+[Google verification and limitations](evidence/phase-136-google-homepage-link-live-test-2026-12-21.md)
+
+No further production changes or new private performance metrics. Recrawl completion, traffic uplift, independent anonymous testing and mobile visual verification are not yet established.
+
+### Traffic-growth workstream — Phase 135 (21 December 2026)
 
 **Homepage contextual investment discovery.** Added three descriptive same-tab links in the existing residential collection introduction to the investment opportunities guide, buyer comparison and current developer comparison. Implemented with a reversible, homepage-scoped filter, preserving the unpublished Elementor autosave. Authenticated browser testing confirmed one visible link group, preserved homepage title/H1/canonical/indexing directives and sampled destination isolation.
 
