@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 169 (21 December 2026)
+### Latest traffic-growth workstream — Phase 170 (21 December 2026)
+
+**Backlink destination and brand mention review:** Checked the reported linked destinations using public retrieval and browser fallback. No confirmed broken destination found; preserved the existing homepage redirect and prepared two targeted project-reference requests for review. No new backlinks or attributable search gains verified.
+
+- [Phase 170 evidence](evidence/phase-170-backlink-destination-and-brand-mention-audit-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 169 (21 December 2026)
 
 **Approved backlink outreach execution:** Sent the owner-approved Phase 168 outreach batch and verified its sending status. Editorial acceptance, new backlinks, ranking impact and resulting traffic gains remain unverified. No website changes were made in this phase.
 
