@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 131 (21 December 2026)
+### Latest traffic-growth workstream — Phase 134 (21 December 2026)
+
+**Landing-page and live sitemap integrity verification.** Inspected the two investment guides and the historical developer comparison; retained their differentiated search intent, canonical URLs and existing buyer guidance. Verified four legacy URL browser destinations and the existing crypto article noindex directive. None of the five legacy addresses appeared in the inspected current XML sitemap entries. The homepage editor reported a newer autosave, so production edits were deferred to protect existing work.
+
+[Public verification evidence and next actions](evidence/phase-134-live-sitemap-and-landing-page-integrity-2026-12-21.md)
+
+No production changes, newly observed private metrics or measured traffic improvement are claimed.
+
+### Traffic-growth workstream — Phase 131 (21 December 2026)
 
 **Homepage performance diagnostic and prioritized remediation.** Ran public PageSpeed Insights laboratory tests on mobile and desktop. The homepage returned mobile performance 40 and desktop 47, while both SEO scores were 100. Mobile LCP was 14.8 s and desktop CLS 0.511, revealing material loading and visual stability problems despite the basic SEO checks passing.
 
