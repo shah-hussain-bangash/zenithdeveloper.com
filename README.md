@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 163 (21 December 2026)
+### Latest traffic-growth workstream — Phase 164 (21 December 2026)
+
+**Traffic quality correction — implemented and verified.** With owner approval, paused the existing automated direct-traffic test campaign for the production homepage. Verified the saved Paused status after reloading the provider dashboard. Historical analytics and tracking configurations remain unchanged; automated visits are not credited as SEO growth. Post-pause GA4 and Search Console measurement is pending.
+
+- [Phase 164 verification and measurement plan](evidence/phase-164-traffic-quality-correction-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 163 (21 December 2026)
 
 **Traffic quality — direct-session anomaly investigated.** The active third-party test campaign explicitly targets the production website and labels visits as Direct; daily delivery closely aligns with the GA4 spike. Equal-length adjacent reporting windows show the rise is concentrated in Direct, not Organic Search, with no dedicated lead-form events recorded in either interval. The source correlation is strong but exact session attribution is unverified. Preserve historical data and separate synthetic testing from business metrics; no campaign or production settings changed.
 
