@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 134 (21 December 2026)
+### Latest traffic-growth workstream — Phase 135 (21 December 2026)
+
+**Homepage contextual investment discovery.** Added three descriptive same-tab links in the existing residential collection introduction to the investment opportunities guide, buyer comparison and current developer comparison. Implemented with a reversible, homepage-scoped filter, preserving the unpublished Elementor autosave. Authenticated browser testing confirmed one visible link group, preserved homepage title/H1/canonical/indexing directives and sampled destination isolation.
+
+[Implementation and verification evidence](evidence/phase-135-homepage-contextual-investment-links-2026-12-21.md)
+
+Independent anonymous testing, mobile verification, Google live testing and measured traffic uplift remain pending. No newly observed private search metrics are published.
+
+### Traffic-growth workstream — Phase 134 (21 December 2026)
 
 **Landing-page and live sitemap integrity verification.** Inspected the two investment guides and the historical developer comparison; retained their differentiated search intent, canonical URLs and existing buyer guidance. Verified four legacy URL browser destinations and the existing crypto article noindex directive. None of the five legacy addresses appeared in the inspected current XML sitemap entries. The homepage editor reported a newer autosave, so production edits were deferred to protect existing work.
 
