@@ -14,7 +14,15 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 150 (21 December 2026)
+### Latest traffic-growth workstream — Phase 153 (21 December 2026)
+
+**Search visibility and measurement recovery — diagnostic verified.** Reviewed Google Search Console three-month and 28-day web-search reports, identifying high-impression non-brand investment and developer-comparison themes. WordPress Site Kit reports insufficient Analytics permissions; the open GA4 property differs from the Site Kit connection and the WordPress session expired. No tracking configuration changed. Priority: restore authenticated editing, verify the intended GA4 web stream and conversion attribution, deploy contextual calculator links, pursue approved independent outreach, and measure matched periods. No new private metrics or traffic uplift claimed.
+
+- [Phase 153 diagnostic, measurement gates and execution backlog](evidence/phase-153-search-visibility-and-measurement-recovery-2026-12-21.md)
+- [Phase 152 verified external referral opportunities — outreach unsent](evidence/phase-152-external-referral-opportunities-2026-12-21.md)
+- [Phase 151 contextual calculator links — prepared, not deployed](implementation/phase-151-investment-calculator-inbound-links-draft.md)
+
+### Traffic-growth workstream — Phase 150 (21 December 2026)
 
 **Status: purchase cost calculator published and Google live-tested.** [Live Dubai Property Purchase Cost Calculator](https://zenithdeveloper.com/dubai-property-purchase-cost-calculator/). Verified calculations, metadata, canonical and sitemap inclusion (85 page URLs). Both calculators now link to each other. Actual indexing and traffic growth pending; CAPTCHA blocked confirmation of indexing request.
 
