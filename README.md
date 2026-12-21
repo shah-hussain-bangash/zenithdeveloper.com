@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 159 (21 December 2026)
+### Latest traffic-growth workstream — Phase 160 (21 December 2026)
+
+**Hosting and cache readiness — root causes verified.** Reviewed production backup inventory, existing cache optimizer and completed WordPress Site Health checks. Recent database-only backups do not establish a current full recovery point. Existing optimization quota is exhausted with zero optimized pages; Site Health identifies slow server responses and autoloaded database options. Confirmed a hosting-level compression and cache remediation path, conditional on authorized host access and recovery validation. No production configuration or subscription changed.
+
+- [Phase 160 readiness evidence and release acceptance criteria](evidence/phase-160-hosting-cache-readiness-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 159 (21 December 2026)
 
 **Mobile Core Web Vitals — fresh diagnostic and tested engineering utility.** Google Lighthouse mobile performance 40/100, LCP 15.0 s, CLS 0.294, TBT 0 ms, SEO 100/100. Search Console reports insufficient field data. Primary opportunities include uncompressed HTML (estimated 674 KiB), render-blocking assets and caching; previous risky stylesheet trial remains rolled back. Added a read-only compression/cache audit utility with four passing unit tests and two passing local HTTP integration cases. Hosting backup/access and production remediation remain pending; no new live performance improvement claimed.
 
