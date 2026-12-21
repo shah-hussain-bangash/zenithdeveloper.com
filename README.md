@@ -14,7 +14,13 @@
 
 ![Organic search baseline dashboard, actual approved historical metrics and pending post-change outcome](evidence/organic-search-traffic-baseline-2026-12-18.svg)
 
-### Latest traffic-growth workstream — Phase 165 (21 December 2026)
+### Latest traffic-growth workstream — Phase 166 (21 December 2026)
+
+**Google verification — existing index confirmed and live inspection passed.** Google's smartphone live test fetched the updated risk-guide title, description and canonical successfully. Attempted recrawl submission but received a daily quota exceeded response; retry when available. Adoption into the indexed version and subsequent performance remain pending.
+
+- [Phase 166 verification and recrawl status](evidence/phase-166-risk-guide-google-live-verification-2026-12-21.md)
+
+### Traffic-growth workstream — Phase 165 (21 December 2026)
 
 **Search-intent optimization — live metadata verified.** Reviewed high-impression, low-CTR opportunities, preserved recently revised guides, and updated the risk guide's SEO title and description to accurately summarize six existing risk checks. Verified exact live metadata, canonical and indexability without changing the URL or article body. Search Console metrics remain private; Google recrawl and performance measurement are pending.
 
