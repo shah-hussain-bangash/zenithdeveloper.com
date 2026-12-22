@@ -20,3 +20,6 @@ Restore authorized editor access, verify the intended notification recipient and
 
 ## Evidence handling
 Public documentation excludes customer records, form identifiers, private URLs, correspondence, analytics values, and administrative screenshots. No successful remediation or lead-growth outcome is claimed.
+
+## Follow-up verification (2026-12-22)
+A subsequent authorized attempt to access the candidate form settings remained blocked by an expired editor session. The production workflow was preserved; no settings were modified and no test lead was submitted. Notification and delivery verification remain outstanding.
