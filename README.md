@@ -28,6 +28,8 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Investment strategy search-intent alignment — 29 December 2026:** [Investment strategies guide](https://zenithdeveloper.com/dubai-property-investment-strategies/) now uses a title aligned with the verified plural strategy and yield-focused queries. Google live HTML confirmed the revised title, social metadata, indexability and self-canonical; the existing enquiry path remains intact. [Sanitized evidence](evidence/2026-12-29-investment-strategies-ctr-recovery.md) · [Implementation](implementation/2026-12-29-investment-strategies-search-title.php). CTR improvement remains unmeasured.
 
+**Luxury high-net-worth search-intent alignment — 29 December 2026:** [Luxury buyer guide](https://zenithdeveloper.com/millionaires-invest-in-dubai-property/) now uses a description that foregrounds the provider comparison for two verified page-one, zero-click queries. Google live HTML confirmed the exact new description and unchanged title, canonical and indexing directives; existing shortlist links remain intact. [Sanitized verification](evidence/2026-12-29-luxury-hnw-ctr-recovery.md) · [Implementation](implementation/2026-12-29-luxury-hnw-search-description.php). CTR and lead uplift remain unmeasured.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
