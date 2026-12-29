@@ -115,6 +115,13 @@ Rewrote 14 keyword-heavy development service sections, reducing the repeated leg
 - [Verification report](evidence/2026-12-29-full-service-development-legacy-content-rewrite.md)
 - [Page-specific PHP implementation](implementation/2026-12-29-full-service-development-legacy-content-rewrite.php)
 
+### Five-page investment promotion consistency · 29 December 2026
+
+Corrected recurring historical numerical investment promotions across five buyer guides, added capital-risk and illustrative-calculator wording, preserved links and enquiry forms, and verified production and Google live HTML on all five URLs.
+
+- [Verification report](evidence/2026-12-29-five-page-investment-promotion-consistency.md)
+- [Allowlisted PHP implementation](implementation/2026-12-29-five-page-investment-promotion-consistency.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
