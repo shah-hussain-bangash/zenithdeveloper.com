@@ -101,6 +101,13 @@ Improved the residential buyer guide title, description, apartment selection cri
 - [Verification report](evidence/2026-12-29-residential-property-buyer-shortlist.md)
 - [Page-specific PHP implementation](implementation/2026-12-29-residential-property-buyer-shortlist.php)
 
+### Family property legacy content remediation · 29 December 2026
+
+Rewrote 17 legacy family property sections, reducing the exact repeated keyword phrase from 93 to 1 in visible body content. Replaced unsupported return language with practical buyer checks, updated metadata and the family shortlist enquiry; Google live HTML and page isolation verified.
+
+- [Verification report](evidence/2026-12-29-family-property-buyer-guide-rewrite.md)
+- [Page-specific PHP implementation](implementation/2026-12-29-family-property-buyer-guide-rewrite.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
