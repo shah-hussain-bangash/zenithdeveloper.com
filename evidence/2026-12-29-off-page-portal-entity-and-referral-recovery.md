@@ -2,7 +2,7 @@
 
 **Review date:** 29 December 2026 (Dubai)  
 **Target:** Zenith Developer and its Dubai South residential project references.  
-**Status:** public-source review complete; two individual outreach drafts prepared; not sent.
+**Status:** public-source review complete; two individual outreach emails approved and sent; publisher responses pending.
 
 ## Observations from retrieved public sources
 
@@ -18,11 +18,22 @@ Snapshot ages differ, and some retrievals redirected or returned a browser chall
 
 ## Executed work
 
-Two separately tailored, unsent outreach drafts were created using the official [Property Finder Partner Hub](https://www.propertyfinder.ae/partnerhub/contact-us/) and [Bayut contact/support](https://support.bayut.com/hc/en-us/requests/new) channels. They request the authorized verification workflow and an editorially permitted official developer/project reference to improve buyer navigation. Drafts do not ask for dofollow links, fabricated endorsements, payment, or arbitrary changes to commercial terms.
+Two separately tailored outreach drafts were created using the official [Property Finder Partner Hub](https://www.propertyfinder.ae/partnerhub/contact-us/) and [Bayut contact/support](https://support.bayut.com/hc/en-us/requests/new) channels. They request the authorized verification workflow and an editorially permitted official developer/project reference to improve buyer navigation. Requests do not ask for dofollow links, fabricated endorsements, payment, or arbitrary changes to commercial terms.
+
+## Verified outreach execution — 29 December 2026
+
+The user explicitly approved both previously prepared drafts. The saved recipient and subject metadata matched the intended requests, with no additional recipients or attachments. Both messages were sent through Gmail; the returned send results each included the `SENT` label.
+
+| Publisher | Status | Next milestone |
+|---|---|---|
+| Property Finder | Sent — confirmed by Gmail | Publisher response and authorized project-data/reference workflow |
+| Bayut | Sent — confirmed by Gmail | Publisher response and authorized project-data/reference workflow |
+
+This is evidence of sending, not recipient delivery, opening, approval, or editorial publication. Private message identifiers, account details, and email contents are excluded.
 
 ## Referral validation checklist
 
-1. Authorized representative verifies current project facts and approves the individual requests.
+1. Outreach sending approved and completed; authorized representative must still verify current project facts before requesting commercial data changes.
 2. Publisher confirms its editorial policy and authorized data update process.
 3. If a listing or reference changes, independently retrieve its public page, verify exact destination and link attributes, and record proof.
 4. Measure referral sessions, engaged sessions and qualified form conversions by referring domain against completed matched periods; separate from organic search clicks. No invented result or artificial visit.
@@ -30,4 +41,4 @@ Two separately tailored, unsent outreach drafts were created using the official 
 
 ## Outcome boundary
 
-No portal publication, backlink acquisition, website mutation, new traffic, or lead improvement is claimed. This is a legitimate citation and referral opportunity with outreach prepared; external approval and publisher action remain pending.
+No portal publication, backlink acquisition, website mutation, new traffic, or lead improvement is claimed. This is a legitimate citation and referral opportunity with approved outreach sent; publisher acknowledgment and action remain pending.
