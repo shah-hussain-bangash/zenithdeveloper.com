@@ -68,6 +68,10 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Live verified:** [Dubai commercial property developers](https://zenithdeveloper.com/dubai-commercial-property-developers/) — aligned title and description with developer selection intent and existing H1; synchronized social and structured metadata. Added corporate scope, utility, handover and acceptance criteria with three local enquiry routes. Existing project examples, stage matrix, canonical and form option values preserved. Google live test confirmed updated title and corporate question in fetched HTML. [Verification report](evidence/2026-12-29-commercial-developer-ctr-corporate-enquiry.md) · [Scoped PHP](implementation/2026-12-29-commercial-developer-ctr-corporate-enquiry.php). No measured ranking or lead uplift claimed.
 
+### Investment opportunities CTR and investor enquiry — 29 December 2026
+
+**Live verified:** [Dubai real estate investment opportunities](https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/) — aligned title, description and social metadata with investment opportunity and cost/risk intent; transformed generic homebuyer enquiry copy into investment-route and project-requirements guidance. Preserved the four-route comparison, calculators, strategy guide, canonical and form option values. Google live test confirmed new title and enquiry heading in fetched HTML. [Verification report](evidence/2026-12-29-investment-opportunities-ctr-investor-enquiry.md) · [Scoped PHP](implementation/2026-12-29-investment-opportunities-ctr-investor-enquiry.php). No measured ranking or lead uplift claimed.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
