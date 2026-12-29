@@ -38,6 +38,8 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Off-plan search intent and enquiry conversion alignment — 29 December 2026:** The [off-plan offer](https://zenithdeveloper.com/zenith-off-plan-offer/) now presents Dubai off-plan homes and payment plans in search metadata and uses accurate off-plan availability language at the enquiry form. WordPress activation and fresh Google live HTML verified the title, description, social metadata, exact enquiry copy, self-canonical and index/follow; existing form and Armas location correction preserved. Separate anonymous-cache and lead delivery validation remain pending. No traffic uplift claimed. [Sanitized verification](evidence/2026-12-29-off-plan-offer-search-intent-and-conversion.md) · [Reversible implementation](implementation/2026-12-29-off-plan-offer-search-intent.php).
 
+**Developer comparison to off-plan buyer pathway — 29 December 2026:** Preserved the differentiated current developer guide and historical archive; deployed a contextual [off-plan payment options](https://zenithdeveloper.com/zenith-off-plan-offer/) link in the current [developer comparison guide](https://zenithdeveloper.com/top-20-property-developers-in-dubai/). Fresh Google live HTML confirmed the exact anchor, original project and enquiry links, self-canonical, title and index/follow. Separate anonymous cache and lead delivery validation remain pending. [Sanitized evidence](evidence/2026-12-29-developer-comparison-payment-plan-internal-link.md) · [Reversible implementation](implementation/2026-12-29-developer-comparison-payment-plan-link.php).
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
