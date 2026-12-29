@@ -1,12 +1,26 @@
 # Zenith Developer | Organic Search Growth & Technical SEO Case Study
 
 **Website:** [https://zenithdeveloper.com/](https://zenithdeveloper.com/)  
-**Initial assessment:** 16 December 2026 (Dubai) · **Portfolio update:** 22 December 2026 · **Status: Implementation in progress**  
+**Initial assessment:** 16 December 2026 (Dubai) · **Portfolio update:** 29 December 2026 · **Status: Implementation in progress**  
 **Platform:** WordPress / Elementor / Rank Math SEO. Four redirect rules have been saved and browser destination navigation verified. The earlier cryptocurrency omission from XML was verified; the AI article sitemap omission was verified after a settings refresh. The 17 December automated check below confirms the sampled AI article redirect. Broader redirect coverage, Google recrawl and ranking outcomes remain open.
 
 **17 December 2026 — Public technical verification:** GitHub Actions confirmed the homepage canonical and indexing directives, the robots sitemap declaration, and a three-entry post sitemap excluding the dated AI article. The dated URL returned HTTP 301 and the replacement returned HTTP 200. [Passing run](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/actions/runs/49952693967) · [Permanent result](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/blob/main/evidence/2026-12-17-two-site-github-actions.json).
 
 [Master portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Detailed technical baseline](docs/baseline-audit.md) · [Evidence register](evidence/README.md)
+
+## Latest before-and-after SEO case study — 29 December 2026
+
+[**Before-and-after technical SEO, resolved issues and traffic recovery report**](evidence/2026-12-29-seo-before-and-after-case-study.md) · [Latest sanitized traffic progress and Phase 344–349 implementation register](evidence/2026-12-29-seo-organic-traffic-progress-and-recovery.md)
+
+| Verified metric | Before | Later observation |
+| --- | ---: | ---: |
+| Submitted sitemap indexing | 92.8% (90/97) | 100% (88/88; curated inventory) |
+| Mobile Lighthouse performance | 31/100 | 54/100 (historical lab retest) |
+| Mobile Lighthouse SEO checklist | 92/100 | 100/100 (historical lab) |
+| Mobile LCP | 25.7 s | 14.4 s (historical lab, still slow) |
+| Mobile CLS | 0.801 | 0.054 (historical lab) |
+
+Legacy duplicate redirects and sitemap exclusions were implemented; Google crawl accessibility, commercial canonical samples and recent content/metadata/links were verified. The latest matched 28-day report shows approximately **14% more impressions but 30% fewer clicks**. Actual organic traffic growth is not yet demonstrated. Historical lab scores and submitted indexing are not an overall SEO score, and the initial three-month traffic baseline must not be compared as raw totals against a 28-day window.
 
 ## Organic traffic growth — baseline, actions and measured impact
 
