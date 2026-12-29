@@ -87,6 +87,13 @@ Improved the existing off-plan developer comparison with a comparable written qu
 - [Verification report](evidence/2026-12-29-off-plan-payment-plan-buyer-enquiry.md)
 - [Page-specific PHP implementation](implementation/2026-12-29-off-plan-payment-plan-buyer-enquiry.php)
 
+### Dubai South payment-plan buyer intent · 29 December 2026
+
+Published a long-term instalment answer, illustrative payment split, payment-plan metadata and a project-specific enquiry path. Production isolation and Google live HTML verified; no current offer or guaranteed conversion asserted.
+
+- [Verification report](evidence/2026-12-29-dubai-south-long-term-instalments.md)
+- [Page-specific PHP implementation](implementation/2026-12-29-dubai-south-long-term-instalments.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
