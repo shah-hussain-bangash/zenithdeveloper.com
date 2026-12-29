@@ -34,6 +34,8 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Off-page entity and referral recovery — 29 December 2026:** verified public project references on Property Finder and Bayut and identified commercial-information differences requiring authorized reconciliation. Two individually tailored requests approved and sent to both publishers; Gmail confirmed both sends. Publisher responses, approved commercial reconciliation and official reference publication remain pending; no new backlinks or referral growth claimed. [Sanitized evidence and validation checklist](evidence/2026-12-29-off-page-portal-entity-and-referral-recovery.md).
 
+**Project location entity consistency and citation recovery — 29 December 2026:** The [off-plan offer](https://zenithdeveloper.com/zenith-off-plan-offer/) now displays Armas in Dubai South, aligned with its dedicated project page and external references. A page- and widget-scoped reversible filter was activated after the Elementor editor failed to load. Fresh authenticated browser rendering verified all three project locations, canonical and enquiry form; Search Console confirmed existing indexing. Google fresh live-test result and anonymous-cache confirmation remain pending. Four additional editorial citation prospects identified, none acquired. [Sanitized verification and citation audit](evidence/2026-12-29-armas-location-and-external-citation-audit.md) · [Implementation](implementation/2026-12-29-armas-location-correction.php).
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
