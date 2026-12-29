@@ -76,6 +76,10 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Live verified:** [Dubai property investment strategies](https://zenithdeveloper.com/dubai-property-investment-strategies/) — aligned metadata with the existing five-step plan, added a clearly hypothetical break-even resale and delayed-exit calculation, and adapted enquiry wording to investment planning without implying financial advice. Existing yield illustration, worksheet, calculators, canonical and separate opportunity page preserved. Google live test confirmed the title, worked example and investor form in fetched HTML. [Verification report](evidence/2026-12-29-investment-strategy-planning-ctr.md) · [Scoped PHP](implementation/2026-12-29-investment-strategy-planning-ctr.php). No measured ranking or lead uplift claimed.
 
+### Safe investment buyer verification and due diligence — 29 December 2026
+
+**Live verified:** [Dubai safe investment checklist](https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/) — aligned meta description with buyer verification intent, added document and payment discrepancy response and differentiated pooled participation from direct property purchase. Updated enquiry copy to request non-confidential verification questions and linked to the existing form. Preserved DLD references, risk disclaimer, canonical and adjacent risk page. Google live test confirmed new answer and enquiry heading. [Verification report](evidence/2026-12-29-safe-investment-buyer-verification.md) · [Scoped PHP](implementation/2026-12-29-safe-investment-buyer-verification.php). No measured ranking or lead uplift claimed.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
