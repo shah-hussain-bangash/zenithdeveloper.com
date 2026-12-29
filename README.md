@@ -129,6 +129,10 @@ Improved the partner-selection guide's funding checklist and internal proposal n
 - [Verification report](evidence/2026-12-29-joint-venture-funding-and-proposal-qualification.md)
 - [Page-scoped PHP implementation](implementation/2026-12-29-joint-venture-funding-and-proposal-qualification.php)
 
+### Landowner and capital partner feasibility · 29 December 2026
+
+Eleven legacy JV sections replaced with feasibility, contribution, funding and governance guidance; qualified B2B enquiry copy and contextual internal links. Production isolation and Google live crawl verified. [Verification evidence](evidence/2026-12-29-landowner-capital-partner-feasibility.md) · [Page-specific PHP](implementation/2026-12-29-landowner-capital-partner-feasibility.php).
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
