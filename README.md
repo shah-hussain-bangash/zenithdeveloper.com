@@ -52,6 +52,10 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Joint venture service-role and qualified partner navigation — 29 December 2026:** The [Dubai joint venture guide](https://zenithdeveloper.com/joint-venture-partnership-in-dubai/) now distinguishes developer, financing and independent specialist roles and links contextually to the [development funding guide](https://zenithdeveloper.com/real-estate-development-partnerships/) and existing enquiry anchor. Updated shared form copy for non-confidential project briefs, while keeping field/option values and existing five-point checklist. Corrected an existing output-buffer ordering dependency; verified the exact content and form wording in fresh Google-tested HTML. Prior funding page unaffected. Dedicated routing and organic uplift remain untested. [Sanitized verification and journey](evidence/2026-12-29-joint-venture-partner-role-enquiry.md) · [Scoped PHP](implementation/2026-12-29-joint-venture-partner-role-enquiry.php).
 
+### Institutional investment mandate and enquiry — 29 December 2026
+
+**Live verified:** [Institutional investment partnership](https://zenithdeveloper.com/real-estate-investment-partnership/) — replaced repetitive funding and conclusion claims with institutional mandate, investor reporting, governance and non-confidential enquiry guidance. Preserved canonical, indexability and form option values; Google live test confirmed updated HTML. [Verification report](evidence/2026-12-29-institutional-investment-mandate-enquiry.md) · [Page-scoped PHP](implementation/2026-12-29-institutional-investment-mandate-enquiry.php). No measured ranking or lead uplift claimed.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
