@@ -64,6 +64,10 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Live verified:** [Property development funding guide](https://zenithdeveloper.com/real-estate-development-partnerships/) — added a private investor capital-readiness answer, actual versus conditional contribution distinctions, project investment role clarity and three direct enquiry paths. Prior funding evidence and canonical retained; Google live test confirmed the new answer and enquiry anchor in fetched HTML. [Verification report](evidence/2026-12-29-private-capital-development-funding.md) · [Scoped PHP](implementation/2026-12-29-private-capital-development-funding.php). No measured ranking or lead uplift claimed.
 
+### Commercial developer CTR and corporate enquiry — 29 December 2026
+
+**Live verified:** [Dubai commercial property developers](https://zenithdeveloper.com/dubai-commercial-property-developers/) — aligned title and description with developer selection intent and existing H1; synchronized social and structured metadata. Added corporate scope, utility, handover and acceptance criteria with three local enquiry routes. Existing project examples, stage matrix, canonical and form option values preserved. Google live test confirmed updated title and corporate question in fetched HTML. [Verification report](evidence/2026-12-29-commercial-developer-ctr-corporate-enquiry.md) · [Scoped PHP](implementation/2026-12-29-commercial-developer-ctr-corporate-enquiry.php). No measured ranking or lead uplift claimed.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
