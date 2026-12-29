@@ -14,7 +14,7 @@ Elementor editor failed to load its edit panel. No plugin settings, theme, price
 | Armas | Jumeirah Village Circle | Dubai South |
 | Manarina | Dubai South | Dubai South |
 
-Validation: WordPress snippet showed active status; fresh rendered browser DOM showed all three labels, self-canonical URL, and an existing enquiry form. Google Search Console showed URL indexed, HTTPS, and one valid breadcrumb. Fresh live test initiated, outcome and fetched HTML pending when recorded. Anonymous-cache verification and lead delivery remain pending. No indexing request was submitted.
+Validation: WordPress snippet showed active status; fresh rendered browser DOM showed all three labels, self-canonical URL, and an existing enquiry form. Google Search Console showed URL indexed, HTTPS, and one valid breadcrumb. Fresh live test passed at 1:16 PM Dubai time on 29 December 2026: URL available to Google, page can be indexed, one valid breadcrumb. Fetched HTML showed ARMAS heading followed by widget fb96192 and Dubai South text; self-canonical and index/follow directives confirmed. A separate anonymous-browser cache test and lead delivery remain pending. No indexing request was submitted.
 
 [Reversible implementation](../implementation/2026-12-29-armas-location-correction.php). Deactivate only the named snippet to roll back. The stored Elementor widget remains unchanged; replace the original label in Elementor once editor access is restored, then deactivate the fallback after validating both paths.
 
