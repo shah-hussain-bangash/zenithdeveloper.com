@@ -80,6 +80,13 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Live verified:** [Dubai safe investment checklist](https://zenithdeveloper.com/safe-property-investment-in-dubai-uae/) — aligned meta description with buyer verification intent, added document and payment discrepancy response and differentiated pooled participation from direct property purchase. Updated enquiry copy to request non-confidential verification questions and linked to the existing form. Preserved DLD references, risk disclaimer, canonical and adjacent risk page. Google live test confirmed new answer and enquiry heading. [Verification report](evidence/2026-12-29-safe-investment-buyer-verification.md) · [Scoped PHP](implementation/2026-12-29-safe-investment-buyer-verification.php). No measured ranking or lead uplift claimed.
 
+### Off-plan buyer quotation and enquiry · 29 December 2026
+
+Improved the existing off-plan developer comparison with a comparable written quotation checklist and project-specific enquiry guidance. Production isolation and Google live HTML verified; existing form option values and indexing signals preserved. No confidential analytics published.
+
+- [Verification report](evidence/2026-12-29-off-plan-payment-plan-buyer-enquiry.md)
+- [Page-specific PHP implementation](implementation/2026-12-29-off-plan-payment-plan-buyer-enquiry.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
