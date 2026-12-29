@@ -30,6 +30,8 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Luxury high-net-worth search-intent alignment — 29 December 2026:** [Luxury buyer guide](https://zenithdeveloper.com/millionaires-invest-in-dubai-property/) now uses a description that foregrounds the provider comparison for two verified page-one, zero-click queries. Google live HTML confirmed the exact new description and unchanged title, canonical and indexing directives; existing shortlist links remain intact. [Sanitized verification](evidence/2026-12-29-luxury-hnw-ctr-recovery.md) · [Implementation](implementation/2026-12-29-luxury-hnw-search-description.php). CTR and lead uplift remain unmeasured.
 
+**Investment opportunities ranking diagnosis — 29 December 2026:** [Investment opportunities guide](https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/) attracts substantial impressions but no clicks in the reviewed window; principal queries rank predominantly outside page one. Existing content, enquiry anchors and contextual links from homepage/portfolio verified. Google indexed canonical agrees; submitted sitemap index and child sitemaps report success despite a URL-level temporary warning. No redundant production changes made. [Sanitized diagnostic evidence](evidence/2026-12-29-investment-opportunities-ranking-diagnosis.md). Ranking recovery remains open.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
