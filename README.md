@@ -26,6 +26,8 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Commercial search-intent alignment — 29 December 2026:** [Commercial development guide](https://zenithdeveloper.com/dubai-commercial-property-developers/) now uses a title aligned with a verified page-one, zero-click development query while retaining its investment focus. Google live HTML confirmed the title, social metadata, canonical and indexability. [Sanitized validation](evidence/2026-12-29-commercial-development-ctr-recovery.md) · [Implementation](implementation/2026-12-29-commercial-development-search-title.php). CTR uplift remains to be measured.
 
+**Investment strategy search-intent alignment — 29 December 2026:** [Investment strategies guide](https://zenithdeveloper.com/dubai-property-investment-strategies/) now uses a title aligned with the verified plural strategy and yield-focused queries. Google live HTML confirmed the revised title, social metadata, indexability and self-canonical; the existing enquiry path remains intact. [Sanitized evidence](evidence/2026-12-29-investment-strategies-ctr-recovery.md) · [Implementation](implementation/2026-12-29-investment-strategies-search-title.php). CTR improvement remains unmeasured.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
