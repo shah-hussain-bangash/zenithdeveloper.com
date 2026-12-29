@@ -72,6 +72,10 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Live verified:** [Dubai real estate investment opportunities](https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/) — aligned title, description and social metadata with investment opportunity and cost/risk intent; transformed generic homebuyer enquiry copy into investment-route and project-requirements guidance. Preserved the four-route comparison, calculators, strategy guide, canonical and form option values. Google live test confirmed new title and enquiry heading in fetched HTML. [Verification report](evidence/2026-12-29-investment-opportunities-ctr-investor-enquiry.md) · [Scoped PHP](implementation/2026-12-29-investment-opportunities-ctr-investor-enquiry.php). No measured ranking or lead uplift claimed.
 
+### Investment strategy planning and CTR — 29 December 2026
+
+**Live verified:** [Dubai property investment strategies](https://zenithdeveloper.com/dubai-property-investment-strategies/) — aligned metadata with the existing five-step plan, added a clearly hypothetical break-even resale and delayed-exit calculation, and adapted enquiry wording to investment planning without implying financial advice. Existing yield illustration, worksheet, calculators, canonical and separate opportunity page preserved. Google live test confirmed the title, worked example and investor form in fetched HTML. [Verification report](evidence/2026-12-29-investment-strategy-planning-ctr.md) · [Scoped PHP](implementation/2026-12-29-investment-strategy-planning-ctr.php). No measured ranking or lead uplift claimed.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
