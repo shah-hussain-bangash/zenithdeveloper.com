@@ -22,6 +22,8 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 [![Problem-resolution map: legacy duplicates redirected, crawl and indexing checked, commercial intent improvements published, enquiry navigation verified, organic traffic and lead recovery pending](evidence/graphics/seo-problem-resolution-map-2026-12-29.svg)](evidence/2026-12-29-seo-before-and-after-case-study.md)
 
+**Latest deployed correction — 29 December 2026:** [Project comparison article](https://zenithdeveloper.com/top-investment-projects-in-dubai/#zenith-enquiry) now links contextual investor enquiries directly to its existing form, removing a separate page transition. Google live test confirmed availability, indexability and the exact new anchor in fetched HTML. [Sanitized verification](evidence/2026-12-29-project-comparison-enquiry-and-search-verification.md) · [Reversible implementation](implementation/2026-12-29-project-comparison-enquiry.php). Lead delivery and traffic uplift remain unmeasured.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
