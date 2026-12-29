@@ -122,6 +122,13 @@ Corrected recurring historical numerical investment promotions across five buyer
 - [Verification report](evidence/2026-12-29-five-page-investment-promotion-consistency.md)
 - [Allowlisted PHP implementation](implementation/2026-12-29-five-page-investment-promotion-consistency.php)
 
+### Joint venture funding and proposal qualification · 29 December 2026
+
+Improved the partner-selection guide's funding checklist and internal proposal navigation, clarified proposal risk and registration terms, and tailored the existing development partnership enquiry. Verified both production pages and Google-tested HTML; existing cost examples and form option values preserved.
+
+- [Verification report](evidence/2026-12-29-joint-venture-funding-and-proposal-qualification.md)
+- [Page-scoped PHP implementation](implementation/2026-12-29-joint-venture-funding-and-proposal-qualification.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
