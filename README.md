@@ -60,6 +60,10 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Live verified:** [Investment partnership guide](https://zenithdeveloper.com/real-estate-investment-partnership/) — remediated six legacy content sections covering overseas investor comparison, counterparties, equity participation, return assumptions and market risk. Added direct-answer guidance and a non-confidential enquiry anchor; preserved previous institutional changes and canonical. Google live test confirmed the new answer in fetched HTML. [Verification report](evidence/2026-12-29-foreign-investor-multi-property-seo.md) · [Scoped PHP](implementation/2026-12-29-foreign-investor-multi-property-seo.php). No measured traffic or conversion uplift claimed.
 
+### Private capital development funding — 29 December 2026
+
+**Live verified:** [Property development funding guide](https://zenithdeveloper.com/real-estate-development-partnerships/) — added a private investor capital-readiness answer, actual versus conditional contribution distinctions, project investment role clarity and three direct enquiry paths. Prior funding evidence and canonical retained; Google live test confirmed the new answer and enquiry anchor in fetched HTML. [Verification report](evidence/2026-12-29-private-capital-development-funding.md) · [Scoped PHP](implementation/2026-12-29-private-capital-development-funding.php). No measured ranking or lead uplift claimed.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
