@@ -94,6 +94,13 @@ Published a long-term instalment answer, illustrative payment split, payment-pla
 - [Verification report](evidence/2026-12-29-dubai-south-long-term-instalments.md)
 - [Page-specific PHP implementation](implementation/2026-12-29-dubai-south-long-term-instalments.php)
 
+### Residential property buyer shortlist · 29 December 2026
+
+Improved the residential buyer guide title, description, apartment selection criteria and buyer shortlist enquiry. Production isolation and Google-tested HTML verified; existing form options and canonical preserved.
+
+- [Verification report](evidence/2026-12-29-residential-property-buyer-shortlist.md)
+- [Page-specific PHP implementation](implementation/2026-12-29-residential-property-buyer-shortlist.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
