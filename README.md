@@ -108,6 +108,13 @@ Rewrote 17 legacy family property sections, reducing the exact repeated keyword 
 - [Verification report](evidence/2026-12-29-family-property-buyer-guide-rewrite.md)
 - [Page-specific PHP implementation](implementation/2026-12-29-family-property-buyer-guide-rewrite.php)
 
+### Full-service developer legacy content remediation · 29 December 2026
+
+Rewrote 14 keyword-heavy development service sections, reducing the repeated legacy phrase from 55 to 0 in visible body text. Added practical B2B service scope, project brief and proposal contact path, preserved the residential form and verified production isolation and Google-tested HTML.
+
+- [Verification report](evidence/2026-12-29-full-service-development-legacy-content-rewrite.md)
+- [Page-specific PHP implementation](implementation/2026-12-29-full-service-development-legacy-content-rewrite.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
