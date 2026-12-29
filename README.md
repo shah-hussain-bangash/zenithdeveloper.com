@@ -1,7 +1,38 @@
-# Zenith Developer | Organic Search Growth & Technical SEO Case Study
+# Zenith Developer | SEO Engineering & Organic Search Recovery
 
-**Website:** [https://zenithdeveloper.com/](https://zenithdeveloper.com/)  
-**Initial assessment:** 16 December 2026 (Dubai) · **Portfolio update:** 29 December 2026 · **Status: Implementation in progress**  
+[Live website](https://zenithdeveloper.com/) · [Master SEO portfolio](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP) · [Technical baseline](docs/baseline-audit.md) · [Evidence register](evidence/README.md)
+
+**Dubai real estate · Case study: 16–29 December 2026 · Status: technical implementation verified on selected samples; organic recovery ongoing**
+
+WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 · SEO / GEO / AEO
+
+## 01 — Technical SEO: before and after
+
+[![Technical SEO before and after: Lighthouse SEO 92 to 100, mobile performance 31 to 54, submitted sitemap indexing 92.8% to 100%, LCP 25.7 to 14.4 seconds, CLS 0.801 to 0.054](evidence/graphics/seo-technical-before-after-2026-12-29.svg)](evidence/2026-12-29-seo-before-and-after-case-study.md)
+
+*Historical lab observations and curated sitemap coverage, not a universal SEO score or field Core Web Vitals pass. [Measurement details and source evidence](evidence/2026-12-29-seo-before-and-after-case-study.md).*
+
+## 02 — Organic search: measured business outcome
+
+[![Matched 28-day organic search comparison: impressions increased approximately 14%, clicks decreased approximately 30%; baseline normalized to 100](evidence/graphics/seo-organic-traffic-recovery-2026-12-29.svg)](evidence/2026-12-29-seo-organic-traffic-progress-and-recovery.md)
+
+*Search visibility expanded, but click recovery is still required. Absolute private analytics counts are omitted. [Sanitized traffic evidence and recovery register](evidence/2026-12-29-seo-organic-traffic-progress-and-recovery.md).*
+
+## 03 — Technical problem, implementation and validation
+
+[![Problem-resolution map: legacy duplicates redirected, crawl and indexing checked, commercial intent improvements published, enquiry navigation verified, organic traffic and lead recovery pending](evidence/graphics/seo-problem-resolution-map-2026-12-29.svg)](evidence/2026-12-29-seo-before-and-after-case-study.md)
+
+## 04 — Explore the engineering evidence
+
+| Workstream | Evidence |
+| --- | --- |
+| Technical SEO and search indexing | [Before-and-after audit](evidence/2026-12-29-seo-before-and-after-case-study.md) · [Original baseline](docs/baseline-audit.md) |
+| Organic search recovery, commercial SEO, GEO and AEO | [Latest traffic progress and Phase 344–349 register](evidence/2026-12-29-seo-organic-traffic-progress-and-recovery.md) |
+| Automated technical validation | [Passing GitHub Actions run](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/actions/runs/49952693967) · [Permanent result](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/blob/main/evidence/2026-12-17-two-site-github-actions.json) |
+
+<details>
+<summary>Historical verification notes and accessible before-and-after data table</summary>
+
 **Platform:** WordPress / Elementor / Rank Math SEO. Four redirect rules have been saved and browser destination navigation verified. The earlier cryptocurrency omission from XML was verified; the AI article sitemap omission was verified after a settings refresh. The 17 December automated check below confirms the sampled AI article redirect. Broader redirect coverage, Google recrawl and ranking outcomes remain open.
 
 **17 December 2026 — Public technical verification:** GitHub Actions confirmed the homepage canonical and indexing directives, the robots sitemap declaration, and a three-entry post sitemap excluding the dated AI article. The dated URL returned HTTP 301 and the replacement returned HTTP 200. [Passing run](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/actions/runs/49952693967) · [Permanent result](https://github.com/shah-hussain-bangash/END-TO-END-SEO-ZENITH-GROUP/blob/main/evidence/2026-12-17-two-site-github-actions.json).
@@ -21,6 +52,8 @@
 | Mobile CLS | 0.801 | 0.054 (historical lab) |
 
 Legacy duplicate redirects and sitemap exclusions were implemented; Google crawl accessibility, commercial canonical samples and recent content/metadata/links were verified. The latest matched 28-day report shows approximately **14% more impressions but 30% fewer clicks**. Actual organic traffic growth is not yet demonstrated. Historical lab scores and submitted indexing are not an overall SEO score, and the initial three-month traffic baseline must not be compared as raw totals against a 28-day window.
+
+</details>
 
 ## Organic traffic growth — baseline, actions and measured impact
 
