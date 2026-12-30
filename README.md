@@ -205,6 +205,10 @@ Targeted existing family-home search visibility with a named, source-backed comp
 
 The [portfolio](https://zenithdeveloper.com/residential-and-commercial-projects-in-dubai/) and [Armas](https://zenithdeveloper.com/zenith-armas/) now contain five visible contextual links to off-plan payment guidance, the purchase cost calculator and the Dubai South investment guide. Existing menu links, metadata, payment controls and caveats retained. Both rendered markers and all visible new links verified; Manarina isolation confirmed. [Sanitized verification](evidence/2026-12-30-organic-traffic-visible-portfolio-armas-buyer-links.md) · [Page-scoped PHP](implementation/2026-12-30-organic-traffic-visible-portfolio-armas-buyer-links.php). No traffic or lead uplift claimed.
 
+### Organic traffic priority — off-plan buyer assistance routes — 30 December 2026
+
+The [off-plan developer guide](https://zenithdeveloper.com/best-off-plan-developers-in-dubai/) now distinguishes developer-direct sales, verified brokers and independent adviser roles, links the official DLD broker directory, and gives visible paths to Zenith's own offer and acquisition-cost calculator. Existing title, description, comparisons and enquiry preserved; adjacent offer-page isolation verified. [Sanitized verification](evidence/2026-12-30-organic-traffic-offplan-buyer-assistance-routes.md) · [Page-specific PHP](implementation/2026-12-30-organic-traffic-offplan-buyer-assistance-routes.php). Google live test deferred due to daily quota; traffic uplift unmeasured.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
