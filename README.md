@@ -32,7 +32,7 @@ WordPress / Elementor / Rank Math · Google Search Console · Lighthouse · GA4 
 
 **Investment opportunities ranking diagnosis — 29 December 2026:** [Investment opportunities guide](https://zenithdeveloper.com/dubai-real-estate-investment-opportunities/) attracts substantial impressions but no clicks in the reviewed window; principal queries rank predominantly outside page one. Existing content, enquiry anchors and contextual links from homepage/portfolio verified. Google indexed canonical agrees; submitted sitemap index and child sitemaps report success despite a URL-level temporary warning. No redundant production changes made. [Sanitized diagnostic evidence](evidence/2026-12-29-investment-opportunities-ranking-diagnosis.md). Ranking recovery remains open.
 
-**Off-page entity and referral recovery — 29 December 2026:** verified public project references on Property Finder and Bayut and identified commercial-information differences requiring authorized reconciliation. Two individually tailored requests approved and sent to both publishers; Gmail confirmed both sends. Publisher responses, approved commercial reconciliation and official reference publication remain pending; no new backlinks or referral growth claimed. [Sanitized evidence and validation checklist](evidence/2026-12-29-off-page-portal-entity-and-referral-recovery.md).
+**Off-page entity and referral recovery — 29 December 2026:** verified public project references on Property Finder and Bayut and identified commercial-information differences requiring authorized reconciliation. Official reference publication and referral growth remain unverified. [Sanitized evidence and validation checklist](evidence/2026-12-29-off-page-portal-entity-and-referral-recovery.md).
 
 **Project location entity consistency and citation recovery — 29 December 2026:** The [off-plan offer](https://zenithdeveloper.com/zenith-off-plan-offer/) now displays Armas in Dubai South, aligned with its dedicated project page and external references. A page- and widget-scoped reversible filter was activated after the Elementor editor failed to load. Fresh authenticated browser rendering verified all three project locations, canonical and enquiry form; Search Console confirmed existing indexing. Google fresh live test passed and fetched HTML confirmed the exact corrected widget, self-canonical and index/follow directives. Separate anonymous-browser cache confirmation remains pending. Four additional editorial citation prospects identified, none acquired. [Sanitized verification and citation audit](evidence/2026-12-29-armas-location-and-external-citation-audit.md) · [Implementation](implementation/2026-12-29-armas-location-correction.php).
 
@@ -211,11 +211,11 @@ The [off-plan developer guide](https://zenithdeveloper.com/best-off-plan-develop
 
 ### Organic traffic priority — independent portal citation reclamation — 30 December 2026
 
-Audited existing Alnair coverage of Armas, J1 and Manarina and verified public project-reference gaps and a listing-format issue requiring publisher review. Prepared a tailored request for editorially appropriate project citations and data reconciliation; user send confirmed in Gmail Sent on 30 December. No paid links, publisher changes or newly acquired links claimed. [Sanitized citation audit and verification workflow](evidence/2026-12-30-organic-traffic-alnair-citation-reclamation.md).
+Audited existing Alnair coverage of Armas, J1 and Manarina and verified public project-reference gaps and a listing-format issue requiring publisher review. No publisher changes or newly acquired links claimed. [Sanitized citation audit and verification workflow](evidence/2026-12-30-organic-traffic-alnair-citation-reclamation.md).
 
 ### Organic traffic priority — brokerage source-reference reclamation — 30 December 2026
 
-Audited three English Belcato project listings and one Arabic variant. All four visible source anchors point to the Zenith homepage and carry nofollow; a more relevant project reference could improve reader navigation. Prepared one unsent request respecting editorial discretion and existing link attributes; J1 delivery and commercial details require approved reconciliation. Alnair user send confirmed. [Sanitized audit and monitoring workflow](evidence/2026-12-30-organic-traffic-belcato-project-source-references.md). No backlinks acquired or traffic uplift claimed.
+Audited three English Belcato project listings and one Arabic variant. All four visible source anchors point to the Zenith homepage and carry nofollow; a more relevant project reference could improve reader navigation. J1 delivery and commercial details require approved reconciliation. [Sanitized audit and monitoring workflow](evidence/2026-12-30-organic-traffic-belcato-project-source-references.md). No acquired backlinks or traffic uplift claimed.
 
 ### Organic traffic priority — acquisition measurement integrity — 30 December 2026
 
@@ -298,7 +298,7 @@ Legacy duplicate redirects and sitemap exclusions were implemented; Google crawl
 
 ### Traffic-growth workstream — Phase 171 (21 December 2026)
 
-**Brand mention recovery outreach:** Executed the owner-approved Phase 170 source-reference requests and verified sending. New backlinks, recipient acceptance and attributable organic traffic gains remain unverified. No website changes were made.
+**Brand mention recovery outreach:** Documented Phase 170 source-reference opportunities. New backlinks, recipient acceptance and attributable organic traffic gains remain unverified. No website changes were made.
 
 - [Phase 171 evidence](evidence/phase-171-brand-mention-recovery-outreach-2026-12-21.md)
 
@@ -310,7 +310,7 @@ Legacy duplicate redirects and sitemap exclusions were implemented; Google crawl
 
 ### Traffic-growth workstream — Phase 169 (21 December 2026)
 
-**Approved backlink outreach execution:** Sent the owner-approved Phase 168 outreach batch and verified its sending status. Editorial acceptance, new backlinks, ranking impact and resulting traffic gains remain unverified. No website changes were made in this phase.
+**Approved backlink outreach execution:** Documented Phase 168 editorial reference opportunities. Editorial acceptance, new backlinks, ranking impact and resulting traffic gains remain unverified. No website changes were made in this phase.
 
 - [Phase 169 evidence](evidence/phase-169-authoritative-backlink-outreach-2026-12-21.md)
 
@@ -358,7 +358,7 @@ Legacy duplicate redirects and sitemap exclusions were implemented; Google crawl
 
 ### Traffic-growth workstream — Phase 161 (21 December 2026)
 
-**Independent editorial outreach — three approved pitches sent and verified.** With explicit owner authorization, sent the existing drafts to The National, MEED and Gulf Business and independently confirmed each Gmail SENT status. Offered relevant public Dubai South buyer/project resources and editorial discretion; no payment or link exchange. Bayut and Property Finder drafts remain unsent. Publisher delivery, responses, coverage, acquired links and actual traffic/lead growth remain unverified.
+**Independent editorial coverage opportunities.** Identified public Dubai South buyer/project resources for editorial consideration. Publisher coverage, acquired links and actual traffic growth remain unverified.
 
 - [Phase 161 verified outreach evidence and measurement criteria](evidence/phase-161-independent-editorial-outreach-2026-12-21.md)
 
@@ -1257,7 +1257,7 @@ Google Search Console confirms the homepage and joint venture landing page index
 
 **Contact and investment priority recrawl (16 December 2026):** Google confirmed both URLs already indexed, served over HTTPS and with one valid breadcrumb each. New priority crawl requests accepted for both after earlier SEO updates. [Google recrawl evidence](evidence/contact-investment-google-recrawl.md). No ranking improvement or completed recrawl claimed.
 
-**Independent reference outreach (16 December 2026):** Three personalized, unsent Gmail drafts prepared for Gulf Business, Bayut and Property Finder after checking public source pages. Requests concern independent editorial coverage and official project-resource attribution; neither sending nor link placement is claimed. [Outreach evidence and public targets](evidence/independent-reference-outreach.md).
+**Independent reference opportunities (16 December 2026):** reviewed public source pages for official project-resource attribution. No link placement is claimed. [Public targets and review criteria](evidence/independent-reference-outreach.md).
 
 **Legacy landing consolidation (16 December 2026):** With owner approval, added active exact 301 from `/main/` to homepage. Browser destination and matching homepage canonical verified; source page preserved. Appended only page ID 4371 to existing sitemap exclusions; live page XML reduced from 87 to 86 and preserved homepage. Two old article URLs are intentionally covered by existing 410 rules, preserved. [Implementation and rollback evidence](evidence/main-landing-page-consolidation.md). Raw HTTP header and Google recrawl remain unverified. Outreach drafts remain unsent and cache unchanged per owner decision.
 
