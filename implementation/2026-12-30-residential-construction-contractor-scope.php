@@ -1,0 +1,43 @@
+<?php
+// Residential construction and contractor scope; page 10528 only.
+add_action('template_redirect', static function () {
+    if (is_admin() || is_feed() || is_preview() || !is_page(10528)) return;
+    ob_start(static function ($html) {
+        $original = $html;
+        if (strpos($html, 'data-zenith-construction-scope=') !== false) return $html;
+        $sections = [
+            '8304f2a' => ['Dubai as a Global Construction and Investment Hub', 'Selecting a residential construction contractor in Dubai', '<p>Start with the proposed site, building type, approved or developing design, intended construction scope and required delivery stage. Compare contractors by documented relevant work, proposed team, capacity, responsibilities and current project-specific quotation.</p><p>For enquiries concerning Zenith Smart Contracting L.L.C., request confirmation of the contracting entity, applicable credentials, scope and availability through the Zenith team. The group name alone does not establish contractual responsibility.</p>'],
+            'b670f8d' => ['Key Benefits of Investing in Dubai Construction Projects', 'Construction cost and commercial responsibilities', '<p>Separate the construction contract value from land, design fees, approval costs, utilities, procurement, contingencies and financing. Ask which party carries each item and when payment is due. Construction delivery and development investment are different arrangements; no return or tax outcome is assured.</p>'],
+            '864093b' => ['Comprehensive Construction Services and Solutions', 'What should a construction scope include?', '<p>Request a written scope for site preparation, structural works, envelope, mechanical and electrical services, finishes and commissioning as applicable. Identify exclusions, provisional sums, specialist subcontractors, design interfaces and the party responsible for each approval and inspection.</p><p>For interior works, see the <a href="https://zenithdeveloper.com/luxury-interior-design-services-dubai/">interior design and fit-out scope guide</a>. Confirm actual service availability and contracting entity before relying on a proposal.</p>'],
+            '5dde197' => ['Step-by-Step Construction Process in Dubai', 'Residential new-build project stages', '<p>A proposed new build typically proceeds through feasibility and design coordination, relevant approvals, tender or scope agreement, procurement, construction, testing and handover. Confirm the project-specific programme and dependencies. Agree acceptance criteria and reporting milestones before work starts.</p>'],
+            '01307f4' => ['Market Trends and Growth Opportunities', 'Project feasibility and tender readiness', '<p>Review site conditions, survey and design information, access, utility requirements, estimated construction quantities and the intended programme. Resolve missing information before comparing tenders; a quotation based on incomplete drawings may need substantial revision.</p>'],
+            '28f2b29' => ['Advantages of Full Inhouse Construction Services', 'In-house versus subcontracted work', '<p>In-house coordination may reduce interfaces, but it does not eliminate the need for specialist subcontractors or documented quality controls. Request a responsibility matrix showing employees, appointed specialists, equipment, procurement and supervision. Compare demonstrated capacity rather than assuming lower cost or faster delivery.</p>'],
+            '4072dcf' => ['Comprehensive Services for Every Sector', 'Residential and commercial construction requirements', '<p>Villa and apartment work can have different structural, services, access and fit-out requirements. Offices, retail and industrial projects need their own occupancy, technical and operational specifications. Verify comparable experience and available capacity for the proposed building type rather than assuming every contractor covers all sectors.</p>'],
+            '61f1783' => ['Step-by-Step Project Execution', 'Programme, procurement and change control', '<p>Request a baseline programme with key activities, long-lead materials, dependencies, inspections and handover milestones. Agree how progress is measured and how design changes, variations, material substitutions and schedule impacts are approved in writing.</p><p>For broader planning and feasibility, review the <a href="https://zenithdeveloper.com/inhouse-property-development-services-in-dubai/">in-house property development services guide</a>.</p>'],
+            'cdc531c' => ['Market Trends and Industry Growth', 'Comparing contractor quotations', '<p>Compare equivalent drawings and itemized quantities, scope assumptions, materials, exclusions, provisional sums and payment milestones. Ask how preliminaries, temporary works, testing and handover are priced. A lower quotation may omit work; clarify the total agreed scope before selection.</p>'],
+            '7f5f219' => ['Sustainability and Technology in Construction', 'Technical coordination and quality evidence', '<p>Ask how the appointed team coordinates structural, architectural and building-services interfaces, controls drawing revisions and records inspections. Confirm actual specifications and evidence for any energy, sustainability or technology claim; do not infer performance from a marketing description.</p>'],
+            'eaf0426' => ['Choosing Integrated Inhouse Construction Solutions', 'Turnkey construction and design-build scope', '<p>Turnkey and design-build arrangements can allocate design and construction responsibilities differently. Request a written definition of the agreed deliverables, design approval responsibilities, specialist works, testing, utilities, warranties and any exclusions. Confirm the actual contracting entity and project-specific capability; a turnkey label does not establish unlimited scope.</p>'],
+            'd1360f0' => ['Future of Construction in Dubai', 'Handover, defects and maintenance evidence', '<p>Agree inspection stages, commissioning records, as-built information, operating manuals and defect-reporting procedures. Confirm which documents and warranties are included, who addresses outstanding items and the acceptance conditions for final handover.</p>'],
+            '707ee0d' => ['Conclusion – Build Your Future in Dubai', 'Request a construction project discussion', '<p>Prepare a non-confidential brief covering location, building type, approximate floor area, design stage, intended construction package, indicative budget and target delivery period. <a href="#zenith-enquiry">Discuss construction project requirements with Zenith</a> and request confirmation of actual scope, contracting entity and written next steps before sharing detailed plans or confidential records.</p>'],
+        ];
+        foreach ($sections as $id => $section) {
+            if (strpos($html, $section[0]) === false) return $original;
+            $pattern = '~(<div\b[^>]*\bdata-id="' . preg_quote($id, '~') . '"[^>]*>\s*<div class="elementor-widget-container"[^>]*>)((?:(?!<div\b|</div>).)*)(</div>)~s';
+            $html = preg_replace_callback($pattern, static function ($m) use ($section, $id) {
+                return $m[1] . '<div data-zenith-construction-scope="' . $id . '">' . $section[2] . '</div>' . $m[3];
+            }, $html, -1, $count);
+            if ($html === null || $count !== 1) return $original;
+            $html = str_replace($section[0], $section[1], $html);
+        }
+        $copy = [
+            'LET’S FIND YOUR ZENITH HOME' => 'CONSTRUCTION PROJECT ENQUIRIES',
+            'LET&#8217;S FIND YOUR ZENITH HOME' => 'CONSTRUCTION PROJECT ENQUIRIES',
+            'Ask about availability, floor plans or the right payment option. Our team will help you explore the details of your preferred residence.' => 'Outline the proposed site, building type, approximate area and construction scope. Ask Zenith to confirm the contracting entity, availability and written next steps.',
+            'Tell us about your next home.' => 'Discuss your construction project requirements.',
+            'Send your enquiry and our team will be in touch.' => 'For a standalone project choose Help me choose and Discuss my options. Outline location, building type, area, design stage, indicative budget and timeline. Share no confidential records here.',
+            'Bedrooms, budget or a question (optional)' => 'Location, building type, approximate area, scope, budget and timeline (optional)',
+        ];
+        foreach ($copy as $before => $after) $html = str_replace($before, $after, $html);
+        return $html;
+    });
+}, -100020);
