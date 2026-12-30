@@ -74,3 +74,8 @@ flowchart LR
 - Never publish confidential analytics, private search-query metrics, personal information, credentials or private screenshots.
 
 **Next priority:** assess commercially relevant near-first-page opportunities and strengthen internal discovery or content only where the evidence supports a new improvement. The next off-page step is to monitor relevant public project references and verify any publisher changes. This daily rollup records the additional verified Dubai South, commercial developer, visible buyer-navigation and off-plan assistance deployments alongside prior work.
+
+## Developer size search-intent update
+
+- [Verified evidence](2026-12-30-developer-size-search-intent.md) and [page-scoped PHP](../implementation/2026-12-30-developer-size-search-intent.php).
+- The current twenty-developer guide gained a direct explanation of distinct developer size metrics and a contextual comparison link. Existing editorial disclosure, title, description, canonical and indexing directives remained unchanged. Historical archive and legacy redirect behavior were reviewed; no indexing changes were made. Live signed-in page verification passed; mobile, anonymous cache and Google recrawl remain pending. No confidential analytics or measured uplift is published.
