@@ -197,6 +197,10 @@ Targeted existing family-home search visibility with a named, source-backed comp
 
 [Dubai South investment properties](https://zenithdeveloper.com/investment-properties-in-dubai-south/) now presents documented apartment, villa and townhouse examples with official third-party sources, revised metadata, guarded availability language and existing calculator pathways. Production rendering, social title, canonical, indexability and adjacent calculator isolation verified. Google live test deferred due to daily quota; organic uplift remains unmeasured. [Sanitized verification](evidence/2026-12-30-organic-traffic-dubai-south-property-types.md) · [Page-specific PHP](implementation/2026-12-30-organic-traffic-dubai-south-property-types.php).
 
+### Organic traffic priority — commercial developer delivery models — 30 December 2026
+
+[Commercial property developer guide](https://zenithdeveloper.com/dubai-commercial-property-developers/) now explains named organizations and their documented development models, including mixed-use, office and logistics, distinguishing custom occupier briefs from standard leasing and capital participation. Three official sources, original metadata, prior project examples and commercial enquiry preserved; production and adjacent funding-page isolation verified. [Sanitized evidence](evidence/2026-12-30-organic-traffic-commercial-developer-delivery-models.md) · [Page-scoped PHP](implementation/2026-12-30-organic-traffic-commercial-developer-delivery-models.php). Google live crawl deferred due to quota; traffic uplift remains unmeasured.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
