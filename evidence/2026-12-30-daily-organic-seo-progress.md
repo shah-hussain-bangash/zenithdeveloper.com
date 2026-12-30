@@ -89,3 +89,8 @@ flowchart LR
 
 - [Verified evidence](2026-12-30-residential-construction-ctr.md) and [page-scoped PHP](../implementation/2026-12-30-residential-construction-ctr.php).
 - Existing Phase 106 description replacement now emphasizes contractor quotations, scope, quality checks and project discussion. Standard, Open Graph and Twitter descriptions were verified after a confirmed save and reload; title, canonical, index/follow, scope block, thirteen content sections and enquiry anchor were preserved. No unrelated snippet was activated. Anonymous cache, mobile interaction and Google recrawl remain pending. No confidential metrics or post-change traffic uplift are published.
+
+## First-page CTR triage and Manarina social preview
+
+- [Verified evidence](2026-12-30-manarina-crawl-social-preview.md) and [page-scoped PHP](../implementation/2026-12-30-manarina-crawl-social-preview.php).
+- Reviewed high-impression zero-click first-page opportunities without publishing confidential metrics. Confirmed Manarina indexed with matched canonical and previously optimized title/description in Google's crawled HTML. Preserved search metadata and replaced the generic social logo with the existing project exterior image in six coordinated metadata fields. Armas isolation verified. Social crawler preview and new Google crawl not tested; no organic growth claim is made.
