@@ -145,6 +145,10 @@ Two complementary residential landing pages with reciprocal buyer routes, five e
 
 Apartment-focused metadata, overseas buyer evidence checks and a qualified unit-specific enquiry route on the named project comparison page. Production and Google live crawl verified. [Verification evidence](evidence/2026-12-30-apartment-investment-direct-purchase.md) · [Page-specific PHP](implementation/2026-12-30-apartment-investment-direct-purchase.php).
 
+### Premium residences and luxury investment · 30 December 2026
+
+Two differentiated premium-home and luxury-investment buyer routes, revised premium metadata, qualification copy and reciprocal internal links. Both live Google crawl tests passed. [Verification evidence](evidence/2026-12-30-premium-residence-luxury-investment.md) · [Page-specific PHP](implementation/2026-12-30-premium-residence-luxury-investment.php).
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
