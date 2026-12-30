@@ -209,6 +209,10 @@ The [portfolio](https://zenithdeveloper.com/residential-and-commercial-projects-
 
 The [off-plan developer guide](https://zenithdeveloper.com/best-off-plan-developers-in-dubai/) now distinguishes developer-direct sales, verified brokers and independent adviser roles, links the official DLD broker directory, and gives visible paths to Zenith's own offer and acquisition-cost calculator. Existing title, description, comparisons and enquiry preserved; adjacent offer-page isolation verified. [Sanitized verification](evidence/2026-12-30-organic-traffic-offplan-buyer-assistance-routes.md) · [Page-specific PHP](implementation/2026-12-30-organic-traffic-offplan-buyer-assistance-routes.php). Google live test deferred due to daily quota; traffic uplift unmeasured.
 
+### Organic traffic priority — independent portal citation reclamation — 30 December 2026
+
+Audited existing Alnair coverage of Armas, J1 and Manarina and verified public project-reference gaps and a listing-format issue requiring publisher review. Prepared a single tailored unsent request for editorially appropriate project citations and data reconciliation. No paid links, publisher changes or newly acquired links claimed. [Sanitized citation audit and verification workflow](evidence/2026-12-30-organic-traffic-alnair-citation-reclamation.md).
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
