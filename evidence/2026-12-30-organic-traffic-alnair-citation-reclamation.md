@@ -22,8 +22,8 @@ The public project overview for J1 was opened and its self canonical and index/f
 
 ## Action taken and next steps
 
-- Prepared one individually tailored, unsent outreach draft requesting an editorial review of the existing project references and the visible J1 formatting issue, with the three canonical Zenith project references. No payment, link exchange, prescribed anchor text or private analytics included.
-- Await authorization to send. Editorial control remains with the publisher; no link or content correction has been acquired.
+- Prepared one individually tailored outreach draft requesting an editorial review of the existing project references and the visible J1 formatting issue, with the three canonical Zenith project references. No payment, link exchange, prescribed anchor text or private analytics included.
+- The user sent the reviewed email; Gmail Sent presence was confirmed on 30 December 2026. Editorial control remains with the publisher; no publisher response, link or content correction has been established.
 - If the publisher requests proof, obtain approved dated commercial documents or an authorized contact before supplying them. Do not infer current inventory or substitute a price from a different source.
 - Once a response is received, recheck the exact public URLs, project-reference href, visible context, and commercial consistency. Record link attributes as observed; do not require follow links.
 - Measure genuine referral sessions and qualified enquiries in private analytics, allowing for reporting latency. Search Console link coverage may update later and is not a complete crawl inventory.
@@ -37,4 +37,4 @@ flowchart LR
  E --> F[Measure genuine referral and organic outcomes]
 ```
 
-**Result:** research and an unsent editorial request prepared; no production website changes, new backlinks, publisher corrections or traffic uplift claimed. Confidential analytics, account details, private correspondence, personal data and credentials excluded.
+**Result:** research and user-sent editorial request documented; no production website changes, new backlinks, publisher corrections or traffic uplift claimed. Confidential analytics, account details, private correspondence, personal data and credentials excluded.
