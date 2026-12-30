@@ -177,6 +177,12 @@ Two page-scoped deployments consolidated into one dispatcher across four landing
 
 [Regression verification](evidence/2026-12-30-interior-premium-seo-snippet-consolidation.md) · [Consolidated PHP](implementation/2026-12-30-interior-premium-seo-snippet-consolidation.php)
 
+### Organic traffic priority — high-net-worth provider comparison — 30 December 2026
+
+Search-intent-led improvement to a visible non-brand query: added three publicly documented provider examples, distinct developer-direct routing, updated search metadata and verified the production section and page isolation. Fresh Google live crawl deferred due to daily quota; traffic outcomes remain to be measured.
+
+[Sanitized verification](evidence/2026-12-30-organic-traffic-hnw-provider-search-intent.md) · [Page-specific PHP](implementation/2026-12-30-organic-traffic-hnw-provider-search-intent.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
