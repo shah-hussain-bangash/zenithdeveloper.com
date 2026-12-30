@@ -94,3 +94,8 @@ flowchart LR
 
 - [Verified evidence](2026-12-30-manarina-crawl-social-preview.md) and [page-scoped PHP](../implementation/2026-12-30-manarina-crawl-social-preview.php).
 - Reviewed high-impression zero-click first-page opportunities without publishing confidential metrics. Confirmed Manarina indexed with matched canonical and previously optimized title/description in Google's crawled HTML. Preserved search metadata and replaced the generic social logo with the existing project exterior image in six coordinated metadata fields. Armas isolation verified. Social crawler preview and new Google crawl not tested; no organic growth claim is made.
+
+## Commercial development execution navigation
+
+- [Verified evidence](2026-12-30-commercial-development-execution-link.md) and [page-scoped PHP](../implementation/2026-12-30-commercial-development-execution-link.php).
+- Added one contextual link from the corporate development brief to the existing project-execution and design-build guide. Verified live visibility, actual same-tab navigation, preserved corporate and institutional guidance, enquiry anchor and search metadata. Anonymous cache, mobile interaction and Google recrawl remain pending. No confidential metrics or measured uplift are published.
