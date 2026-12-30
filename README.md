@@ -141,6 +141,10 @@ Two differentiated commercial and institutional landing pages with revised metad
 
 Two complementary residential landing pages with reciprocal buyer routes, five evidence checks and a tailored brochure enquiry CTA. Both Google live inspections passed. [Verification evidence](evidence/2026-12-30-residential-developer-quality-shortlist.md) · [Page-specific PHP](implementation/2026-12-30-residential-developer-quality-shortlist.php).
 
+### Apartment investment and developer-direct purchase · 30 December 2026
+
+Apartment-focused metadata, overseas buyer evidence checks and a qualified unit-specific enquiry route on the named project comparison page. Production and Google live crawl verified. [Verification evidence](evidence/2026-12-30-apartment-investment-direct-purchase.md) · [Page-specific PHP](implementation/2026-12-30-apartment-investment-direct-purchase.php).
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
