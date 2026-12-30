@@ -153,6 +153,12 @@ Two differentiated premium-home and luxury-investment buyer routes, revised prem
 
 Distinct service scope and concept worksheet pages, qualified interior project prompts and an explicit commissioning enquiry route. Both Google live crawl tests passed. [Verification evidence](evidence/2026-12-30-interior-design-fitout-concept-routing.md) · [Page-specific PHP](implementation/2026-12-30-interior-design-fitout-concept-routing.php).
 
+### Residential construction and contractor scope — 30 December 2026
+
+Revised 13 legacy content sections with practical contractor selection, scope, coordination and handover guidance; tailored the project enquiry. Public render and Google live crawl verified; rankings and lead outcomes remain to be measured.
+
+[Verification evidence](evidence/2026-12-30-residential-construction-contractor-scope.md) · [Page-specific PHP](implementation/2026-12-30-residential-construction-contractor-scope.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
