@@ -189,6 +189,10 @@ Targeted existing family-home search visibility with a named, source-backed comp
 
 [Sanitized verification](evidence/2026-12-30-organic-traffic-family-property-project-comparison.md) · [Page-specific PHP](implementation/2026-12-30-organic-traffic-family-property-project-comparison.php)
 
+### Daily organic SEO progress — 30 December 2026
+
+[Daily implementation and measurement register](evidence/2026-12-30-daily-organic-seo-progress.md): consolidated verified work, traffic-first priorities, inspection limitations and a repeatable daily measurement protocol. Genuine organic click and enquiry uplift remain to be measured; public evidence excludes confidential analytics.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
