@@ -159,6 +159,12 @@ Revised 13 legacy content sections with practical contractor selection, scope, c
 
 [Verification evidence](evidence/2026-12-30-residential-construction-contractor-scope.md) · [Page-specific PHP](implementation/2026-12-30-residential-construction-contractor-scope.php)
 
+### In-house project execution and turnkey scope — 30 December 2026
+
+Revised 20 legacy sections, title, description and enquiry copy for project execution, turnkey and design-build intent. Verified the production render, adjacent-page isolation and Google live retrieval of revised content. Ranking and conversion outcomes remain to be measured.
+
+[Verification evidence](evidence/2026-12-30-inhouse-project-execution-turnkey-scope.md) · [Page-specific PHP](implementation/2026-12-30-inhouse-project-execution-turnkey-scope.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
