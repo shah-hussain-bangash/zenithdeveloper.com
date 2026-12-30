@@ -1,0 +1,5 @@
+--- a/phase318-pooled-property-investment.php
++++ b/phase318-pooled-property-investment.php
+@@ -1 +1 @@
+-'~<p data-start="11670"[^>]*>.*?</p>~s' => '<p data-zenith-phase318="11670"><strong>Request a project-specific pooled investment review.</strong> Zenith\'s published D1 and D3 calculator provides illustrative project figures. Ask the team for current terms, assumptions, fees, distribution schedule, capital-at-risk and exit conditions before making any commitment.</p>' ,
++'~<p data-start="11670"[^>]*>.*?</p>~s' => '<p data-zenith-phase318="11670"><strong>Request a project-specific pooled investment review.</strong> Zenith\'s published D1 and D3 calculator provides illustrative project figures. Review the <a href="https://zenithdeveloper.com/zenith-pooled-investment-offer/">current Zenith pooled property investment offer</a> for project options and the resale and retention routes. Ask the team for current terms, assumptions, fees, distribution schedule, capital-at-risk and exit conditions before making any commitment.</p>' ,
