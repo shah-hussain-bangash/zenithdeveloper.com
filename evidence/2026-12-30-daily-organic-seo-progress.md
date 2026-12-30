@@ -22,10 +22,11 @@
 | Dubai South property type comparison | [Verification](2026-12-30-organic-traffic-dubai-south-property-types.md) · [PHP](../implementation/2026-12-30-organic-traffic-dubai-south-property-types.php) |
 | Commercial developer delivery models | [Verification](2026-12-30-organic-traffic-commercial-developer-delivery-models.md) · [PHP](../implementation/2026-12-30-organic-traffic-commercial-developer-delivery-models.php) |
 | Visible portfolio and Armas buyer routes | [Verification](2026-12-30-organic-traffic-visible-portfolio-armas-buyer-links.md) · [PHP](../implementation/2026-12-30-organic-traffic-visible-portfolio-armas-buyer-links.php) |
+| Off-plan buyer assistance routes | [Verification](2026-12-30-organic-traffic-offplan-buyer-assistance-routes.md) · [PHP](../implementation/2026-12-30-organic-traffic-offplan-buyer-assistance-routes.php) |
 
 ## Traffic-first outcomes and limitations
 
-The five traffic-focused workstreams address search-result relevance, named comparisons and visible contextual internal navigation on existing landing pages. Production rendering and adjacent-page isolation were verified. Fresh Google live tests for these workstreams were deferred after the daily inspection quota was reached. Earlier scoped implementation and crawl verification details are recorded in the linked reports. No post-change organic traffic or lead uplift has been established.
+The six traffic-focused workstreams address search-result relevance, named comparisons and visible contextual internal navigation on existing landing pages. Production rendering and adjacent-page isolation were verified. Fresh Google live tests for these workstreams were deferred after the daily inspection quota was reached. Earlier scoped implementation and crawl verification details are recorded in the linked reports. No post-change organic traffic or lead uplift has been established.
 
 ## Daily measurement protocol
 
@@ -46,4 +47,4 @@ flowchart LR
 - Publish dated daily evidence and actual implementation code where changes occur, preserving the professional README. If access or inspection quotas limit verification, record the limitation rather than claim success.
 - Never publish confidential analytics, private search-query metrics, personal information, credentials or private screenshots.
 
-**Next priority:** assess commercially relevant near-first-page opportunities and strengthen internal discovery or content only where the evidence supports a new improvement. This daily rollup records the additional verified Dubai South, commercial developer and visible buyer-navigation deployments alongside prior work.
+**Next priority:** assess commercially relevant near-first-page opportunities and strengthen internal discovery or content only where the evidence supports a new improvement. This daily rollup records the additional verified Dubai South, commercial developer, visible buyer-navigation and off-plan assistance deployments alongside prior work.
