@@ -1,0 +1,5 @@
+--- a/wpcode-property-payment-planner.php
++++ b/wpcode-property-payment-planner.php
+@@ -333,1 +333,1 @@
+-function trigger(){if(opened||engaged||document.querySelector('dialog[open]:not(.zm-inline),#zenbot-panel:not([hidden])')||document.activeElement?.matches('input,select,textarea,[contenteditable=true]'))return;const range=document.documentElement.scrollHeight-innerHeight;if(range>0&&scrollY>=range*.30)show()}
++function trigger(){if(location.pathname.replace(/\/+$/,'')==='/zenith-j1-2')return;if(opened||engaged||document.querySelector('dialog[open]:not(.zm-inline),#zenbot-panel:not([hidden])')||document.activeElement?.matches('input,select,textarea,[contenteditable=true]'))return;const range=document.documentElement.scrollHeight-innerHeight;if(range>0&&scrollY>=range*.30)show()}
