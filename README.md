@@ -201,6 +201,10 @@ Targeted existing family-home search visibility with a named, source-backed comp
 
 [Commercial property developer guide](https://zenithdeveloper.com/dubai-commercial-property-developers/) now explains named organizations and their documented development models, including mixed-use, office and logistics, distinguishing custom occupier briefs from standard leasing and capital participation. Three official sources, original metadata, prior project examples and commercial enquiry preserved; production and adjacent funding-page isolation verified. [Sanitized evidence](evidence/2026-12-30-organic-traffic-commercial-developer-delivery-models.md) · [Page-scoped PHP](implementation/2026-12-30-organic-traffic-commercial-developer-delivery-models.php). Google live crawl deferred due to quota; traffic uplift remains unmeasured.
 
+### Organic traffic priority — visible portfolio and Armas buyer routes — 30 December 2026
+
+The [portfolio](https://zenithdeveloper.com/residential-and-commercial-projects-in-dubai/) and [Armas](https://zenithdeveloper.com/zenith-armas/) now contain five visible contextual links to off-plan payment guidance, the purchase cost calculator and the Dubai South investment guide. Existing menu links, metadata, payment controls and caveats retained. Both rendered markers and all visible new links verified; Manarina isolation confirmed. [Sanitized verification](evidence/2026-12-30-organic-traffic-visible-portfolio-armas-buyer-links.md) · [Page-scoped PHP](implementation/2026-12-30-organic-traffic-visible-portfolio-armas-buyer-links.php). No traffic or lead uplift claimed.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
