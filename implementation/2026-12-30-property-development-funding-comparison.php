@@ -1,0 +1,26 @@
+<?php
+add_action('template_redirect', static function () {
+    if (is_admin() || is_feed() || is_preview() || !is_page(10621)) {
+        return;
+    }
+    ob_start(static function ($html) {
+        $needle = 'Do not include confidential documents in an initial enquiry.</p>';
+        if (strpos($html, 'data-zenith-phase271="landowner-brief"') !== false && substr_count($html, $needle) === 1 && strpos($html, 'What should a private investor check before investing in a property development project?') === false) {
+            $extra = '<p><strong>What should a private investor check before investing in a property development project?</strong> Request a project-specific capital summary that distinguishes contributions already received from conditional commitments and the amount still required. Ask how funds are allocated, how approved expenditure will be reconciled with actual costs, and whether further contributions could be requested.</p><p>Compare the proposed investor rights, distribution priority, reporting arrangements and exit conditions with the written agreement. Ask whether the discussion concerns equity participation, a property acquisition or a separate lending arrangement; these are not interchangeable. Review the <a href="https://zenithdeveloper.com/real-estate-investment-partnership/">investment partnership and mandate guide</a> for the wider comparison. <a href="#zenith-enquiry">Share a non-confidential capital partner brief with Zenith</a> covering your intended role, asset type and indicative timeline. A discussion does not establish funding approval, investment availability or guaranteed returns.</p>';
+            $html = str_replace($needle, $needle . $extra, $html);
+        }
+        $old = '<a href="https://zenithdeveloper.com/contact/#zr-enquiry">request a project-specific discussion</a>';
+        $new = '<a href="#zenith-enquiry">request a project-specific discussion</a>';
+        if (strpos($html, 'id="zenith-enquiry"') !== false && substr_count($html, $old) === 2) {
+            $html = str_replace($old, $new, $html);
+        }
+        // Render a compact funding-model comparison immediately after the existing opening answer.
+        $marker = 'data-zenith-funding-matrix="20261230"';
+        $anchor = 'before relying on any stated assumptions.</p>';
+        if (strpos($html, 'data-zenith-phase317="funding-2"') !== false && substr_count($html, $anchor) === 1 && strpos($html, $marker) === false) {
+            $matrix = '<section ' . $marker . ' aria-label="Funding model comparison" style="margin:24px 0"><h3 style="margin:0 0 12px">Compare property development funding structures</h3><p>Use the same project scope, budget and funding dates when comparing the arrangements. The following are common ways to structure contributions, not a list of funding products offered or approved by Zenith.</p><div role="region" aria-label="Funding structure comparison table" tabindex="0" style="max-width:100%;overflow-x:auto"><table style="width:100%;min-width:560px;border-collapse:collapse;text-align:left;font-size:inherit"><caption style="text-align:left;padding:8px 0;font-weight:600">Four structures and the evidence to request</caption><thead><tr><th scope="col" style="padding:10px;border:1px solid #d6d6d6">Structure</th><th scope="col" style="padding:10px;border:1px solid #d6d6d6">Typical contribution</th><th scope="col" style="padding:10px;border:1px solid #d6d6d6">Verify before committing</th></tr></thead><tbody><tr><th scope="row" style="padding:10px;border:1px solid #d6d6d6">Landowner contribution</th><td style="padding:10px;border:1px solid #d6d6d6">Land or agreed land interest</td><td style="padding:10px;border:1px solid #d6d6d6">Ownership, valuation, proposed transfer or use rights, approvals and distribution terms.</td></tr><tr><th scope="row" style="padding:10px;border:1px solid #d6d6d6">Capital partner equity</th><td style="padding:10px;border:1px solid #d6d6d6">Agreed capital at specified milestones</td><td style="padding:10px;border:1px solid #d6d6d6">Contribution dates, decision rights, cost overruns, distribution waterfall and exit terms.</td></tr><tr><th scope="row" style="padding:10px;border:1px solid #d6d6d6">Separate debt financing</th><td style="padding:10px;border:1px solid #d6d6d6">Borrowing from an independent provider if approved</td><td style="padding:10px;border:1px solid #d6d6d6">Written eligibility, repayment, security, costs and conditions; no approval is implied.</td></tr><tr><th scope="row" style="padding:10px;border:1px solid #d6d6d6">Combined contributions</th><td style="padding:10px;border:1px solid #d6d6d6">A combination of land, equity and separately agreed financing</td><td style="padding:10px;border:1px solid #d6d6d6">Funding gap at each milestone, priority of obligations, contingency and responsibility for shortfalls.</td></tr></tbody></table></div><p style="margin-top:12px">For a project-specific discussion, share only a non-confidential description of the plot or proposed capital contribution, intended use and timeframe. <a href="#zenith-enquiry">Discuss a development partnership with Zenith</a>. Financing and returns are not guaranteed.</p></section>';
+            $html = str_replace($anchor, $anchor . $matrix, $html);
+        }
+        return $html;
+    });
+}, -100000);
