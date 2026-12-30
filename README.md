@@ -171,6 +171,12 @@ Reduced two verified page-scoped deployments to one guarded dispatcher, preservi
 
 [Regression verification](evidence/2026-12-30-construction-seo-snippet-consolidation.md) · [Consolidated PHP](implementation/2026-12-30-construction-seo-snippet-consolidation.php)
 
+### Interior and premium property SEO consolidation — 30 December 2026
+
+Two page-scoped deployments consolidated into one dispatcher across four landing pages. All four production signatures matched; three fresh Google live tests verified revised markers, with the remaining test deferred due to daily quota. Both retired snippets remain inactive for rollback.
+
+[Regression verification](evidence/2026-12-30-interior-premium-seo-snippet-consolidation.md) · [Consolidated PHP](implementation/2026-12-30-interior-premium-seo-snippet-consolidation.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
