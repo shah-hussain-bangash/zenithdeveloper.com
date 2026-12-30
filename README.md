@@ -149,6 +149,10 @@ Apartment-focused metadata, overseas buyer evidence checks and a qualified unit-
 
 Two differentiated premium-home and luxury-investment buyer routes, revised premium metadata, qualification copy and reciprocal internal links. Both live Google crawl tests passed. [Verification evidence](evidence/2026-12-30-premium-residence-luxury-investment.md) · [Page-specific PHP](implementation/2026-12-30-premium-residence-luxury-investment.php).
 
+### Interior design and fit-out concept routing · 30 December 2026
+
+Distinct service scope and concept worksheet pages, qualified interior project prompts and an explicit commissioning enquiry route. Both Google live crawl tests passed. [Verification evidence](evidence/2026-12-30-interior-design-fitout-concept-routing.md) · [Page-specific PHP](implementation/2026-12-30-interior-design-fitout-concept-routing.php).
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
