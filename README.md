@@ -217,6 +217,10 @@ Audited existing Alnair coverage of Armas, J1 and Manarina and verified public p
 
 Audited three English Belcato project listings and one Arabic variant. All four visible source anchors point to the Zenith homepage and carry nofollow; a more relevant project reference could improve reader navigation. Prepared one unsent request respecting editorial discretion and existing link attributes; J1 delivery and commercial details require approved reconciliation. Alnair user send confirmed. [Sanitized audit and monitoring workflow](evidence/2026-12-30-organic-traffic-belcato-project-source-references.md). No backlinks acquired or traffic uplift claimed.
 
+### Organic traffic priority — acquisition measurement integrity — 30 December 2026
+
+Production analytics acquisition summary verified independently of the QA-only property. A labeled synthetic-test source was observed in production reporting; test traffic must remain excluded from genuine growth measures. A reversible segmentation and QA routing protocol is documented, with no changes to tags or filters and no measured uplift claimed. [Sanitized measurement evidence and priorities](evidence/2026-12-30-organic-traffic-referral-measurement-baseline.md).
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
