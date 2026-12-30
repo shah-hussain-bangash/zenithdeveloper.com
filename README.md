@@ -137,6 +137,10 @@ Eleven legacy JV sections replaced with feasibility, contribution, funding and g
 
 Two differentiated commercial and institutional landing pages with revised metadata, acquisition-versus-co-investment guidance and reciprocal internal routes. Both live Google crawl tests passed. [Verification evidence](evidence/2026-12-30-commercial-institutional-mandate-routing.md) · [Page-specific PHP](implementation/2026-12-30-commercial-institutional-mandate-routing.php).
 
+### Residential developer quality and buyer shortlist · 30 December 2026
+
+Two complementary residential landing pages with reciprocal buyer routes, five evidence checks and a tailored brochure enquiry CTA. Both Google live inspections passed. [Verification evidence](evidence/2026-12-30-residential-developer-quality-shortlist.md) · [Page-specific PHP](implementation/2026-12-30-residential-developer-quality-shortlist.php).
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
