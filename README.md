@@ -221,6 +221,10 @@ Audited three English Belcato project listings and one Arabic variant. All four 
 
 Production analytics acquisition summary verified independently of the QA-only property. A labeled synthetic-test source was observed in production reporting; test traffic must remain excluded from genuine growth measures. A reversible segmentation and QA routing protocol is documented, with no changes to tags or filters and no measured uplift claimed. [Sanitized measurement evidence and priorities](evidence/2026-12-30-organic-traffic-referral-measurement-baseline.md).
 
+### Organic traffic priority — clean acquisition reporting — 30 December 2026
+
+Applied a reversible report-only hostname and organic-medium filter; verified the refreshed search-engine source breakdown and a matched previous-period comparison. Labeled QA visits are excluded from this view. No tag, permanent property data filter or website changes made. [Sanitized configuration and verification](evidence/2026-12-30-clean-organic-acquisition-report.md). No ranking or traffic increase claimed.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
