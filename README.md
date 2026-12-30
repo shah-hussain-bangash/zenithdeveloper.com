@@ -225,6 +225,10 @@ Production analytics acquisition summary verified independently of the QA-only p
 
 Applied a reversible report-only hostname and organic-medium filter; verified the refreshed search-engine source breakdown and a matched previous-period comparison. Labeled QA visits are excluded from this view. No tag, permanent property data filter or website changes made. [Sanitized configuration and verification](evidence/2026-12-30-clean-organic-acquisition-report.md). No ranking or traffic increase claimed.
 
+### Organic traffic priority — landing-page recovery and lead attribution — 30 December 2026
+
+Compared matched search periods and verified the existing investment-opportunity page metadata, recent content revision and buyer CTA destinations. Checked the observed successful-submission event integration and configured a reversible source-level event report; no test submissions or property-level changes. Preserve recent changes while evaluating matched search results. [Sanitized verification](evidence/2026-12-30-search-landing-page-and-lead-attribution.md). No qualified lead or ranking growth claimed.
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
