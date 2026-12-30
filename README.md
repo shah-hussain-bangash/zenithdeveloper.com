@@ -211,7 +211,11 @@ The [off-plan developer guide](https://zenithdeveloper.com/best-off-plan-develop
 
 ### Organic traffic priority — independent portal citation reclamation — 30 December 2026
 
-Audited existing Alnair coverage of Armas, J1 and Manarina and verified public project-reference gaps and a listing-format issue requiring publisher review. Prepared a single tailored unsent request for editorially appropriate project citations and data reconciliation. No paid links, publisher changes or newly acquired links claimed. [Sanitized citation audit and verification workflow](evidence/2026-12-30-organic-traffic-alnair-citation-reclamation.md).
+Audited existing Alnair coverage of Armas, J1 and Manarina and verified public project-reference gaps and a listing-format issue requiring publisher review. Prepared a tailored request for editorially appropriate project citations and data reconciliation; user send confirmed in Gmail Sent on 30 December. No paid links, publisher changes or newly acquired links claimed. [Sanitized citation audit and verification workflow](evidence/2026-12-30-organic-traffic-alnair-citation-reclamation.md).
+
+### Organic traffic priority — brokerage source-reference reclamation — 30 December 2026
+
+Audited three English Belcato project listings and one Arabic variant. All four visible source anchors point to the Zenith homepage and carry nofollow; a more relevant project reference could improve reader navigation. Prepared one unsent request respecting editorial discretion and existing link attributes; J1 delivery and commercial details require approved reconciliation. Alnair user send confirmed. [Sanitized audit and monitoring workflow](evidence/2026-12-30-organic-traffic-belcato-project-source-references.md). No backlinks acquired or traffic uplift claimed.
 
 ## 04 — Explore the engineering evidence
 
