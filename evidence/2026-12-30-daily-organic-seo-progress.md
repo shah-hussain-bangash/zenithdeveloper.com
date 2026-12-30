@@ -79,3 +79,8 @@ flowchart LR
 
 - [Verified evidence](2026-12-30-developer-size-search-intent.md) and [page-scoped PHP](../implementation/2026-12-30-developer-size-search-intent.php).
 - The current twenty-developer guide gained a direct explanation of distinct developer size metrics and a contextual comparison link. Existing editorial disclosure, title, description, canonical and indexing directives remained unchanged. Historical archive and legacy redirect behavior were reviewed; no indexing changes were made. Live signed-in page verification passed; mobile, anonymous cache and Google recrawl remain pending. No confidential analytics or measured uplift is published.
+
+## Builder and contractor search-intent update
+
+- [Verified evidence](2026-12-30-builder-contractor-intent.md) and [final page-scoped PHP](../implementation/2026-12-30-builder-contractor-intent.php).
+- The current developer guide now distinguishes developer and contractor roles and directs construction prospects to the existing construction-scope guide. Both previous buyer and developer-size answers and current metadata were preserved. The first insertion did not appear and was replaced at the verified existing output location; the final paragraph appeared once. Signed-in browser verification passed; mobile, anonymous cache, link click and Google recrawl remain pending. No confidential analytics or measured uplift is published.
