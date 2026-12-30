@@ -84,3 +84,8 @@ flowchart LR
 
 - [Verified evidence](2026-12-30-builder-contractor-intent.md) and [final page-scoped PHP](../implementation/2026-12-30-builder-contractor-intent.php).
 - The current developer guide now distinguishes developer and contractor roles and directs construction prospects to the existing construction-scope guide. Both previous buyer and developer-size answers and current metadata were preserved. The first insertion did not appear and was replaced at the verified existing output location; the final paragraph appeared once. Signed-in browser verification passed; mobile, anonymous cache, link click and Google recrawl remain pending. No confidential analytics or measured uplift is published.
+
+## Residential construction search-result description update
+
+- [Verified evidence](2026-12-30-residential-construction-ctr.md) and [page-scoped PHP](../implementation/2026-12-30-residential-construction-ctr.php).
+- Existing Phase 106 description replacement now emphasizes contractor quotations, scope, quality checks and project discussion. Standard, Open Graph and Twitter descriptions were verified after a confirmed save and reload; title, canonical, index/follow, scope block, thirteen content sections and enquiry anchor were preserved. No unrelated snippet was activated. Anonymous cache, mobile interaction and Google recrawl remain pending. No confidential metrics or post-change traffic uplift are published.
