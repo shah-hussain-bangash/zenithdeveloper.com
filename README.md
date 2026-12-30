@@ -193,6 +193,10 @@ Targeted existing family-home search visibility with a named, source-backed comp
 
 [Daily implementation and measurement register](evidence/2026-12-30-daily-organic-seo-progress.md): consolidated verified work, traffic-first priorities, inspection limitations and a repeatable daily measurement protocol. Genuine organic click and enquiry uplift remain to be measured; public evidence excludes confidential analytics.
 
+### Organic traffic priority — Dubai South property type comparison — 30 December 2026
+
+[Dubai South investment properties](https://zenithdeveloper.com/investment-properties-in-dubai-south/) now presents documented apartment, villa and townhouse examples with official third-party sources, revised metadata, guarded availability language and existing calculator pathways. Production rendering, social title, canonical, indexability and adjacent calculator isolation verified. Google live test deferred due to daily quota; organic uplift remains unmeasured. [Sanitized verification](evidence/2026-12-30-organic-traffic-dubai-south-property-types.md) · [Page-specific PHP](implementation/2026-12-30-organic-traffic-dubai-south-property-types.php).
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
