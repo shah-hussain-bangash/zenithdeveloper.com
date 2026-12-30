@@ -165,6 +165,12 @@ Revised 20 legacy sections, title, description and enquiry copy for project exec
 
 [Verification evidence](evidence/2026-12-30-inhouse-project-execution-turnkey-scope.md) · [Page-specific PHP](implementation/2026-12-30-inhouse-project-execution-turnkey-scope.php)
 
+### Construction SEO deployment consolidation — 30 December 2026
+
+Reduced two verified page-scoped deployments to one guarded dispatcher, preserving 33 revised content sections and both SEO/enquiry regression signatures. The redundant snippet remains inactive for rollback. Both Google live crawls verified; performance gain not measured.
+
+[Regression verification](evidence/2026-12-30-construction-seo-snippet-consolidation.md) · [Consolidated PHP](implementation/2026-12-30-construction-seo-snippet-consolidation.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
