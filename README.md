@@ -183,6 +183,12 @@ Search-intent-led improvement to a visible non-brand query: added three publicly
 
 [Sanitized verification](evidence/2026-12-30-organic-traffic-hnw-provider-search-intent.md) · [Page-specific PHP](implementation/2026-12-30-organic-traffic-hnw-provider-search-intent.php)
 
+### Organic traffic priority — family property project comparison — 30 December 2026
+
+Targeted existing family-home search visibility with a named, source-backed comparison of Zenith J1, Armas and Manarina. Revised search metadata and retained the existing family enquiry path; production render and adjacent-page isolation verified. Traffic outcomes and fresh Google crawl remain pending.
+
+[Sanitized verification](evidence/2026-12-30-organic-traffic-family-property-project-comparison.md) · [Page-specific PHP](implementation/2026-12-30-organic-traffic-family-property-project-comparison.php)
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
