@@ -133,6 +133,10 @@ Improved the partner-selection guide's funding checklist and internal proposal n
 
 Eleven legacy JV sections replaced with feasibility, contribution, funding and governance guidance; qualified B2B enquiry copy and contextual internal links. Production isolation and Google live crawl verified. [Verification evidence](evidence/2026-12-29-landowner-capital-partner-feasibility.md) · [Page-specific PHP](implementation/2026-12-29-landowner-capital-partner-feasibility.php).
 
+### Commercial property and institutional mandate routing · 30 December 2026
+
+Two differentiated commercial and institutional landing pages with revised metadata, acquisition-versus-co-investment guidance and reciprocal internal routes. Both live Google crawl tests passed. [Verification evidence](evidence/2026-12-30-commercial-institutional-mandate-routing.md) · [Page-specific PHP](implementation/2026-12-30-commercial-institutional-mandate-routing.php).
+
 ## 04 — Explore the engineering evidence
 
 | Workstream | Evidence |
