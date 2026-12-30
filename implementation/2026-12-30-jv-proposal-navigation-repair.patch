@@ -1,0 +1,16 @@
+--- a/zenith-jv-funding-intent-snippet.php
++++ b/zenith-jv-funding-intent-snippet.php
+@@ -1,2 +1,13 @@
++        // Proposal-only visible discovery links and legacy template link repair.
++        $reading_anchor = '<p>The following published cost and payment examples are for initial discussion, not a current binding quotation. Request a dated feasibility, cost schedule, contribution structure, funding conditions, distribution and exit terms before commitment.</p>';
++        $reading_links = '<p data-zenith-jv="proposal-reading">Still comparing potential development partners? Read the <a href="https://zenithdeveloper.com/joint-venture-partnership-in-dubai/">Dubai property joint venture partner selection guide</a> and the <a href="https://zenithdeveloper.com/dubai-real-estate-joint-venture-partnerships/">joint venture structures and due-diligence guide</a> before requesting project-specific written terms.</p>';
++        $reading_count = substr_count($html, $reading_anchor);
++        if ($reading_count >= 1 && $reading_count <= 2 && strpos($html, 'data-zenith-jv="proposal-reading"') === false) {
++            $html = str_replace($reading_anchor, $reading_anchor . $reading_links, $html);
++        }
++        $legacy = 'href="https://template-kit.evonicmedia.com/layout94/" target="_blank" rel="noopener"';
++        if (substr_count($html, $legacy) === 1) {
++            $html = str_replace($legacy, 'href="https://zenithdeveloper.com/residential-and-commercial-projects-in-dubai/"', $html);
++        }
+         return $html;
+     });
